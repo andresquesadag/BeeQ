@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "paper": "C:\\Github_Repos\\BeeQ\\docs\\publication\\reported_paper.pdf",
+  "paper_sha256": "0bfb93a8cea64136a44cebeb2d44c8fddbaec14711466c75d4ef2608ab323765",
+  "run": "C:\\Github_Repos\\BeeQ\\results\\mlp_sensitivity\\full_20261009_v2",
+  "external_rows": 567,
+  "nested_oof_rows": 2136,
+  "model_fits_performed": 0,
+  "external_metric_rows_verified": 6,
+  "outer_fold_metric_rows_verified": 15,
+  "manifest_files_verified": 32,
+  "rescore": [
+    {
+      "MODEL": "MLP_original",
+      "EVALUATION": "CR8",
+      "MAX_SCORE_ERROR": 5.551115123125783e-17
+    },
+    {
+      "MODEL": "MLP_original",
+      "EVALUATION": "historical_holdout",
+      "MAX_SCORE_ERROR": 9.71445146547012e-17
+    },
+    {
+      "MODEL": "MLP_balanced_fixed",
+      "EVALUATION": "CR8",
+      "MAX_SCORE_ERROR": 0.0
+    },
+    {
+      "MODEL": "MLP_balanced_fixed",
+      "EVALUATION": "historical_holdout",
+      "MAX_SCORE_ERROR": 5.551115123125783e-17
+    },
+    {
+      "MODEL": "MLP_balanced_search",
+      "EVALUATION": "CR8",
+      "MAX_SCORE_ERROR": 5.551115123125783e-17
+    },
+    {
+      "MODEL": "MLP_balanced_search",
+      "EVALUATION": "historical_holdout",
+      "MAX_SCORE_ERROR": 8.326672684688674e-17
+    }
+  ],
+  "final_thresholds": [
+    {
+      "MODEL": "MLP_original",
+      "THRESHOLD": 0.524583086867806,
+      "TRAINING_OOF_ROWS": 712
+    },
+    {
+      "MODEL": "MLP_balanced_fixed",
+      "THRESHOLD": 0.5362241016103697,
+      "TRAINING_OOF_ROWS": 712
+    },
+    {
+      "MODEL": "MLP_balanced_search",
+      "THRESHOLD": 0.5283342876066929,
+      "TRAINING_OOF_ROWS": 712
+    }
+  ],
+  "notes": [
+    "Saved local models were rescored, never fitted.",
+    "Numerical integrity of the local bundle does not validate undisclosed experiments or PDF figures.",
+    "The manuscript figure mismatch is a separately documented visual finding."
+  ]
+}

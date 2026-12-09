@@ -1,0 +1,42 @@
+{
+  "random_forest": {
+    "source_campaign": "results/campaigns/BEEQ_FINAL_NESTED_STRUCT_IMPL_20260827T144143Z",
+    "threshold": 0.6825919901627687,
+    "variant": "original"
+  },
+  "logistic": {
+    "source_campaign": "results/campaigns/BEEQ_FINAL_NESTED_STRUCT_IMPL_20260827T144143Z",
+    "threshold": 0.660538410080458,
+    "variant": "original"
+  },
+  "quantum_angle_product": {
+    "source_campaign": "results/campaigns/BEEQ_FINAL_NESTED_STRUCT_IMPL_20260827T144143Z",
+    "threshold": 0.6461975880933146,
+    "variant": "original"
+  },
+  "quantum_iqp_zz_linear": {
+    "source_campaign": "results/campaigns/BEEQ_FINAL_NESTED_STRUCT_IMPL_20260827T144143Z",
+    "threshold": 0.3835209253574436,
+    "variant": "original"
+  },
+  "rbf_matched": {
+    "source_campaign": "results/campaigns/BEEQ_FINAL_NESTED_STRUCT_IMPL_20260827T144143Z",
+    "threshold": 0.9156553048461064,
+    "variant": "original"
+  },
+  "mlp": {
+    "artifact": "results/mlp_sensitivity/full_20261009_v2/MLP_balanced_search.pkl",
+    "sha256": "e8aff63634302026f3694de2fbc03a1d794cdfa138eb2641659f8be1027a69a0",
+    "threshold": 0.5283342876066929,
+    "params": {
+      "model__alpha": 0.001,
+      "model__hidden_layer_sizes": [
+        32,
+        16
+      ],
+      "model__learning_rate_init": 0.001
+    },
+    "variant": "balanced_search_B",
+    "retrospective": true
+  }
+}

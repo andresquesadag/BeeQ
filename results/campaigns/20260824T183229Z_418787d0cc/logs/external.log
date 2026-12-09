@@ -1,0 +1,46 @@
+C:\Github_Repos\BeeQ\.venv\Lib\site-packages\sklearn\svm\_base.py:239: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+C:\Github_Repos\BeeQ\.venv\Lib\site-packages\sklearn\svm\_base.py:239: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+C:\Github_Repos\BeeQ\.venv\Lib\site-packages\sklearn\svm\_base.py:239: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+C:\Github_Repos\BeeQ\.venv\Lib\site-packages\sklearn\svm\_base.py:239: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+C:\Github_Repos\BeeQ\.venv\Lib\site-packages\sklearn\svm\_base.py:239: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+C:\Github_Repos\BeeQ\.venv\Lib\site-packages\sklearn\svm\_base.py:239: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+   evaluation           model    auroc    auprc  balanced_accuracy      mcc  positive_predictions
+structure_oof        logistic 0.736652 0.647816           0.698207 0.421733                   181
+      holdout        logistic 0.684601 0.490017           0.689549 0.386892                    46
+    external8        logistic 0.750000 0.500000           0.666667 0.333333                     6
+structure_oof         rbf_svc 0.743942 0.665381           0.698483 0.486427                   123
+      holdout         rbf_svc 0.723794 0.532573           0.617811 0.289518                    28
+    external8         rbf_svc 0.750000 0.500000           0.666667 0.333333                     2
+structure_oof   random_forest 0.787341 0.703002           0.710416 0.474603                   153
+      holdout   random_forest 0.663420 0.496935           0.668831 0.388579                    33
+    external8   random_forest 0.666667 0.450000           0.666667 0.333333                     2
+structure_oof mlp_exploratory 0.670730 0.595876           0.650515 0.449005                    77
+      holdout mlp_exploratory 0.732684 0.540498           0.560065 0.233635                    10
+    external8 mlp_exploratory 0.333333 0.266667           0.500000 0.000000                     0
+structure_oof         xgboost 0.787213 0.712328           0.713229 0.509831                   131
+      holdout         xgboost 0.657390 0.500032           0.614023 0.276240                    29
+    external8         xgboost 0.583333 0.416667           0.583333 0.149071                     3
+structure_oof  quantum_iqp_zz 0.743813 0.669682           0.670188 0.467892                    93
+      holdout  quantum_iqp_zz 0.696197 0.463318           0.529453 0.135743                     7
+    external8  quantum_iqp_zz 0.500000 0.392857           0.500000 0.000000                     0
+{
+  "internal_rows": 893,
+  "external_rows": 8,
+  "internal_unique_smiles": 893,
+  "external_unique_smiles": 8,
+  "exact_smiles_overlap": 0,
+  "overlap_smiles": [],
+  "canonical_smiles_overlap": 0,
+  "canonicalization": "RDKit"
+}
+{
+  "rdkit": true,
+  "xgboost": true,
+  "qiskit": true
+}

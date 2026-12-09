@@ -1,0 +1,17 @@
+{
+  "assembly_only": true,
+  "inputs": {
+    "results/campaigns/BEEQ_FINAL_NESTED_STRUCT_IMPL_20260827T144143Z/03_NESTED_CV/NESTED_FOLD_METRICS.csv": "bdbd3cac95083bb470529b3ce873ab11d78911a10dacd84a1e246bb94147649c",
+    "results/mlp_sensitivity/full_20261009_v2/NESTED_FOLD_METRICS.csv": "65302c6a100a882f1dbc322e936b93f80c78b39837c1d9096b6d7f89f24d79ec",
+    "results/campaigns/BEEQ_FINAL_NESTED_STRUCT_IMPL_20260827T144143Z/03_NESTED_CV/NESTED_OUTER_OOF_PREDICTIONS.csv": "5cab5093a88dd18a83d9058d444e98445c2640d68f14fc62ceda9c5842d27868",
+    "results/mlp_sensitivity/full_20261009_v2/NESTED_OOF_PREDICTIONS.csv": "ceb7fa825b31a9e64e502305ba5ac6028929eb3874944c547e5de048a883deea",
+    "results/mlp_sensitivity/full_20261009_v2/EXTERNAL_PREDICTIONS.csv": "f874f6b32ec7a86f7286e6266ea1f1ee30282e3b949081abc5c2563a0324d71a",
+    "results/campaigns/BEEQ_FINAL_NESTED_STRUCT_IMPL_20260827T144143Z/05_HOLDOUT/HOLDOUT_PREDICTIONS.csv": "e6fe99533f922aeca6bcdf8c17e37d0408d8a99465b8a524ee654eed04e4152f",
+    "results/campaigns/BEEQ_FINAL_NESTED_STRUCT_IMPL_20260827T144143Z/06_EXTERNAL_CR8/CR8_PREDICTIONS.csv": "87c2cc685b2c7ed300c0618a8c1fed406ee6c1c89429ae19f7628abbd0eb2409",
+    "results/campaigns/BEEQ_FINAL_NESTED_STRUCT_IMPL_20260827T144143Z/04_FINAL_SELECTION/FINAL_THRESHOLDS.csv": "94080d586396d5c7facbfd986630315ea057213187943b7f03146c8f6ec01d13",
+    "results/mlp_sensitivity/full_20261009_v2/FINAL_SELECTIONS.json": "87c8391b8d2a353cc8eeef1a265df887d7a8dfc3e488bea1707ee2859b55582f"
+  },
+  "mlp_variant": "MLP_balanced_search",
+  "historical_campaigns_unchanged": true,
+  "warning": "Paper holdout AUROC 0.462 belongs to the original MLP; balanced B is 0.482066."
+}

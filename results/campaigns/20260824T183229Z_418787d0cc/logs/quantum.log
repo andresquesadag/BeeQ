@@ -1,0 +1,11 @@
+representation                 model    auroc    auprc  balanced_accuracy      mcc
+           x10 quantum_iqp_zz_linear 0.721116 0.632927           0.673745 0.419185
+           x10 quantum_angle_product 0.718634 0.616851           0.674168 0.412816
+           x10           rbf_matched 0.715665 0.623723           0.672513 0.418787
+
+Historical holdout:
+representation                 model    auroc    auprc  balanced_accuracy      mcc
+           x10           rbf_matched 0.705782 0.499193           0.610235 0.263442
+           x10 quantum_angle_product 0.697434 0.459571           0.564162 0.181872
+           x10 quantum_iqp_zz_linear 0.696197 0.463318           0.564162 0.181872
+Run directory: C:\Github_Repos\BeeQ\results\campaigns\20260824T183229Z_418787d0cc\quantum\20260824T183458Z_quantum_d819ebcdb0

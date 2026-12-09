@@ -1,0 +1,7 @@
+representation         model    auroc    auprc  balanced_accuracy      mcc
+           x10 random_forest 0.769449 0.691211           0.700696 0.493848
+           x10      logistic 0.768131 0.663258           0.714277 0.433900
+           x10       xgboost 0.757483 0.684637           0.700363 0.498790
+           x10       rbf_svc 0.737362 0.650360           0.697005 0.404359
+           x10           mlp 0.603884 0.513756           0.619117 0.339182
+Run directory: C:\Github_Repos\BeeQ\results\campaigns\20260825T034056Z_cd0dba4468\classical\20260825T034221Z_275d3bbf7e

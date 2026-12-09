@@ -51,6 +51,10 @@ split implementation, recorded audit, and completed campaign are versioned.
 
 ## Run a new final nested campaign
 
+This command reproduces the **historical original protocol**, whose MLP is
+unweighted. For the final reported comparison with balanced MLP B, use the
+entry point below. Historical campaign files are never replaced.
+
 ```powershell
 .\.venv\Scripts\python.exe -m src.final_nested_campaign
 ```
@@ -74,6 +78,60 @@ Each invocation creates a new timestamped directory under
 
 See [docs/AUDITABILITY.md](docs/AUDITABILITY.md) for retained dependencies and
 known historical limitations.
+
+## Final paper/presentation results: balanced MLP B
+
+**Current final X10 comparison:** [results/paper_final_balanced_mlp](results/paper_final_balanced_mlp).
+Its MLP is `MLP_balanced_search` (B); the other five families retain the verified
+original campaign outputs. Every row explicitly records its variant.
+
+```powershell
+python -m src.paper_results
+python -m src.paper_results --check
+```
+
+These commands assemble and verify recorded artifacts; they do not fit models.
+The output contains all six families' fold metrics, OOF/holdout/CR8 predictions,
+Development summaries, external metrics, model/threshold provenance and an
+updated performance plot. `MODELS.json` points to the exact balanced model.
+To train afresh, use `src.mlp_sensitivity` as documented below.
+
+Balanced B: Development AUROC 0.679; holdout AUROC **0.482**, AUPRC 0.329,
+13/49 toxic detections and 22 false positives. It detects Isocycloseram, misses
+Ethiprole, and falsely flags Fluoxapiprolin and Florylpicoxamid in CR8.
+The final presentation agrees with these values. The supplied paper retains
+the original MLP's holdout AUROC 0.462 in some passages and old Figure 2 points;
+these are documented inconsistencies, not replacement targets for measured data.
+
+See [the recovery record](docs/MLP_RESTORATION.md),
+[reported paper and presentation](docs/publication/README.md), and
+[paper corrections](docs/mlp_sensitivity/audit_20261105/CORRECTIONS_EN.md).
+
+## Retrospective MLP balancing sensitivity
+
+The original unweighted MLP and historical campaigns are retained. An additional
+runner compares training sample weights at fixed original hyperparameters (A)
+and under the original full nested search (B), using the same X10 rows and folds.
+Use the exact historical `.venv` environment; output paths must be new:
+
+```powershell
+.\.venv\Scripts\python.exe -m src.mlp_sensitivity --smoke
+.\.venv\Scripts\python.exe -m src.mlp_sensitivity `
+  --output-dir results/mlp_sensitivity/NEW_FULL
+.\.venv\Scripts\python.exe -m src.mlp_sensitivity `
+  --output-dir results/mlp_sensitivity/NEW_REPEAT `
+  --compare-to results/mlp_sensitivity/NEW_FULL
+.\.venv\Scripts\python.exe -m src.mlp_sensitivity_report `
+  --run results/mlp_sensitivity/NEW_REPEAT
+```
+
+The completed, independently repeated analysis is in
+`results/mlp_sensitivity/full_20261009_v2/`. See
+[the Spanish report](docs/mlp_sensitivity/REPORT_ES.md).
+Class weighting includes the native MLP interaction with stopping accuracy and
+minibatch regularization. These external evaluations are retrospective.
+Canonical input line endings are pinned in `.gitattributes` so Windows checkouts
+preserve the original input hashes.
 
 ## Licensing
 

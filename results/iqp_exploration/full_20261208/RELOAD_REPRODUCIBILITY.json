@@ -1,0 +1,32 @@
+[
+  {
+    "MODEL": "original10",
+    "RELOAD_SCORE_MAX_ERROR": 0.0,
+    "SCOPE": "historical_holdout"
+  },
+  {
+    "MODEL": "reordered10",
+    "RELOAD_SCORE_MAX_ERROR": 0.0,
+    "SCOPE": "historical_holdout"
+  },
+  {
+    "MODEL": "ranked6",
+    "RELOAD_SCORE_MAX_ERROR": 0.0,
+    "SCOPE": "historical_holdout"
+  },
+  {
+    "MODEL": "original10",
+    "RELOAD_SCORE_MAX_ERROR": 0.0,
+    "SCOPE": "CR8"
+  },
+  {
+    "MODEL": "reordered10",
+    "RELOAD_SCORE_MAX_ERROR": 0.0,
+    "SCOPE": "CR8"
+  },
+  {
+    "MODEL": "ranked6",
+    "RELOAD_SCORE_MAX_ERROR": 0.0,
+    "SCOPE": "CR8"
+  }
+]

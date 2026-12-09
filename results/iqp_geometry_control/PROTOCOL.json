@@ -1,0 +1,52 @@
+{
+  "features": {
+    "original10": [
+      "MolLogP",
+      "MolWt",
+      "TPSA_SP",
+      "NumHDonors",
+      "NumRotatableBonds",
+      "NumAromaticRings",
+      "nHalogen",
+      "n_OP",
+      "LiPHEX_prediction",
+      "sasa002_frac_polar_hetero_only"
+    ],
+    "reordered10": [
+      "n_OP",
+      "MolLogP",
+      "NumHDonors",
+      "NumRotatableBonds",
+      "TPSA_SP",
+      "sasa002_frac_polar_hetero_only",
+      "NumAromaticRings",
+      "MolWt",
+      "nHalogen",
+      "LiPHEX_prediction"
+    ],
+    "ranked6": [
+      "n_OP",
+      "MolLogP",
+      "NumHDonors",
+      "NumRotatableBonds",
+      "TPSA_SP",
+      "sasa002_frac_polar_hetero_only"
+    ],
+    "same6_original_order": [
+      "MolLogP",
+      "TPSA_SP",
+      "NumHDonors",
+      "NumRotatableBonds",
+      "n_OP",
+      "sasa002_frac_polar_hetero_only"
+    ]
+  },
+  "n": 712,
+  "scale": 0.125,
+  "interaction_strength": 1.0,
+  "input_sha256": "06a0817c082d7715211ca62aae367079f192e1a6c6663c2005c8c8eb5c758984",
+  "source_sha256": "07692e95aa3efa380656ad5b026da870f3af7ee089ed652601da9b166fe57bf2",
+  "scope": "Post hoc Development geometry, not predictive evaluation; no labels read by this script.",
+  "caveat": "Scale is historical supervised-selected; fixed feature ranking was observed on full Development.",
+  "same6_original_order": "Untrained diagnostic only: separates order effect within the same selected subset."
+}

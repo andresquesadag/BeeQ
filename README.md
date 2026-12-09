@@ -133,6 +133,26 @@ minibatch regularization. These external evaluations are retrospective.
 Canonical input line endings are pinned in `.gitattributes` so Windows checkouts
 preserve the original input hashes.
 
+## Exploratory IQP-ZZ ordering and six-descriptor study
+
+This separate retrospective study compares the original IQP-ZZ map, a fixed
+reordered ten-descriptor map and a six-descriptor map. The order/subset was
+informed by the already observed Development univariate ranking; this is not
+unbiased nested feature selection. No hardware or trainable kernel fit is
+claimed. Original modeling campaigns remain unchanged.
+
+```powershell
+python -m src.iqp_exploration --output-dir results/iqp_exploration/NEW_RUN
+python -m src.iqp_geometry_control
+python -m src.iqp_exploration_report --run results/iqp_exploration/NEW_RUN
+python -m pytest tests -q
+```
+
+See [the experimental protocol](docs/iqp_exploration/PROTOCOL.md),
+[results](docs/iqp_exploration/RESULTADOS.md),
+[independent review](docs/iqp_exploration/INDEPENDENT_REVIEW.md) and
+[separate trainable-kernel research](docs/iqp_exploration/TRAINABLE_KERNELS_RESEARCH.md).
+
 ## Licensing
 
 Code is MIT licensed. Dataset and descriptor redistribution rights are separate;

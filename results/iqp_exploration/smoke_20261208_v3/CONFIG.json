@@ -1,0 +1,71 @@
+{
+  "feature_selection_nested": false,
+  "note": "Fixed exploratory order/subset; full-Development-informed hypotheses, not unbiased nested feature selection.",
+  "numpy": "2.5.1",
+  "python": "3.12.8",
+  "ranking_source": "Final presentation slide 15, full-Development descriptive univariate AUROC",
+  "retrospective": true,
+  "search": {
+    "backend": "exact_numpy_statevector",
+    "c_values": [
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "feature_scales": [
+      0.125,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "inner_splits": 4,
+    "interaction_strength": 1.0,
+    "rbf_gamma": [
+      0.01,
+      0.03,
+      0.1,
+      0.3
+    ],
+    "seed": 20260824,
+    "selection_metric": "roc_auc",
+    "shots": null
+  },
+  "seed": 20260824,
+  "sklearn": "1.9.0",
+  "smoke": true,
+  "variants": {
+    "original10": [
+      "MolLogP",
+      "MolWt",
+      "TPSA_SP",
+      "NumHDonors",
+      "NumRotatableBonds",
+      "NumAromaticRings",
+      "nHalogen",
+      "n_OP",
+      "LiPHEX_prediction",
+      "sasa002_frac_polar_hetero_only"
+    ],
+    "ranked6": [
+      "n_OP",
+      "MolLogP",
+      "NumHDonors",
+      "NumRotatableBonds",
+      "TPSA_SP",
+      "sasa002_frac_polar_hetero_only"
+    ],
+    "reordered10": [
+      "n_OP",
+      "MolLogP",
+      "NumHDonors",
+      "NumRotatableBonds",
+      "TPSA_SP",
+      "sasa002_frac_polar_hetero_only",
+      "NumAromaticRings",
+      "MolWt",
+      "nHalogen",
+      "LiPHEX_prediction"
+    ]
+  }
+}

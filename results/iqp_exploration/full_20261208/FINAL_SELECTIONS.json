@@ -1,0 +1,73 @@
+[
+  {
+    "ARTIFACT": "original10.pkl",
+    "FEATURES": [
+      "MolLogP",
+      "MolWt",
+      "TPSA_SP",
+      "NumHDonors",
+      "NumRotatableBonds",
+      "NumAromaticRings",
+      "nHalogen",
+      "n_OP",
+      "LiPHEX_prediction",
+      "sasa002_frac_polar_hetero_only"
+    ],
+    "INNER_AUROC_MEAN": 0.7346063352064809,
+    "INNER_AUROC_SD": 0.11950492099649973,
+    "MODEL": "original10",
+    "PARAMS": {
+      "C": 1.0,
+      "feature_scale": 0.125,
+      "interaction_strength": 1.0
+    },
+    "SHA256": "856ea502ca4652079d205d22ba827dc071f8a9e3125124131bc3e14f3bd0fe08",
+    "THRESHOLD": 0.38352092535744364
+  },
+  {
+    "ARTIFACT": "reordered10.pkl",
+    "FEATURES": [
+      "n_OP",
+      "MolLogP",
+      "NumHDonors",
+      "NumRotatableBonds",
+      "TPSA_SP",
+      "sasa002_frac_polar_hetero_only",
+      "NumAromaticRings",
+      "MolWt",
+      "nHalogen",
+      "LiPHEX_prediction"
+    ],
+    "INNER_AUROC_MEAN": 0.7352999335161645,
+    "INNER_AUROC_SD": 0.11493818319486186,
+    "MODEL": "reordered10",
+    "PARAMS": {
+      "C": 1.0,
+      "feature_scale": 0.125,
+      "interaction_strength": 1.0
+    },
+    "SHA256": "53bad56f5e1f89a0eeaac1a1381b9e8f4e67f69e600b1ed62bbb63534f0f8d19",
+    "THRESHOLD": -0.028265846762134395
+  },
+  {
+    "ARTIFACT": "ranked6.pkl",
+    "FEATURES": [
+      "n_OP",
+      "MolLogP",
+      "NumHDonors",
+      "NumRotatableBonds",
+      "TPSA_SP",
+      "sasa002_frac_polar_hetero_only"
+    ],
+    "INNER_AUROC_MEAN": 0.7383673048271682,
+    "INNER_AUROC_SD": 0.10654089087547532,
+    "MODEL": "ranked6",
+    "PARAMS": {
+      "C": 10.0,
+      "feature_scale": 0.125,
+      "interaction_strength": 1.0
+    },
+    "SHA256": "f23273da24da13f0bab9a476a2f29bf0f8cc95b9fb263fd2e8906014775cb8ea",
+    "THRESHOLD": 0.9740498881095161
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "consulted_date": "2026-12-08",
+  "scope": "Primary-source research and proposed design only; no trainable-kernel fit performed",
+  "sources": [
+    {
+      "id": "hubregtsen2022",
+      "title": "Training quantum embedding kernels on near-term quantum computers",
+      "authors": ["Thomas Hubregtsen", "David Wierichs", "Elies Gil-Fuster", "Peter-Jan H. S. Derks", "Paul K. Faehrmann", "Johannes Jakob Meyer"],
+      "year": 2022,
+      "venue": "Physical Review A 106, 042431",
+      "doi": "10.1103/PhysRevA.106.042431",
+      "url": "https://arxiv.org/abs/2105.02276",
+      "publisher_url": "https://doi.org/10.1103/PhysRevA.106.042431",
+      "verification": "Opened author preprint abstract and metadata; journal reference and DOI present. Institutional repository search also confirmed citation; direct institutional open failed.",
+      "supports": "Variational embedding optimization using kernel-target alignment; not a BeeQ performance guarantee"
+    },
+    {
+      "id": "cortes2012",
+      "title": "Algorithms for Learning Kernels Based on Centered Alignment",
+      "authors": ["Corinna Cortes", "Mehryar Mohri", "Afshin Rostamizadeh"],
+      "year": 2012,
+      "venue": "Journal of Machine Learning Research 13(28), 795-828",
+      "doi": null,
+      "url": "https://www.jmlr.org/papers/v13/cortes12a.html",
+      "verification": "Opened official journal abstract and metadata; DOI not asserted",
+      "supports": "Centered kernel alignment and kernel learning framework; does not make a variational quantum ansatz convex"
+    },
+    {
+      "id": "shaydulin2022",
+      "title": "Importance of Kernel Bandwidth in Quantum Machine Learning",
+      "authors": ["Ruslan Shaydulin", "Stefan M. Wild"],
+      "year": 2022,
+      "venue": "Physical Review A 106, 042407",
+      "doi": "10.1103/PhysRevA.106.042407",
+      "url": "https://arxiv.org/abs/2111.05451",
+      "publisher_url": "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.106.042407",
+      "verification": "Opened author preprint abstract and metadata, v4; official publisher search confirmed title/authors/publication date",
+      "supports": "Bandwidth as an inductive-bias control, underfitting/overfitting behavior and need for bandwidth controls"
+    },
+    {
+      "id": "huang2021",
+      "title": "Power of data in quantum machine learning",
+      "authors": ["Hsin-Yuan Huang", "Michael Broughton", "Masoud Mohseni", "Ryan Babbush", "Sergio Boixo", "Hartmut Neven", "Jarrod R. McClean"],
+      "year": 2021,
+      "venue": "Nature Communications 12, 2631",
+      "doi": "10.1038/s41467-021-22539-9",
+      "url": "https://www.nature.com/articles/s41467-021-22539-9",
+      "author_preprint": "https://arxiv.org/abs/2011.01938",
+      "verification": "Publisher and author-preprint search results verified projected-kernel content and bibliographic identity; direct publisher open failed in this session",
+      "supports": "Projected quantum kernels and geometric comparison; does not establish advantage for BeeQ X10"
+    },
+    {
+      "id": "thanasilp2024",
+      "title": "Exponential concentration in quantum kernel methods",
+      "authors": ["Supanut Thanasilp", "Samson Wang", "M. Cerezo", "Zoe Holmes"],
+      "year": 2024,
+      "venue": "Nature Communications 15, 5200",
+      "doi": "10.1038/s41467-024-49287-w",
+      "url": "https://www.nature.com/articles/s41467-024-49287-w",
+      "verification": "Publisher search exposed full abstract, author metadata and relevant concentration sections; direct publisher open failed in this session",
+      "supports": "Conditions causing concentration and susceptibility of alignment training; not evidence that BeeQ at fixed 6/10 qubits exhibits exponential scaling"
+    }
+  ],
+  "own_derivations": [
+    "Input-independent final unitary cancellation for exact fidelity kernels",
+    "Data-independent additive diagonal-phase cancellation for the implemented commuting map",
+    "PSD-preserving per-feature/per-edge data-dependent phase parameterization",
+    "Proposed class-mass-balanced centered target vector; not attributed as a prescribed literature formula",
+    "Exact complex-Ising chain contraction and overlap derivative; transient numerical identity check, not production training"
+  ]
+}

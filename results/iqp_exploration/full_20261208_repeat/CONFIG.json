@@ -1,0 +1,191 @@
+{
+  "adjacent_edges": {
+    "original10": [
+      [
+        "MolLogP",
+        "MolWt"
+      ],
+      [
+        "MolWt",
+        "TPSA_SP"
+      ],
+      [
+        "TPSA_SP",
+        "NumHDonors"
+      ],
+      [
+        "NumHDonors",
+        "NumRotatableBonds"
+      ],
+      [
+        "NumRotatableBonds",
+        "NumAromaticRings"
+      ],
+      [
+        "NumAromaticRings",
+        "nHalogen"
+      ],
+      [
+        "nHalogen",
+        "n_OP"
+      ],
+      [
+        "n_OP",
+        "LiPHEX_prediction"
+      ],
+      [
+        "LiPHEX_prediction",
+        "sasa002_frac_polar_hetero_only"
+      ]
+    ],
+    "ranked6": [
+      [
+        "n_OP",
+        "MolLogP"
+      ],
+      [
+        "MolLogP",
+        "NumHDonors"
+      ],
+      [
+        "NumHDonors",
+        "NumRotatableBonds"
+      ],
+      [
+        "NumRotatableBonds",
+        "TPSA_SP"
+      ],
+      [
+        "TPSA_SP",
+        "sasa002_frac_polar_hetero_only"
+      ]
+    ],
+    "reordered10": [
+      [
+        "n_OP",
+        "MolLogP"
+      ],
+      [
+        "MolLogP",
+        "NumHDonors"
+      ],
+      [
+        "NumHDonors",
+        "NumRotatableBonds"
+      ],
+      [
+        "NumRotatableBonds",
+        "TPSA_SP"
+      ],
+      [
+        "TPSA_SP",
+        "sasa002_frac_polar_hetero_only"
+      ],
+      [
+        "sasa002_frac_polar_hetero_only",
+        "NumAromaticRings"
+      ],
+      [
+        "NumAromaticRings",
+        "MolWt"
+      ],
+      [
+        "MolWt",
+        "nHalogen"
+      ],
+      [
+        "nHalogen",
+        "LiPHEX_prediction"
+      ]
+    ]
+  },
+  "baseline_tolerance": 1e-10,
+  "feature_selection_nested": false,
+  "input_hashes": {
+    "ExternalFinal_RDKitFixed.csv": "70a01eedd970991e072eb9db8e2acdbe854dc8d4623b42bb2263318486cd41fb",
+    "master_RDKitFixed.csv": "a0a6177b3319dba8f210d2358bdd63edbb1c6db3d9b657daa992459b11f2c38e",
+    "test_RDKitFixed.csv": "3f964207e5d732315501d11be2d50c4f520e51a8c7f17b70fe8594390988c8f5",
+    "train_RDKitFixed.csv": "06a0817c082d7715211ca62aae367079f192e1a6c6663c2005c8c8eb5c758984"
+  },
+  "note": "Fixed exploratory order/subset; full-Development-informed hypotheses, not unbiased nested feature selection.",
+  "numpy": "2.5.1",
+  "python": "3.12.8",
+  "ranking_source": "Final presentation slide 15, full-Development descriptive univariate AUROC",
+  "retrospective": true,
+  "search": {
+    "backend": "exact_numpy_statevector",
+    "c_values": [
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "feature_scales": [
+      0.125,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "inner_splits": 4,
+    "interaction_strength": 1.0,
+    "rbf_gamma": [
+      0.01,
+      0.03,
+      0.1,
+      0.3
+    ],
+    "seed": 20260824,
+    "selection_metric": "roc_auc",
+    "shots": null
+  },
+  "seed": 20260824,
+  "sklearn": "1.9.0",
+  "smoke": false,
+  "source_hashes": {
+    "src/config.py": "908ac9a0d0a7af079cc9e800fbc6aeadfcd6d3060796cc6bceeed27860d49e1a",
+    "src/final_nested_campaign.py": "d933b1a57ccb0da11ede65b5c31d0b2d2f6bfaeb9313e4c637e596113334bdb5",
+    "src/iqp_exploration.py": "2ad4407f97dd1259faa00e8da696db6b180ff2a98265a7fc81bac9b2ec811022",
+    "src/kernels.py": "82b2aecbb38ed08c22d098bb703e77db492b34cbdf7352e0ccac5b2bd43a2871",
+    "src/quantum_experiment.py": "96e5bb8f8772d67c13ff993db08c81332508db9afd71ca00408f871ca3b2f7fe",
+    "src/quantum_feature_maps.py": "f7a62f8a601ca0a2256e41db09f7788af7194117f9b44d2db732aba79c2e48e8"
+  },
+  "statevector_dimension": {
+    "original10": 1024,
+    "ranked6": 64,
+    "reordered10": 1024
+  },
+  "variants": {
+    "original10": [
+      "MolLogP",
+      "MolWt",
+      "TPSA_SP",
+      "NumHDonors",
+      "NumRotatableBonds",
+      "NumAromaticRings",
+      "nHalogen",
+      "n_OP",
+      "LiPHEX_prediction",
+      "sasa002_frac_polar_hetero_only"
+    ],
+    "ranked6": [
+      "n_OP",
+      "MolLogP",
+      "NumHDonors",
+      "NumRotatableBonds",
+      "TPSA_SP",
+      "sasa002_frac_polar_hetero_only"
+    ],
+    "reordered10": [
+      "n_OP",
+      "MolLogP",
+      "NumHDonors",
+      "NumRotatableBonds",
+      "TPSA_SP",
+      "sasa002_frac_polar_hetero_only",
+      "NumAromaticRings",
+      "MolWt",
+      "nHalogen",
+      "LiPHEX_prediction"
+    ]
+  }
+}

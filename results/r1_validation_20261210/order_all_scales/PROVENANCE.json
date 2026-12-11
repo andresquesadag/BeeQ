@@ -1,0 +1,14 @@
+{
+  "n": 712,
+  "input_sha256": "06a0817c082d7715211ca62aae367079f192e1a6c6663c2005c8c8eb5c758984",
+  "source_hashes": {
+    "src/r1_order_scale_validation.py": "5b02fb54e56936e141177c0baae47a4d26adac902e4dfdee053946d65ec947a6",
+    "src/parametrized_kernels.py": "aabd60f708c88aecccdc8eb9df7ff1b70244b353a6d8f27666bde62f52c9756b",
+    "src/quantum_feature_maps.py": "f7a62f8a601ca0a2256e41db09f7788af7194117f9b44d2db732aba79c2e48e8",
+    "src/iqp_exploration.py": "2ad4407f97dd1259faa00e8da696db6b180ff2a98265a7fc81bac9b2ec811022",
+    "src/config.py": "908ac9a0d0a7af079cc9e800fbc6aeadfcd6d3060796cc6bceeed27860d49e1a"
+  },
+  "labels_used": false,
+  "models_fitted": 0,
+  "scope": "Post hoc Development geometry; median widths use only this diagnostic Development reference, never an evaluation fold."
+}

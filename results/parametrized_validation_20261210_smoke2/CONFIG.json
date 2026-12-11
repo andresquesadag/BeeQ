@@ -1,0 +1,234 @@
+{
+  "arms": {
+    "original": {
+      "1": [
+        "MolLogP"
+      ],
+      "2": [
+        "MolLogP",
+        "MolWt"
+      ]
+    },
+    "ranked": {
+      "1": [
+        "n_OP"
+      ],
+      "2": [
+        "n_OP",
+        "MolLogP"
+      ]
+    },
+    "ranked_original": {
+      "1": [
+        "n_OP"
+      ],
+      "2": [
+        "MolLogP",
+        "n_OP"
+      ]
+    }
+  },
+  "c_values": [
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "conditions": 20,
+  "external_used_for_selection": false,
+  "families": {
+    "iqp_zz": {
+      "candidates": 16,
+      "specs": [
+        {
+          "family": "iqp_zz",
+          "feature_scale": 0.125,
+          "interaction_strength": 1.0
+        },
+        {
+          "family": "iqp_zz",
+          "feature_scale": 0.25,
+          "interaction_strength": 1.0
+        },
+        {
+          "family": "iqp_zz",
+          "feature_scale": 0.5,
+          "interaction_strength": 1.0
+        },
+        {
+          "family": "iqp_zz",
+          "feature_scale": 1.0,
+          "interaction_strength": 1.0
+        }
+      ]
+    },
+    "projected_local_single": {
+      "candidates": 16,
+      "specs": [
+        {
+          "edge_mode": "chain",
+          "entangler": false,
+          "eta": 0.0,
+          "family": "projected_local_single",
+          "feature_scale": 0.125,
+          "gamma_fixed": null,
+          "gamma_mode": "median_heuristic",
+          "gamma_multiplier": 1.0,
+          "layers": 1
+        },
+        {
+          "edge_mode": "chain",
+          "entangler": false,
+          "eta": 0.0,
+          "family": "projected_local_single",
+          "feature_scale": 0.25,
+          "gamma_fixed": null,
+          "gamma_mode": "median_heuristic",
+          "gamma_multiplier": 1.0,
+          "layers": 1
+        },
+        {
+          "edge_mode": "chain",
+          "entangler": false,
+          "eta": 0.0,
+          "family": "projected_local_single",
+          "feature_scale": 0.5,
+          "gamma_fixed": null,
+          "gamma_mode": "median_heuristic",
+          "gamma_multiplier": 1.0,
+          "layers": 1
+        },
+        {
+          "edge_mode": "chain",
+          "entangler": false,
+          "eta": 0.0,
+          "family": "projected_local_single",
+          "feature_scale": 1.0,
+          "gamma_fixed": null,
+          "gamma_mode": "median_heuristic",
+          "gamma_multiplier": 1.0,
+          "layers": 1
+        }
+      ]
+    },
+    "projected_median": {
+      "candidates": 16,
+      "specs": [
+        {
+          "edge_mode": "chain",
+          "entangler": true,
+          "eta": 1.0,
+          "family": "projected_median",
+          "feature_scale": 0.125,
+          "gamma_fixed": null,
+          "gamma_mode": "median_heuristic",
+          "gamma_multiplier": 1.0,
+          "layers": 2
+        },
+        {
+          "edge_mode": "chain",
+          "entangler": true,
+          "eta": 1.0,
+          "family": "projected_median",
+          "feature_scale": 0.25,
+          "gamma_fixed": null,
+          "gamma_mode": "median_heuristic",
+          "gamma_multiplier": 1.0,
+          "layers": 2
+        },
+        {
+          "edge_mode": "chain",
+          "entangler": true,
+          "eta": 1.0,
+          "family": "projected_median",
+          "feature_scale": 0.5,
+          "gamma_fixed": null,
+          "gamma_mode": "median_heuristic",
+          "gamma_multiplier": 1.0,
+          "layers": 2
+        },
+        {
+          "edge_mode": "chain",
+          "entangler": true,
+          "eta": 1.0,
+          "family": "projected_median",
+          "feature_scale": 1.0,
+          "gamma_fixed": null,
+          "gamma_mode": "median_heuristic",
+          "gamma_multiplier": 1.0,
+          "layers": 2
+        }
+      ]
+    },
+    "rbf_median": {
+      "candidates": 16,
+      "specs": [
+        {
+          "family": "rbf_median",
+          "gamma_fixed": null,
+          "gamma_mode": "median_heuristic",
+          "gamma_multiplier": 0.25
+        },
+        {
+          "family": "rbf_median",
+          "gamma_fixed": null,
+          "gamma_mode": "median_heuristic",
+          "gamma_multiplier": 0.5
+        },
+        {
+          "family": "rbf_median",
+          "gamma_fixed": null,
+          "gamma_mode": "median_heuristic",
+          "gamma_multiplier": 1.0
+        },
+        {
+          "family": "rbf_median",
+          "gamma_fixed": null,
+          "gamma_mode": "median_heuristic",
+          "gamma_multiplier": 2.0
+        }
+      ]
+    }
+  },
+  "feature_selection_nested": false,
+  "input_hashes": {
+    "ExternalFinal_RDKitFixed.csv": "70a01eedd970991e072eb9db8e2acdbe854dc8d4623b42bb2263318486cd41fb",
+    "master_RDKitFixed.csv": "a0a6177b3319dba8f210d2358bdd63edbb1c6db3d9b657daa992459b11f2c38e",
+    "test_RDKitFixed.csv": "3f964207e5d732315501d11be2d50c4f520e51a8c7f17b70fe8594390988c8f5",
+    "train_RDKitFixed.csv": "06a0817c082d7715211ca62aae367079f192e1a6c6663c2005c8c8eb5c758984"
+  },
+  "note": "Exploratory parametrized sweep. The descriptor ranking and both external sets were observed before this design, so no estimate here is confirmatory.",
+  "numpy": "2.5.1",
+  "primary_families": [
+    "iqp_zz",
+    "fidelity_reupload",
+    "projected_median"
+  ],
+  "protocol_revision": "R1-parametrized-two-kernel-sweep",
+  "protocol_source": "docs/iqp_exploration/PROTOCOL.md",
+  "python": "3.12.8",
+  "qubits": [
+    1,
+    2
+  ],
+  "retrospective": true,
+  "scales": [
+    0.125,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "seed": 20260824,
+  "sklearn": "1.9.0",
+  "source_hashes": {
+    "src/config.py": "908ac9a0d0a7af079cc9e800fbc6aeadfcd6d3060796cc6bceeed27860d49e1a",
+    "src/final_nested_campaign.py": "d933b1a57ccb0da11ede65b5c31d0b2d2f6bfaeb9313e4c637e596113334bdb5",
+    "src/iqp_exploration.py": "2ad4407f97dd1259faa00e8da696db6b180ff2a98265a7fc81bac9b2ec811022",
+    "src/kernels.py": "82b2aecbb38ed08c22d098bb703e77db492b34cbdf7352e0ccac5b2bd43a2871",
+    "src/parametrized_artifacts.py": "c39491d71f9cecdeb1b4a5243b5b1f060be54fdf015951d5762cb31462da0beb",
+    "src/parametrized_kernels.py": "aabd60f708c88aecccdc8eb9df7ff1b70244b353a6d8f27666bde62f52c9756b",
+    "src/parametrized_sweep.py": "6a68c22ebaf59a8cda892c4aebb66d59bd17fe91afaa421120bd139dff295ddb",
+    "src/quantum_feature_maps.py": "f7a62f8a601ca0a2256e41db09f7788af7194117f9b44d2db732aba79c2e48e8"
+  },
+  "unique_representations": 5
+}

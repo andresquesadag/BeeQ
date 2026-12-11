@@ -1,0 +1,24 @@
+{
+  "C": 10.0,
+  "FAMILY": "iqp_zz",
+  "FEATURES": [
+    "MolLogP",
+    "MolWt",
+    "TPSA_SP",
+    "NumHDonors",
+    "NumRotatableBonds",
+    "NumAromaticRings",
+    "nHalogen"
+  ],
+  "MODEL_SHA256": "b6c6cb50fc92acfec1c21df33cde17ddddcc55bffecc2e0ea76c710d40622be3",
+  "N_TRAIN": 712,
+  "PARAMS": {
+    "family": "iqp_zz",
+    "feature_scale": 0.125,
+    "interaction_strength": 1.0
+  },
+  "REALIZED_GAMMA": null,
+  "REPRESENTATION": "original_d07",
+  "SEED": 20260824,
+  "THRESHOLD": 0.3303455959659103
+}

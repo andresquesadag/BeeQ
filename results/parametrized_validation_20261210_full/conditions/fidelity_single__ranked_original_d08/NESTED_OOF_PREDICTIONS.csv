@@ -1,0 +1,713 @@
+FAMILY,REPRESENTATION,ID,name,BUTINA_CLUSTER_ID,MODEL,OUTER_FOLD,LABEL,SCORE,THRESHOLD,MARGIN,PRED
+fidelity_single,ranked_original_d08,3,Benzoic acid,108,ranked_original_d08,1,0,-0.9031277162777352,0.28605117611917025,-1.1891788923969056,0
+fidelity_single,ranked_original_d08,13,Formothion (Ref: SAN 6913I),109,ranked_original_d08,1,1,1.1258095202789793,0.28605117611917025,0.8397583441598091,1
+fidelity_single,ranked_original_d08,22,"2,3,4,5,6-Pentachlorophenol",456,ranked_original_d08,1,0,-0.7443489136512497,0.28605117611917025,-1.03040008977042,0
+fidelity_single,ranked_original_d08,24,Warfarin,455,ranked_original_d08,1,0,-0.6257358652422301,0.28605117611917025,-0.9117870413614004,0
+fidelity_single,ranked_original_d08,25,1-Naphthalenol methylcarbamate,12,ranked_original_d08,1,1,-1.0753077670074864,0.28605117611917025,-1.3613589431266566,0
+fidelity_single,ranked_original_d08,35,"Benzoic acid, Methyl ester",108,ranked_original_d08,1,0,-0.9743802823462034,0.28605117611917025,-1.2604314584653737,0
+fidelity_single,ranked_original_d08,43,2-Chloro-N-(1-methylethyl)-N-phenylacetamide,6,ranked_original_d08,1,0,-1.0871217100110102,0.28605117611917025,-1.3731728861301804,0
+fidelity_single,ranked_original_d08,53,Alpha-terpinoline,447,ranked_original_d08,1,0,-0.7949589397465884,0.28605117611917025,-1.0810101158657586,0
+fidelity_single,ranked_original_d08,65,"2-[(Dimethoxyphosphinothioyl)thio]butanedioic acid 1,4-diethyl ester",168,ranked_original_d08,1,1,1.258363881097953,0.28605117611917025,0.9723127049787827,1
+fidelity_single,ranked_original_d08,68,"1,2,3,4-Tetrahydronaphthalene",445,ranked_original_d08,1,1,-1.0690683679601216,0.28605117611917025,-1.3551195440792918,0
+fidelity_single,ranked_original_d08,70,"As,As-Dimethylarsinic acid",166,ranked_original_d08,1,0,-0.9608034719633629,0.28605117611917025,-1.246854648082533,0
+fidelity_single,ranked_original_d08,72,"2-(1-Methylethoxy)phenol, 1-(N-Methylcarbamate)",12,ranked_original_d08,1,1,-1.045639636017929,0.28605117611917025,-1.3316908121370992,0
+fidelity_single,ranked_original_d08,75,"2-Aminobenzoic acid, Methyl ester",108,ranked_original_d08,1,0,-0.8914144187756913,0.28605117611917025,-1.1774655948948616,0
+fidelity_single,ranked_original_d08,88,1-Naphthaleneacetic acid,12,ranked_original_d08,1,0,-1.0251830249408802,0.28605117611917025,-1.3112342010600504,0
+fidelity_single,ranked_original_d08,89,2-Chloro-N-(ethoxymethyl)-N-(2-ethyl-6-methylphenyl)acetamide,6,ranked_original_d08,1,0,-1.093352534014941,0.28605117611917025,-1.3794037101341112,0
+fidelity_single,ranked_original_d08,110,DNOC (Ref: ENT 154),41,ranked_original_d08,1,0,-0.951676022340676,0.28605117611917025,-1.2377271984598464,0
+fidelity_single,ranked_original_d08,129,Abamectin (Ref: MK 936),58,ranked_original_d08,1,1,-0.25443277747601956,0.28605117611917025,-0.5404839535951897,0
+fidelity_single,ranked_original_d08,133,"Phosphoric acid 1,2-dibromo-2,2-dichloroethyl dimethyl ester",432,ranked_original_d08,1,1,1.0469806257581649,0.28605117611917025,0.7609294496389947,1
+fidelity_single,ranked_original_d08,144,"2-Cyclohexyl-4,6-dinitrophenol",41,ranked_original_d08,1,0,-0.6180125895624107,0.28605117611917025,-0.9040637656815809,0
+fidelity_single,ranked_original_d08,153,Dinobuton (Ref: OMS 1056),41,ranked_original_d08,1,0,-0.34055763305920866,0.28605117611917025,-0.6266088091783789,0
+fidelity_single,ranked_original_d08,155,"2-(1-Methylpropyl)-4,6-dinitrophenol",41,ranked_original_d08,1,0,-0.6058814528688634,0.28605117611917025,-0.8919326289880336,0
+fidelity_single,ranked_original_d08,168,"2-Chloro-9-hydroxy-9H-fluorene-9-carboxylic acid, Methyl ester",424,ranked_original_d08,1,0,-1.1481033619869496,0.28605117611917025,-1.4341545381061198,0
+fidelity_single,ranked_original_d08,171,Dinocap (Ref: ENT 24727),41,ranked_original_d08,1,1,-0.4436667552176573,0.28605117611917025,-0.7297179313368276,0
+fidelity_single,ranked_original_d08,197,"alpha-[(Dimethoxyphosphinothioyl)thio] benzeneacetic acid, Ethyl ester",168,ranked_original_d08,1,1,1.3447583991688323,0.28605117611917025,1.0587072230496621,1
+fidelity_single,ranked_original_d08,205,Binapacryl (Ref: FMC 9044),41,ranked_original_d08,1,0,-0.44329390646383293,0.28605117611917025,-0.7293450825830032,0
+fidelity_single,ranked_original_d08,209,"Phosphoric acid, 2-Chloro-3-(diethylamino)-1-methyl-3-oxo-1-propen-1-yl dimethyl ester",420,ranked_original_d08,1,1,1.0471130326299956,0.28605117611917025,0.7610618565108254,1
+fidelity_single,ranked_original_d08,232,"2-Chloro-N-(2,6-diethylphenyl)-N-(methoxymethyl)acetamide",6,ranked_original_d08,1,0,-1.122086489555279,0.28605117611917025,-1.408137665674449,0
+fidelity_single,ranked_original_d08,237,Medlure,117,ranked_original_d08,1,0,-0.7736838980779092,0.28605117611917025,-1.0597350741970795,0
+fidelity_single,ranked_original_d08,243,"6-Methyl-1,3-dithiolo[4,5-b]quinoxalin-2-one",414,ranked_original_d08,1,0,-0.9821730379606006,0.28605117611917025,-1.2682242140797708,0
+fidelity_single,ranked_original_d08,250,Methylarsonic acid,166,ranked_original_d08,1,0,-1.2699672260463073,0.28605117611917025,-1.5560184021654775,0
+fidelity_single,ranked_original_d08,270,"2,3-Dihydro-2,2-dimethyl-7-benzofuranol 7-(N-methylcarbamate)",12,ranked_original_d08,1,1,-1.1021048147541017,0.28605117611917025,-1.388155990873272,0
+fidelity_single,ranked_original_d08,272,Methoprotryne (Ref: G 36393),19,ranked_original_d08,1,0,-1.0296345493607557,0.28605117611917025,-1.315685725479926,0
+fidelity_single,ranked_original_d08,282,Bensulide (Ref: R 4461),406,ranked_original_d08,1,1,1.1603554300426087,0.28605117611917025,0.8743042539234385,1
+fidelity_single,ranked_original_d08,289,Butachlor (Ref: CP 53619),6,ranked_original_d08,1,0,-0.8671519357582388,0.28605117611917025,-1.153203111877409,0
+fidelity_single,ranked_original_d08,303,"Benzo[b]thiophene-4-ol, 4-(N-methylcarbamate)",12,ranked_original_d08,1,1,-0.9476335643166495,0.28605117611917025,-1.2336847404358198,0
+fidelity_single,ranked_original_d08,305,Fenclorim (Ref: CGA 123407),402,ranked_original_d08,1,0,-0.961712825321365,0.28605117611917025,-1.2477640014405353,0
+fidelity_single,ranked_original_d08,306,"3,5-Dibromo-4-hydroxybenzonitrile",101,ranked_original_d08,1,1,-1.186568732337476,0.28605117611917025,-1.4726199084566463,0
+fidelity_single,ranked_original_d08,307,"2-(1,3-Dioxolan-2-yl)phenol 1-(N-methylcarbamate)",12,ranked_original_d08,1,1,-0.9862419558129359,0.28605117611917025,-1.2722931319321062,0
+fidelity_single,ranked_original_d08,314,Anilazine (Ref: ENT 26 058),398,ranked_original_d08,1,0,-1.0254650918888366,0.28605117611917025,-1.3115162680080068,0
+fidelity_single,ranked_original_d08,318,Validamycin A,127,ranked_original_d08,1,1,-0.6130916434741294,0.28605117611917025,-0.8991428195932996,0
+fidelity_single,ranked_original_d08,328,Cyclohexylethylcarbamothioic acid S-ethyl ester,395,ranked_original_d08,1,1,-0.6657477271420263,0.28605117611917025,-0.9517989032611966,0
+fidelity_single,ranked_original_d08,345,Triazophos (Ref: HOE 002960 ),73,ranked_original_d08,1,0,0.9717917200529561,0.28605117611917025,0.6857405439337858,1
+fidelity_single,ranked_original_d08,346,"2,2-Dimethyl-1,3-benzodioxol-4-ol 4-(N-methylcarbamate)",12,ranked_original_d08,1,1,-1.0398043846963838,0.28605117611917025,-1.325855560815554,0
+fidelity_single,ranked_original_d08,350,Napropamide (Ref: R 7465),12,ranked_original_d08,1,0,-0.9125148934874133,0.28605117611917025,-1.1985660696065836,0
+fidelity_single,ranked_original_d08,362,(E)-dodec-8-enyl acetate,36,ranked_original_d08,1,0,-1.0046663899970785,0.28605117611917025,-1.2907175661162487,0
+fidelity_single,ranked_original_d08,366,Hydroprene (Ref: OMS 1696),79,ranked_original_d08,1,1,-0.63111978218951,0.28605117611917025,-0.9171709583086802,0
+fidelity_single,ranked_original_d08,367,Methoprene (Ref: OMS 1697),79,ranked_original_d08,1,1,-0.5331560731335934,0.28605117611917025,-0.8192072492527636,0
+fidelity_single,ranked_original_d08,368,"1-[2-(2,4-Dichlorophenyl)-2-(2-propenyloxy)ethyl]-1H-imidazole",387,ranked_original_d08,1,0,-0.6533259925843323,0.28605117611917025,-0.9393771687035026,0
+fidelity_single,ranked_original_d08,383,2-[(Ethylthio)methyl]phenol 1-(N-methylcarbamate),12,ranked_original_d08,1,1,-0.9488705500117968,0.28605117611917025,-1.234921726130967,0
+fidelity_single,ranked_original_d08,390,Metamitron (Ref: BAY DRW 1139),381,ranked_original_d08,1,0,-0.7662122940795517,0.28605117611917025,-1.052263470198722,0
+fidelity_single,ranked_original_d08,411,Dimethachlor (Ref: CGA 17020),6,ranked_original_d08,1,0,-1.1478608609207588,0.28605117611917025,-1.433912037039929,0
+fidelity_single,ranked_original_d08,415,Isoprocarb (Ref: OMS 32),12,ranked_original_d08,1,1,-1.0916701878226156,0.28605117611917025,-1.3777213639417858,0
+fidelity_single,ranked_original_d08,418,2-Chloro-N-(2-ethyl-6-methylphenyl)-N-(2-methoxy-1-methylethyl)acetamide,6,ranked_original_d08,1,0,-1.0719830666686616,0.28605117611917025,-1.3580342427878318,0
+fidelity_single,ranked_original_d08,427,"N-(2,6-Dimethylphenyl)-N-(methoxyacetyl)alanine methyl ester",6,ranked_original_d08,1,0,-1.0489123811249632,0.28605117611917025,-1.3349635572441334,0
+fidelity_single,ranked_original_d08,432,Prochloraz (Ref: BTS 40542),375,ranked_original_d08,1,0,-0.36418112005520287,0.28605117611917025,-0.6502322961743732,0
+fidelity_single,ranked_original_d08,433,Milbemycin A4,58,ranked_original_d08,1,1,0.6844859346765825,0.28605117611917025,0.3984347585574122,1
+fidelity_single,ranked_original_d08,445,Ofurace (Ref: AE F057623),95,ranked_original_d08,1,0,-1.0672163521172162,0.28605117611917025,-1.3532675282363864,0
+fidelity_single,ranked_original_d08,452,Pyridafenthion (Ref: ENT 23968)),73,ranked_original_d08,1,1,0.9554455719805793,0.28605117611917025,0.669394395861409,1
+fidelity_single,ranked_original_d08,467,Benalaxyl (Ref: M 9834),6,ranked_original_d08,1,0,-0.9031727362073133,0.28605117611917025,-1.1892239123264836,0
+fidelity_single,ranked_original_d08,476,Oxadixyl (Ref: SAN 371F),95,ranked_original_d08,1,0,-0.985686780624073,0.28605117611917025,-1.2717379567432432,0
+fidelity_single,ranked_original_d08,478,Metazachlor (Ref: BAS 47900H),6,ranked_original_d08,1,0,-1.087955288637739,0.28605117611917025,-1.3740064647569092,0
+fidelity_single,ranked_original_d08,488,Imazaquin (Ref: BAS 725H),26,ranked_original_d08,1,1,-1.1543226108616769,0.28605117611917025,-1.440373786980847,0
+fidelity_single,ranked_original_d08,507,Imazethapyr (Ref: AC 252925),26,ranked_original_d08,1,0,-1.0637075892309342,0.28605117611917025,-1.3497587653501044,0
+fidelity_single,ranked_original_d08,509,Aclonifen (Ref: AE F068300),362,ranked_original_d08,1,0,-0.8600092931652376,0.28605117611917025,-1.1460604692844079,0
+fidelity_single,ranked_original_d08,512,Fenothiocarb (Ref: KCO 3001),361,ranked_original_d08,1,0,-0.9722711070054498,0.28605117611917025,-1.2583222831246201,0
+fidelity_single,ranked_original_d08,521,Imazamethabenz (Ref: AC 263840),26,ranked_original_d08,1,0,-1.1301721021781126,0.28605117611917025,-1.4162232782972828,0
+fidelity_single,ranked_original_d08,530,Diflumetorim (Ref: UBF 002),358,ranked_original_d08,1,1,-0.5190760171152802,0.28605117611917025,-0.8051271932344504,0
+fidelity_single,ranked_original_d08,531,Pretilachlor (Ref: CGA 26423),6,ranked_original_d08,1,0,-0.9978583847992282,0.28605117611917025,-1.2839095609183984,0
+fidelity_single,ranked_original_d08,532,Imazamethabenz-methyl (Ref: AC 222293),26,ranked_original_d08,1,0,-1.0537215656756371,0.28605117611917025,-1.3397727417948073,0
+fidelity_single,ranked_original_d08,534,Imazamox (Ref: BAS 720H),26,ranked_original_d08,1,0,-1.0220936906005713,0.28605117611917025,-1.3081448667197415,0
+fidelity_single,ranked_original_d08,552,Diethatyl ethyl (Ref: BAY NNT 6867),6,ranked_original_d08,1,0,-1.1379376479016932,0.28605117611917025,-1.4239888240208634,0
+fidelity_single,ranked_original_d08,564,Imidacloprid (Ref: BAY NTN 33893),47,ranked_original_d08,1,1,-0.8478337799263095,0.28605117611917025,-1.1338849560454798,0
+fidelity_single,ranked_original_d08,573,Fenchlorazole-ethyl (Ref: HOE 070542),350,ranked_original_d08,1,0,0.29809035196627465,0.28605117611917025,0.0120391758471044,1
+fidelity_single,ranked_original_d08,576,Triazamate (Ref: RH 7988),349,ranked_original_d08,1,0,-0.7355571675841408,0.28605117611917025,-1.021608343703311,0
+fidelity_single,ranked_original_d08,578,Imazapic (Ref: AC 263222),26,ranked_original_d08,1,0,-1.0488846936349034,0.28605117611917025,-1.3349358697540736,0
+fidelity_single,ranked_original_d08,590,Iminoctadine triacetate (Ref: DF 125),152,ranked_original_d08,1,0,-0.7621953097006589,0.28605117611917025,-1.048246485819829,0
+fidelity_single,ranked_original_d08,591,Fenpyroximate (Ref: NNI 850),343,ranked_original_d08,1,0,0.21835878512771734,0.28605117611917025,-0.06769239099145291,0
+fidelity_single,ranked_original_d08,630,Oxadiargyl (Ref: RP 020630 ),67,ranked_original_d08,1,0,-0.9510999277544545,0.28605117611917025,-1.2371511038736247,0
+fidelity_single,ranked_original_d08,637,"(1E)-N-[(6-Chloro-3-pyridinyl)methyl]-N-ethyl-N'-methyl-2-nitro-1,1-ethenediamine",47,ranked_original_d08,1,1,-1.0406791417412609,0.28605117611917025,-1.326730317860431,0
+fidelity_single,ranked_original_d08,639,"2-(2,6-Difluorophenyl)-4-[4-(1,1-dimethylethyl)-2-ethoxyphenyl]-4,5-dihydrooxazole",332,ranked_original_d08,1,0,0.28785214608224685,0.28605117611917025,0.001800969963076604,1
+fidelity_single,ranked_original_d08,642,Flupoxam (Ref: MON 18500),331,ranked_original_d08,1,0,0.029563973020147905,0.28605117611917025,-0.25648720309902234,0
+fidelity_single,ranked_original_d08,644,"1-[(6-Chloro-3-pyridinyl)methyl]-4,5-dihydro-1H-imidazol-2-amine",47,ranked_original_d08,1,1,-0.9364977910432216,0.28605117611917025,-1.222548967162392,0
+fidelity_single,ranked_original_d08,650,Benthiavalicarb-isopropyl (Ref: KIF-230),88,ranked_original_d08,1,0,-0.7094768963177227,0.28605117611917025,-0.9955280724368929,0
+fidelity_single,ranked_original_d08,651,Azafenidin,67,ranked_original_d08,1,0,-1.1079712663813046,0.28605117611917025,-1.3940224425004748,0
+fidelity_single,ranked_original_d08,654,Cinidon-ethyl (Ref: BAS 615H),327,ranked_original_d08,1,0,-0.43327793373935947,0.28605117611917025,-0.7193291098585297,0
+fidelity_single,ranked_original_d08,673,Verbutin (Ref: MB-599),320,ranked_original_d08,1,0,-1.1181635284723823,0.28605117611917025,-1.4042147045915525,0
+fidelity_single,ranked_original_d08,676,Propisochlor,6,ranked_original_d08,1,0,-0.9644102192149547,0.28605117611917025,-1.250461395334125,0
+fidelity_single,ranked_original_d08,679,Dimethenamid-P,6,ranked_original_d08,1,0,-0.9823769790250045,0.28605117611917025,-1.2684281551441747,0
+fidelity_single,ranked_original_d08,680,Picolinafen (Ref: BAS 700H),145,ranked_original_d08,1,0,0.46209570374313835,0.28605117611917025,0.1760445276239681,1
+fidelity_single,ranked_original_d08,695,1-[(6-Chloro-3-pyridinyl)methyl]-N-nitro-1H-imidazol-2-amine,47,ranked_original_d08,1,1,-1.0184549058894616,0.28605117611917025,-1.3045060820086318,0
+fidelity_single,ranked_original_d08,708,Thifluzamide (Ref: MON 24000),310,ranked_original_d08,1,0,0.6716750363372642,0.28605117611917025,0.385623860218094,1
+fidelity_single,ranked_original_d08,709,Iprovalicarb (Ref: SZX 0722),88,ranked_original_d08,1,0,-1.044731392251899,0.28605117611917025,-1.3307825683710692,0
+fidelity_single,ranked_original_d08,713,Dimethirimol (Ref: PP675),139,ranked_original_d08,1,0,-1.052371682187347,0.28605117611917025,-1.3384228583065172,0
+fidelity_single,ranked_original_d08,721,Ethirimol (Ref: PP149),139,ranked_original_d08,1,1,-1.194936135803029,0.28605117611917025,-1.4809873119221992,0
+fidelity_single,ranked_original_d08,722,Pyrifenox (Ref: CGA 179945),307,ranked_original_d08,1,0,-0.6953236148929579,0.28605117611917025,-0.9813747910121282,0
+fidelity_single,ranked_original_d08,727,"N'-[4-[(3,4-Dihydro-2-methoxy-2,4,4-trimethyl-2H-1-benzopyran-7-yl)oxy]phenyl]-N-methoxy-N-methylurea",32,ranked_original_d08,1,0,-0.10754320163983797,0.28605117611917025,-0.3935943777590082,0
+fidelity_single,ranked_original_d08,734,"3-(1-Ethylpropyl)phenol, 1-(N-Methylcarbamate) mixt. with 3-(1-Methylbutyl)phenyl N-methylcarbamate",12,ranked_original_d08,1,1,-1.0593041715411813,0.28605117611917025,-1.3453553476603515,0
+fidelity_single,ranked_original_d08,748,Metamifop (Ref: DBH-129),64,ranked_original_d08,1,0,0.8447809805573677,0.28605117611917025,0.5587298044381974,1
+fidelity_single,ranked_original_d08,763,"2,4,5-trichlorophenol",301,ranked_original_d08,1,0,-1.1137420801882092,0.28605117611917025,-1.3997932563073794,0
+fidelity_single,ranked_original_d08,771,Isopyrazam (Ref: SYN 520453),43,ranked_original_d08,1,0,-0.13232634727432524,0.28605117611917025,-0.4183775233934955,0
+fidelity_single,ranked_original_d08,773,Emamectin benzoate (Ref: MK 244),58,ranked_original_d08,1,1,-0.2878388788332429,0.28605117611917025,-0.5738900549524131,0
+fidelity_single,ranked_original_d08,775,Hexylthiofos,134,ranked_original_d08,1,0,1.0842871622884975,0.28605117611917025,0.7982359861693273,1
+fidelity_single,ranked_original_d08,779,"N-(3',4'-Dichloro-5-fluoro[1,1'-biphenyl]-2-yl)-3-(difluoromethyl)-1-methyl-1H-pyrazole-4-carboxamide",43,ranked_original_d08,1,0,0.9346123102087415,0.28605117611917025,0.6485611340895712,1
+fidelity_single,ranked_original_d08,782,Fluxapyroxad (Ref: BAS 700F),43,ranked_original_d08,1,0,0.17718792018086205,0.28605117611917025,-0.1088632559383082,0
+fidelity_single,ranked_original_d08,783,Cyflumetofen (Ref: OK-5101),296,ranked_original_d08,1,0,-0.0323908771381517,0.28605117611917025,-0.31844205325732194,0
+fidelity_single,ranked_original_d08,784,"N-(2-[1,1'-Bicyclopropyl]-2-ylphenyl)-3-(difluoromethyl)-1-methyl-1H-pyrazole-4-carboxamide",43,ranked_original_d08,1,1,-0.679952397600566,0.28605117611917025,-0.9660035737197363,0
+fidelity_single,ranked_original_d08,788,"1-Acetyl-3,4-dihydro-3-[(3-pyridinylmethyl)amino]-6-[1,2,2,2-tetrafluoro-1-(trifluoromethyl)ethyl]-2(1H)-quinazolinone",295,ranked_original_d08,1,1,-0.1259729780773943,0.28605117611917025,-0.4120241541965646,0
+fidelity_single,ranked_original_d08,795,Spinetoram,110,ranked_original_d08,1,1,0.0573839951171799,0.28605117611917025,-0.22866718100199035,0
+fidelity_single,ranked_original_d08,797,"N-[9-(Dichloromethylene)-1,2,3,4-tetrahydro-1,4-1H-pyrazole-4-carboxamide",43,ranked_original_d08,1,0,0.24670232535867298,0.28605117611917025,-0.03934885076049727,0
+fidelity_single,ranked_original_d08,812,(2Z)-2-[[2-Fluoro-5-(trifluoromethyl)phenyl]thio]-2-[3-(2-methoxyphenyl)-2-thiazolidinylidene]acetonitrile,285,ranked_original_d08,1,0,0.5078016182860058,0.28605117611917025,0.22175044216683554,1
+fidelity_single,ranked_original_d08,814,Methyl 3-(4-chlorophenyl)-3-[(N-{[(propan-2-yl)oxy]carbonyl}valyl)amino]propanoate,88,ranked_original_d08,1,0,-0.8486357757135908,0.28605117611917025,-1.1346869518327611,0
+fidelity_single,ranked_original_d08,836,"Cyanamide (Ref: LH 21,810A)",279,ranked_original_d08,1,1,-0.9738219487518459,0.28605117611917025,-1.2598731248710162,0
+fidelity_single,ranked_original_d08,853,Bromomethane,272,ranked_original_d08,1,0,-1.0143573186529455,0.28605117611917025,-1.3004084947721157,0
+fidelity_single,ranked_original_d08,868,Alpha-pinene,261,ranked_original_d08,1,0,-0.8945460978233302,0.28605117611917025,-1.1805972739425004,0
+fidelity_single,ranked_original_d08,886,Ryanodine,255,ranked_original_d08,1,0,-0.9514084148575329,0.28605117611917025,-1.2374595909767032,0
+fidelity_single,ranked_original_d08,889,Laminarin (Ref: H11),127,ranked_original_d08,1,0,-0.887008130037538,0.28605117611917025,-1.1730593061567083,0
+fidelity_single,ranked_original_d08,892,Imazapyr,26,ranked_original_d08,1,0,-1.0213359160996731,0.28605117611917025,-1.3073870922188433,0
+fidelity_single,ranked_original_d08,903,N-(Phenylmethyl)-1H-purin-6-amine,248,ranked_original_d08,1,0,-0.8307821324762741,0.28605117611917025,-1.1168333085954443,0
+fidelity_single,ranked_original_d08,909,Nepetalactone,245,ranked_original_d08,1,0,-1.0176677728042238,0.28605117611917025,-1.303718948923394,0
+fidelity_single,ranked_original_d08,912,Desmetryn (Ref: G 34360),19,ranked_original_d08,1,0,-0.9215173924166109,0.28605117611917025,-1.207568568535781,0
+fidelity_single,ranked_original_d08,924,Bentazone,239,ranked_original_d08,1,0,-0.972548274392088,0.28605117611917025,-1.2585994505112583,0
+fidelity_single,ranked_original_d08,929,"3-[2,4-Dichloro-5-(1-methylethoxy)phenyl]-5-(1,1-dimethylethyl)-1,3,4-oxadiazol-2(3H)-one",67,ranked_original_d08,1,0,-0.6128908163720473,0.28605117611917025,-0.8989419924912176,0
+fidelity_single,ranked_original_d08,937,Lineatin,230,ranked_original_d08,1,0,-1.0845412959536795,0.28605117611917025,-1.3705924720728497,0
+fidelity_single,ranked_original_d08,938,Kinoprene,79,ranked_original_d08,1,0,-0.7171634143730485,0.28605117611917025,-1.0032145904922187,0
+fidelity_single,ranked_original_d08,944,Milbemectin (Ref: SL 8601),58,ranked_original_d08,1,1,0.4901562245370997,0.28605117611917025,0.20410504841792948,1
+fidelity_single,ranked_original_d08,956,"Tetrahydro-5,5-dimethyl-2(1H)-pyrimidio[3-[4-trifluoromethyl)phenyl]-1-[2-[4-(trifluoromethyl)phenyl]ethenyl]-2-propenylidene]hydrazone",222,ranked_original_d08,1,0,1.0870277564550141,0.28605117611917025,0.800976580335844,1
+fidelity_single,ranked_original_d08,959,Siglure,117,ranked_original_d08,1,0,-0.8754688161214622,0.28605117611917025,-1.1615199922406325,0
+fidelity_single,ranked_original_d08,961,Bensultap (Ref: OMS 3011),219,ranked_original_d08,1,0,-0.9119078263675493,0.28605117611917025,-1.1979590024867195,0
+fidelity_single,ranked_original_d08,970,Pefurazoate (Ref: UR-0003),213,ranked_original_d08,1,0,-1.1987836940556766,0.28605117611917025,-1.4848348701748468,0
+fidelity_single,ranked_original_d08,983,Pyrimidifen,205,ranked_original_d08,1,1,-0.6992850979523876,0.28605117611917025,-0.9853362740715579,0
+fidelity_single,ranked_original_d08,989,[N(Z)]-N-[3-[(6-Chloro-3-pyridinyl)methyl]-2-thiazolidinylidene]cyanamide,47,ranked_original_d08,1,0,-0.877128196346508,0.28605117611917025,-1.1631793724656783,0
+fidelity_single,ranked_original_d08,992,N-(Cyano-2-thienylmethyl)-4-ethyl-2-(ethylamino)-5-thiazolecarboxamide,200,ranked_original_d08,1,0,-0.8055915605145201,0.28605117611917025,-1.0916427366336903,0
+fidelity_single,ranked_original_d08,997,Thenylchlor (Ref: NSK 850),6,ranked_original_d08,1,0,-0.6344593505465563,0.28605117611917025,-0.9205105266657265,0
+fidelity_single,ranked_original_d08,1007,Cyflufenamid (Ref: NF 149),195,ranked_original_d08,1,0,-0.2916701696284075,0.28605117611917025,-0.5777213457475778,0
+fidelity_single,ranked_original_d08,1011,Spinosad (Ref: XDE 105),110,ranked_original_d08,1,1,0.1812463470979554,0.28605117611917025,-0.10480482902121485,0
+fidelity_single,ranked_original_d08,1023,"1-[4-[4-[5-(2,6-Difluorophenyl)-4,5-dihydro-3-isoxazolyl]-2-thiazolyl]-1-piperidinyl]-2-[5-methyl-3-(trifluoromethyl)-1H-pyrazol-1-yl]ethanone",187,ranked_original_d08,1,0,0.7674870893471742,0.28605117611917025,0.481435913228004,1
+fidelity_single,ranked_original_d08,1034,Maltodextrin,178,ranked_original_d08,1,0,-0.7963848905068944,0.28605117611917025,-1.0824360666260646,0
+fidelity_single,ranked_original_d08,2,Para-cymene,460,ranked_original_d08,2,0,-0.7859669260267852,0.30736270066620697,-1.0933296266929922,0
+fidelity_single,ranked_original_d08,8,Orange oil,107,ranked_original_d08,2,0,-0.5034652895790943,0.30736270066620697,-0.8108279902453013,0
+fidelity_single,ranked_original_d08,18,"3-[(Dimethoxyphosphinyl)oxy]-2-butenoic acid, Methyl ester",56,ranked_original_d08,2,1,1.178751961165056,0.30736270066620697,0.8713892604988491,1
+fidelity_single,ranked_original_d08,33,5-Methyl-2-(1-methylethyl)phenol,452,ranked_original_d08,2,0,-0.8624620967347605,0.30736270066620697,-1.1698247974009675,0
+fidelity_single,ranked_original_d08,34,"N-Butyl-N-ethyl-2,6-dinitro-4-(trifluoromethyl)benzenamine",23,ranked_original_d08,2,0,-0.7126748680062631,0.30736270066620697,-1.02003756867247,0
+fidelity_single,ranked_original_d08,37,Carvone,177,ranked_original_d08,2,0,-0.7674995281454384,0.30736270066620697,-1.0748622288116454,0
+fidelity_single,ranked_original_d08,50,Tetraethyl ester diphosphoric acid,40,ranked_original_d08,2,1,0.45871392664597455,0.30736270066620697,0.15135122597976758,1
+fidelity_single,ranked_original_d08,51,Chlorobenzilate (Ref: ENT 18596),75,ranked_original_d08,2,1,-0.7155726953224297,0.30736270066620697,-1.0229353959886367,0
+fidelity_single,ranked_original_d08,55,Alpha-terpineol,107,ranked_original_d08,2,0,-0.676890167857171,0.30736270066620697,-0.984252868523378,0
+fidelity_single,ranked_original_d08,67,1-Methyl-2-pyrrolidinone,446,ranked_original_d08,2,0,-1.056575476282224,0.30736270066620697,-1.363938176948431,0
+fidelity_single,ranked_original_d08,81,Tridemorph (Ref: BAS 2205-F),441,ranked_original_d08,2,0,-0.6422001484774951,0.30736270066620697,-0.949562849143702,0
+fidelity_single,ranked_original_d08,97,"3,5-Dimethyl-4-(methylthio)phenol, Methylcarbamate",30,ranked_original_d08,2,1,-0.9018082718152334,0.30736270066620697,-1.2091709724814403,0
+fidelity_single,ranked_original_d08,108,2-aminobutane,436,ranked_original_d08,2,0,-0.911086821645493,0.30736270066620697,-1.2184495223117,0
+fidelity_single,ranked_original_d08,114,1-naphthylacetamide,173,ranked_original_d08,2,0,-1.284884636634719,0.30736270066620697,-1.592247337300926,0
+fidelity_single,ranked_original_d08,115,Tribenuron-methyl (Ref: DPX L5300),2,ranked_original_d08,2,1,-1.1083787072133289,0.30736270066620697,-1.4157414078795358,0
+fidelity_single,ranked_original_d08,118,2-naphthyloxyacetic acid,172,ranked_original_d08,2,0,-1.3230053613780948,0.30736270066620697,-1.6303680620443017,0
+fidelity_single,ranked_original_d08,140,Tribufos,40,ranked_original_d08,2,0,1.893031775869427,0.30736270066620697,1.58566907520322,1
+fidelity_single,ranked_original_d08,166,Fosetyl,425,ranked_original_d08,2,0,-0.6753025091861717,0.30736270066620697,-0.9826652098523787,0
+fidelity_single,ranked_original_d08,177,"Phosphorodithioic acid O-ethyl S,S-dipropyl ester",40,ranked_original_d08,2,1,1.4925080672656135,0.30736270066620697,1.1851453665994065,1
+fidelity_single,ranked_original_d08,216,Dimetilan,167,ranked_original_d08,2,1,-1.1825337074531843,0.30736270066620697,-1.4898964081193913,0
+fidelity_single,ranked_original_d08,229,"4-(Dimethylamino)-3,5-dimethylphenol, Methylcarbamate(ester)",30,ranked_original_d08,2,1,-1.0612836757149617,0.30736270066620697,-1.3686463763811687,0
+fidelity_single,ranked_original_d08,235,"4-(Dimethylamino)-3-methylphenol, Methylcarbamate (ester)",30,ranked_original_d08,2,1,-1.1381401299221023,0.30736270066620697,-1.4455028305883093,0
+fidelity_single,ranked_original_d08,240,"N,N-dimethylcarbamic acid 3-methyl-1-(1-methylethyl)-1H-pyrazol-5-yl ester",167,ranked_original_d08,2,1,-1.154377708503552,0.30736270066620697,-1.461740409169759,0
+fidelity_single,ranked_original_d08,241,"2,6-Dinitro-N,N-dipropyl-4-(trifluoromethyl)benzenamine",23,ranked_original_d08,2,0,-0.7131236877540479,0.30736270066620697,-1.0204863884202549,0
+fidelity_single,ranked_original_d08,246,"Phosphoric acid, (1E)-3-(Dimethylamino)-1-methyl-3-oxo-1-propen-1-yl dimethyl ester",56,ranked_original_d08,2,1,1.1336510433391522,0.30736270066620697,0.8262883426729453,1
+fidelity_single,ranked_original_d08,249,Gibberellins,124,ranked_original_d08,2,0,-0.4399527602721589,0.30736270066620697,-0.7473154609383659,0
+fidelity_single,ranked_original_d08,251,XMC (Ref: H 69),30,ranked_original_d08,2,1,-1.0852190179623227,0.30736270066620697,-1.3925817186285296,0
+fidelity_single,ranked_original_d08,253,Kasugamycin hydrochloride hydrate,412,ranked_original_d08,2,0,-0.10537938306610872,0.30736270066620697,-0.4127420837323157,0
+fidelity_single,ranked_original_d08,254,Alpha-endosulfan,411,ranked_original_d08,2,1,-0.0021474345581316,0.30736270066620697,-0.30951013522433857,0
+fidelity_single,ranked_original_d08,262,"Phosphoric acid, 2-Chloro-1-(2,4-dichlorophenyl)ethenyl diethyl ester",98,ranked_original_d08,2,1,1.9700554050259411,0.30736270066620697,1.6626927043597342,1
+fidelity_single,ranked_original_d08,265,Bromopropylate (Ref: GS 19851),75,ranked_original_d08,2,0,-0.1776518439127992,0.30736270066620697,-0.48501454457900617,0
+fidelity_single,ranked_original_d08,275,Monocrotophos (Ref: ENT 27129),56,ranked_original_d08,2,1,1.1608335039455513,0.30736270066620697,0.8534708032793443,1
+fidelity_single,ranked_original_d08,281,3-methyl-5-(1-methylethyl)phenol 1-(N-methylcarbamate)  ,30,ranked_original_d08,2,1,-0.9153073680752426,0.30736270066620697,-1.2226700687414496,0
+fidelity_single,ranked_original_d08,283,(2E)-3-[(Dimethoxyphosphinyl)oxy]-2-butenoic acid 1-phenylethyl ester,56,ranked_original_d08,2,1,1.2533589866716328,0.30736270066620697,0.9459962860054258,1
+fidelity_single,ranked_original_d08,291,"Phosphoric acid (1Z)-2-chloro-1-(2,4,5-trichlorophenyl)ethenyl dimethyl ester",98,ranked_original_d08,2,1,2.068260913689474,0.30736270066620697,1.7608982130232669,1
+fidelity_single,ranked_original_d08,301,Benazolin (Ref: RD 7693),403,ranked_original_d08,2,0,-1.2252698036351424,0.30736270066620697,-1.5326325043013493,0
+fidelity_single,ranked_original_d08,325,N-(2-Methylcyclohexyl)-N'-phenylurea,396,ranked_original_d08,2,0,-0.675039002538802,0.30736270066620697,-0.982401703205009,0
+fidelity_single,ranked_original_d08,344,Isopropalin (Ref: EL-179),23,ranked_original_d08,2,1,-0.8125713581037113,0.30736270066620697,-1.1199340587699183,0
+fidelity_single,ranked_original_d08,359,Fluchloralin (Ref: BAS 392H),23,ranked_original_d08,2,0,-0.7269496373950686,0.30736270066620697,-1.0343123380612755,0
+fidelity_single,ranked_original_d08,365,Methyl cyclohexenone,388,ranked_original_d08,2,0,-0.9055602000605516,0.30736270066620697,-1.2129229007267586,0
+fidelity_single,ranked_original_d08,378,"N-Ethyl-N-(2-methyl-2-propenyl)-2,6-dinitro-4-(trifluoromethyl)benzenamine",23,ranked_original_d08,2,0,-0.6980413563178915,0.30736270066620697,-1.0054040569840985,0
+fidelity_single,ranked_original_d08,389,alpha-Cyclopropyl-alpha-(4-methoxyphenyl)-5-pyrimidinemethanol,382,ranked_original_d08,2,0,-1.2972441137710478,0.30736270066620697,-1.6046068144372547,0
+fidelity_single,ranked_original_d08,408,Akton,98,ranked_original_d08,2,1,2.0836457709608807,0.30736270066620697,1.7762830702946737,1
+fidelity_single,ranked_original_d08,413,Furalaxyl (Ref: IPE 134),62,ranked_original_d08,2,1,-1.0513919252034887,0.30736270066620697,-1.3587546258696956,0
+fidelity_single,ranked_original_d08,425,"2,6-Dinitro-N1,N1-dipropyl-4-(trifluoromethyl)-1,3-benzenediamine",23,ranked_original_d08,2,0,-0.6798940843650767,0.30736270066620697,-0.9872567850312837,0
+fidelity_single,ranked_original_d08,426,Dienochlor (Ref: SAN 804),377,ranked_original_d08,2,0,2.1417304856357715,0.30736270066620697,1.8343677849695645,1
+fidelity_single,ranked_original_d08,439,Fenpropidin (Ref: CGA 114900),156,ranked_original_d08,2,1,-0.2920528208556883,0.30736270066620697,-0.5994155215218953,0
+fidelity_single,ranked_original_d08,461,"(4aS)-7-Chloro-2,5-dihydro-2-[[(methoxycarbonyl)[4-(trifluoromethoxy)phenyl]amino]carbonyl]indeno[1,2-e][1,3,4]oxadiazine-4a(3H)-carboxylic acid methyl ester",371,ranked_original_d08,2,1,-0.018928118179592168,0.30736270066620697,-0.32629081884579914,0
+fidelity_single,ranked_original_d08,487,"(2R,6S)-rel-4-[3-[4-(1,1-Dimethylethyl)phenyl]-2-methylpropyl]-2,6-dimethylmorpholine  ",156,ranked_original_d08,2,0,-0.3862684110681043,0.30736270066620697,-0.6936311117343112,0
+fidelity_single,ranked_original_d08,505,Benfuracarb,81,ranked_original_d08,2,1,-0.5706645646297313,0.30736270066620697,-0.8780272652959382,0
+fidelity_single,ranked_original_d08,514,Sulfluramid (Ref: GX 071),360,ranked_original_d08,2,1,0.3156502700248085,0.30736270066620697,0.008287569358601532,1
+fidelity_single,ranked_original_d08,515,"3-(N-butyl-N-acetyl)-aminopropionic acid, ethyl ester (Ref: OMS 3065)",150,ranked_original_d08,2,0,-1.2710925292966566,0.30736270066620697,-1.5784552299628636,0
+fidelity_single,ranked_original_d08,523,Thifensulfuron-methyl (Ref: DPX M6316),2,ranked_original_d08,2,1,-0.8691907758761355,0.30736270066620697,-1.1765534765423424,0
+fidelity_single,ranked_original_d08,526,"2-Chloro-N-[2,6-dinitro-4-(trifluoromethyl)phenyl]-N-ethyl-6-fluorobenzenemethanamine",23,ranked_original_d08,2,0,-0.19071424144931814,0.30736270066620697,-0.4980769421155251,0
+fidelity_single,ranked_original_d08,541,"[[2-Chloro-4-fluoro-5-[(tetrahydro-3-oxo-1H,3H-[1,3,4]thiadiazolo [3,4-a]pyridazin-1-ylidine)amino]phenyl]thioacetic acid methyl ester",113,ranked_original_d08,2,0,-0.8118567801205723,0.30736270066620697,-1.1192194807867792,0
+fidelity_single,ranked_original_d08,551,Prohexadione,353,ranked_original_d08,2,0,-0.8798307071027898,0.30736270066620697,-1.1871934077689967,0
+fidelity_single,ranked_original_d08,584,"(2R)-2-[4-(4-Cyano-2-fluorophenoxy)phenoxy]propanoic acid, Butyl ester",46,ranked_original_d08,2,0,-0.7728957376812629,0.30736270066620697,-1.0802584383474698,0
+fidelity_single,ranked_original_d08,586,"N2-[1,1-Dimethyl-2-(methylsulfonyl)ethyl]-3-iodo-N1-[2-methyl-4-[1,2,2,2-tetrafluoro-1-(trifluoromethyl)ethyl]phenyl]-1,2-benzenedicarboxamide",346,ranked_original_d08,2,0,1.2023195071516257,0.30736270066620697,0.8949568064854188,1
+fidelity_single,ranked_original_d08,589,(2-Oxo-3-thiazolidinyl)phosphonothioic acid O-ethyl S-(1-methylpropyl)ester,153,ranked_original_d08,2,1,0.2716316488957409,0.30736270066620697,-0.035731051770466093,0
+fidelity_single,ranked_original_d08,593,Sulfentrazone (Ref: FMC 97285),90,ranked_original_d08,2,0,-0.9965235981471983,0.30736270066620697,-1.3038862988134052,0
+fidelity_single,ranked_original_d08,598,"alpha,2-Dichloro-5-[4-(difluoromethyl)-4,5-dihydro-3-methyl-5-oxo-1H-1,2,4-triazol-1-yl]-4-fluorobenzenepropanoic acid, Ethyl ester",90,ranked_original_d08,2,0,-0.8834089311098152,0.30736270066620697,-1.1907716317760222,0
+fidelity_single,ranked_original_d08,599,Benoxacor (Ref: CGA 154281),340,ranked_original_d08,2,0,-0.9276559051769508,0.30736270066620697,-1.2350186058431578,0
+fidelity_single,ranked_original_d08,603,Cadusafos (Ref: FMC 67825),40,ranked_original_d08,2,1,1.7701395436008651,0.30736270066620697,1.4627768429346582,1
+fidelity_single,ranked_original_d08,609,Triflusulfuron-methyl (Ref: DPX 66037),7,ranked_original_d08,2,0,-0.8584822910955223,0.30736270066620697,-1.1658449917617293,0
+fidelity_single,ranked_original_d08,623,Oryctalure,150,ranked_original_d08,2,0,-0.9963546828871168,0.30736270066620697,-1.3037173835533238,0
+fidelity_single,ranked_original_d08,624,Alanycarb,149,ranked_original_d08,2,1,-0.7420431259633906,0.30736270066620697,-1.0494058266295976,0
+fidelity_single,ranked_original_d08,636,"5-Methyl-5-(4-phenoxyphenyl)-3-(phenylamino)-2,4-oxazolidinedione",334,ranked_original_d08,2,1,-0.536277384375647,0.30736270066620697,-0.843640085041854,0
+fidelity_single,ranked_original_d08,661,"alpha,2-Dichloro-5-[4-(difluoromethyl)-4,5-dihydro-3-methyl-5-oxo-1H-1,2,4-triazol-1-yl]-4-fluorobenzenepropanoic acid",90,ranked_original_d08,2,0,-0.9909095680055406,0.30736270066620697,-1.2982722686717476,0
+fidelity_single,ranked_original_d08,670,Pyridalyl (Ref: S-1812),322,ranked_original_d08,2,0,0.6161995401939491,0.30736270066620697,0.3088368395277421,1
+fidelity_single,ranked_original_d08,677,"(5S)-3,5-Dihydro-5-methyl-2-(methylthio)-5-phenyl-3-(phenylamino)-4H-imidazol-4-one",319,ranked_original_d08,2,0,-0.8002880762546534,0.30736270066620697,-1.1076507769208603,0
+fidelity_single,ranked_original_d08,707,Sucrose octanoate,311,ranked_original_d08,2,0,-0.7382025994168684,0.30736270066620697,-1.0455653000830754,0
+fidelity_single,ranked_original_d08,710,Zarilamid (Ref: ICIA001),75,ranked_original_d08,2,1,-1.1700012559788506,0.30736270066620697,-1.4773639566450576,0
+fidelity_single,ranked_original_d08,716,Alloxydim,309,ranked_original_d08,2,0,-0.8897193698278203,0.30736270066620697,-1.1970820704940273,0
+fidelity_single,ranked_original_d08,762,"Carbonic acid, cis-3-(2,5-Dimethylphenyl)-8-methoxy-2-oxo-1-azaspiro[4.5]dec-3-en-4-yl ethyl ester",302,ranked_original_d08,2,0,-0.4382574939302133,0.30736270066620697,-0.7456201945964203,0
+fidelity_single,ranked_original_d08,766,"2-Chloro-5-[3,6-dihydro-3-methyl-2,6-dioxo-4-(trifluoromethyl-1(2H)-pyrimidinyl]-4-fluoro-N-[[methyl(1-methylethyl)amino]sulfonyl]benzamide",130,ranked_original_d08,2,0,-0.7943256022446965,0.30736270066620697,-1.1016883029109035,0
+fidelity_single,ranked_original_d08,777,"2-[1-[2-[[(3,5-Difluorophenyl)amino]carbonyl]hydrazinylidene]ethyl]-3-pyridinecarboxylic acid",297,ranked_original_d08,2,0,-0.983402354665734,0.30736270066620697,-1.290765055331941,0
+fidelity_single,ranked_original_d08,790,Furalaxyl-M,62,ranked_original_d08,2,1,-0.42858160421866476,0.30736270066620697,-0.7359443048848717,0
+fidelity_single,ranked_original_d08,791,"N-{2-[(4,6-Dimethoxypyrimidin-2-yl)(hydroxy)methyl]-6-(methoxymethyl)phenyl}-1,1-difluoromethanesulfonamide",294,ranked_original_d08,2,0,-1.2956441571085255,0.30736270066620697,-1.6030068577747325,0
+fidelity_single,ranked_original_d08,793,"4-[[(6-Chloro-3-pyridinyl)methyl](2,2-difluoroethyl)amino]-2(5H)-furanone",292,ranked_original_d08,2,1,-1.1988093050289281,0.30736270066620697,-1.506172005695135,0
+fidelity_single,ranked_original_d08,810,Triafamone (Ref: AE 1887198),286,ranked_original_d08,2,0,-1.3133473848429587,0.30736270066620697,-1.6207100855091656,0
+fidelity_single,ranked_original_d08,819,"Methyl N-[2-({2-chloro-4-fluoro-5-[3-methyl-2,6-dioxo-4-(trifluoromethyl)-3,6-dihydropyrimidin-1(2H)-yl]phenyl}sulfanyl)propanoyl]-beta-alaninate",130,ranked_original_d08,2,1,-0.6969032454951813,0.30736270066620697,-1.0042659461613883,0
+fidelity_single,ranked_original_d08,825,Benzyl 4-amino-3-chloro-6-(4-chloro-2-fluoro-3-methoxyphenyl)-5-fluoropyridine-2-carboxylate,83,ranked_original_d08,2,0,-0.04556843090683582,0.30736270066620697,-0.3529311315730428,0
+fidelity_single,ranked_original_d08,831,Nicotine,281,ranked_original_d08,2,0,-1.1363097253694656,0.30736270066620697,-1.4436724260356726,0
+fidelity_single,ranked_original_d08,842,Strychnine,277,ranked_original_d08,2,0,-0.8063053284312369,0.30736270066620697,-1.113668029097444,0
+fidelity_single,ranked_original_d08,850,Dimethyl disulfide,273,ranked_original_d08,2,0,-0.8360531221074661,0.30736270066620697,-1.143415822773673,0
+fidelity_single,ranked_original_d08,859,Dithianon (Ref: BAS 216F),267,ranked_original_d08,2,0,-0.5547934875757159,0.30736270066620697,-0.8621561882419229,0
+fidelity_single,ranked_original_d08,863,Carbosulfan (Ref: OMS 3022),81,ranked_original_d08,2,1,-0.3506364212367101,0.30736270066620697,-0.6579991219029171,0
+fidelity_single,ranked_original_d08,884,"4-[(2R)-2-[(1S,3S,5S)-3,5-Dimethyl-2-oxocyclohexyl]-2-hydroxyethyl]-2,6-piperidinedione",257,ranked_original_d08,2,0,-0.7981261306153504,0.30736270066620697,-1.1054888312815574,0
+fidelity_single,ranked_original_d08,895,Gibberellic acid,124,ranked_original_d08,2,0,-0.5315520257031698,0.30736270066620697,-0.8389147263693768,0
+fidelity_single,ranked_original_d08,896,ACC,251,ranked_original_d08,2,0,-0.8930186059822853,0.30736270066620697,-1.2003813066484923,0
+fidelity_single,ranked_original_d08,914,"3-[(Dimethoxyphosphinyl)oxy]-2-pentenedioic acid, Dimethyl ester",56,ranked_original_d08,2,1,1.1367097014270398,0.30736270066620697,0.8293470007608328,1
+fidelity_single,ranked_original_d08,922,Metribuzin (Ref: DPX G2504),240,ranked_original_d08,2,0,-1.0733107521492764,0.30736270066620697,-1.3806734528154834,0
+fidelity_single,ranked_original_d08,923,Oryzalin (Ref: EL 119),23,ranked_original_d08,2,0,-0.9950818522766776,0.30736270066620697,-1.3024445529428845,0
+fidelity_single,ranked_original_d08,933,Jasmonic acid,232,ranked_original_d08,2,0,-0.9116107031645422,0.30736270066620697,-1.2189734038307491,0
+fidelity_single,ranked_original_d08,947,"1,7-dioxaspiro(5.5)undecane",226,ranked_original_d08,2,0,-0.8238671310292043,0.30736270066620697,-1.1312298316954112,0
+fidelity_single,ranked_original_d08,951,"2,3-Dihydro-5,6-dimethyl-1,4-dithiin 1,1,4,4-tetraoxide",223,ranked_original_d08,2,0,-0.7374409062236227,0.30736270066620697,-1.0448036068898297,0
+fidelity_single,ranked_original_d08,953,Nitrothal-isopropyl (Ref: BAS 300 OOF),119,ranked_original_d08,2,0,-0.9566649681473143,0.30736270066620697,-1.2640276688135212,0
+fidelity_single,ranked_original_d08,965,Cinmethylin (Ref: BAS 684 H),216,ranked_original_d08,2,0,-0.49110255961486704,0.30736270066620697,-0.798465260281074,0
+fidelity_single,ranked_original_d08,976,Ecolyst (Ref: HSDB 7282),209,ranked_original_d08,2,0,-1.2287418528819947,0.30736270066620697,-1.5361045535482016,0
+fidelity_single,ranked_original_d08,986,Fluthiacet,113,ranked_original_d08,2,0,-0.808958414692813,0.30736270066620697,-1.11632111535902,0
+fidelity_single,ranked_original_d08,1001,Di-1-p-menthene,107,ranked_original_d08,2,0,0.5335932230922404,0.30736270066620697,0.22623052242603348,1
+fidelity_single,ranked_original_d08,1005,"alpha-Methyl-omega-[3-[1,3,3,3-tetramethyl-1-[(trimethylsilyl)oxy]-1-disiloxanyl]propoxy]poly(oxy-1,2-ethanediyl)",196,ranked_original_d08,2,0,-0.9749383023176028,0.30736270066620697,-1.2823010029838098,0
+fidelity_single,ranked_original_d08,1020,Sabadilla (Ref: ENT 123 ),188,ranked_original_d08,2,0,0.3731433968151867,0.30736270066620697,0.06578069614897974,1
+fidelity_single,ranked_original_d08,1026,Triflumezopyrim (Ref: DPX-RAB55),186,ranked_original_d08,2,1,-0.7570224453116596,0.30736270066620697,-1.0643851459778666,0
+fidelity_single,ranked_original_d08,1030,1-({1-Ethyl-4-[4-(methanesulfonyl)-3-(2-methoxyethoxy)-2-methylbenzoyl]-1H-pyrazol-5-yl}oxy)ethyl methyl carbonate,182,ranked_original_d08,2,0,-1.214777674177582,0.30736270066620697,-1.522140374843789,0
+fidelity_single,ranked_original_d08,20,Neburon,3,ranked_original_d08,3,0,-0.7705037260720234,0.8679781123594251,-1.6384818384314486,0
+fidelity_single,ranked_original_d08,29,"1,8-cineole",453,ranked_original_d08,3,0,-0.9629308874734529,0.8679781123594251,-1.830908999832878,0
+fidelity_single,ranked_original_d08,31,"N'-(3,4-Dichlorophenyl)-N-methoxy-N-methylurea",3,ranked_original_d08,3,0,-0.9523824017633354,0.8679781123594251,-1.8203605141227606,0
+fidelity_single,ranked_original_d08,36,"2-[(Trichloromethyl)thio]-1H-isoindole-1,3(2H)dione",80,ranked_original_d08,3,0,-0.8111157766459999,0.8679781123594251,-1.679093889005425,0
+fidelity_single,ranked_original_d08,39,"N-(3,4-Dichlorophenyl)propanamide",42,ranked_original_d08,3,0,-0.9319432507091071,0.8679781123594251,-1.7999213630685322,0
+fidelity_single,ranked_original_d08,42,"N'-(3,4-Dichlorophenyl)-N,N-dimethylurea",3,ranked_original_d08,3,0,-0.960862332933848,0.8679781123594251,-1.8288404452932732,0
+fidelity_single,ranked_original_d08,78,Trichlorfon (Ref: OMS 800),443,ranked_original_d08,3,1,-0.24267802971459837,0.8679781123594251,-1.1106561420740235,0
+fidelity_single,ranked_original_d08,87,As-(4-Aminophenyl)arsonic acid,439,ranked_original_d08,3,0,-1.1536780145060648,0.8679781123594251,-2.02165612686549,0
+fidelity_single,ranked_original_d08,92,Penconazole (Ref: CGA 71818),27,ranked_original_d08,3,1,-0.8183146913409568,0.8679781123594251,-1.686292803700382,0
+fidelity_single,ranked_original_d08,93,Dichlone (Ref: USR 604),165,ranked_original_d08,3,0,-0.9777522312176375,0.8679781123594251,-1.8457303435770627,0
+fidelity_single,ranked_original_d08,101,"1-(4-Chlorophenoxy)-3,3-dimethyl-1-(1H-1,2,4-triazol-1-yl)-2-butanone",27,ranked_original_d08,3,0,-0.9141165718194627,0.8679781123594251,-1.7820946841788878,0
+fidelity_single,ranked_original_d08,125,[2-[[[1-(4-Chlorophenyl)-1H-pyrazol-3-yl]oxy]methyl]phenyl]methoxycarbamic acid methyl ester,111,ranked_original_d08,3,0,-0.7749663644816599,0.8679781123594251,-1.642944476841085,0
+fidelity_single,ranked_original_d08,145,"2-[(1,1-Dimethylethyl)imino]tetrahydro-3-(1-methylethyl)-5-phenyl-4H-1,3,5-thiadiazin-4-one",430,ranked_original_d08,3,0,-0.5625404996549149,0.8679781123594251,-1.43051861201434,0
+fidelity_single,ranked_original_d08,146,"1,4,5,6,7,8,8-Heptachloro-3a,4,7,7a-tetrahydro-4,7-methano-1H-indene",59,ranked_original_d08,3,1,-0.4492836783012669,0.8679781123594251,-1.317261790660692,0
+fidelity_single,ranked_original_d08,147,"2-(2,4,5-Trichlorophenoxy)acetic acid, Butyl ester",16,ranked_original_d08,3,0,-0.7265467756288116,0.8679781123594251,-1.5945248879882368,0
+fidelity_single,ranked_original_d08,148,"(1R,4S,4aS,5S,8R,8aR)-rel-1,2,3,4,10,10-Hexachloro-1,4,4a,5,8,8a-hexahydro-1,4:5,8-dimethanonaphthalene",59,ranked_original_d08,3,1,-0.45686236416992,0.8679781123594251,-1.3248404765293451,0
+fidelity_single,ranked_original_d08,154,"(1aR,2R,2aS,3S,6R,6aR,7S,7aS)-rel-3,4,5,6,9,9-Hexachloro-1a,2,2a,3,6,6a,7,7a-octahydro-2,7:3,6-dimethanonaphth[2,3-b]oxirene ",59,ranked_original_d08,3,1,-0.5703734055561788,0.8679781123594251,-1.438351517915604,0
+fidelity_single,ranked_original_d08,158,"alpha-(4-(1,1,3,3-Tetramethylbutyl)phenyl)-omega-hydroxypoly(oxy-1,2-ethanediyl)",428,ranked_original_d08,3,0,-0.8870683477273785,0.8679781123594251,-1.7550464600868037,0
+fidelity_single,ranked_original_d08,173,Chlorbenside (Ref: ENT 20696),52,ranked_original_d08,3,0,-0.546990252455135,0.8679781123594251,-1.4149683648145601,0
+fidelity_single,ranked_original_d08,175,"Phosphorothioic acid, S-[2-(Ethylsulfinyl)ethyl] O,O-dimethyl ester",38,ranked_original_d08,3,1,1.0509582486095097,0.8679781123594251,0.18298013625008458,1
+fidelity_single,ranked_original_d08,176,"N'-(4-chlorophenyl)-N,N-dimethylurea",3,ranked_original_d08,3,0,-1.0305876611279403,0.8679781123594251,-1.8985657734873653,0
+fidelity_single,ranked_original_d08,192,"6-Chloro-N,N'-diethyl-1,3,5-triazine-2,4-diamine",8,ranked_original_d08,3,0,-1.1165603904275085,0.8679781123594251,-1.9845385027869336,0
+fidelity_single,ranked_original_d08,196,"6-Chloro-N2,N4-bis(1-methylethyl)-1,3,5-triazine-2,4-diamine",8,ranked_original_d08,3,0,-1.049763676903195,0.8679781123594251,-1.91774178926262,0
+fidelity_single,ranked_original_d08,202,Methazole (Ref: VCS-438),421,ranked_original_d08,3,0,-1.1354300215375515,0.8679781123594251,-2.0034081338969765,0
+fidelity_single,ranked_original_d08,211,"6-Methoxy-N2,N4-bis(1-methylethyl)-1,3,5-triazine-2,4-diamine",8,ranked_original_d08,3,0,-1.095274893218258,0.8679781123594251,-1.9632530055776831,0
+fidelity_single,ranked_original_d08,217,"N2-Ethyl-N4-(1-methylethyl)-6-(methylthio)-1,3,5-triazine-2,4-diamine",8,ranked_original_d08,3,0,-0.9978581437260664,0.8679781123594251,-1.8658362560854915,0
+fidelity_single,ranked_original_d08,218,"6-Chloro-N-ethyl-N'-(1-methylethyl)-1,3,5-triazine-2,4-diamine",8,ranked_original_d08,3,0,-1.08783098326049,0.8679781123594251,-1.955809095619915,0
+fidelity_single,ranked_original_d08,220,"N2,N4-Bis(1-methylethyl)-6-(methylthio)-1,3,5-triazine-2,4-diamine",8,ranked_original_d08,3,0,-0.9595288343590002,0.8679781123594251,-1.8275069467184253,0
+fidelity_single,ranked_original_d08,226,Trietazine (Ref: G 27901),8,ranked_original_d08,3,0,-1.0784937745508338,0.8679781123594251,-1.9464718869102589,0
+fidelity_single,ranked_original_d08,227,Vamidothion (Ref: ENT 26613),38,ranked_original_d08,3,1,1.1074813258217058,0.8679781123594251,0.23950321346228065,1
+fidelity_single,ranked_original_d08,230,"1,1a,3,3a,4,5,5,5a,5b,6-Decachlorooctahydro-1,3,4-metheno-2H-cyclobuta[cd]pentalen-2-one",121,ranked_original_d08,3,1,-0.32573671064907994,0.8679781123594251,-1.193714823008505,0
+fidelity_single,ranked_original_d08,238,"N-Cyclopropyl-1,3,5-triazine-2,4,6-triamine",415,ranked_original_d08,3,0,-1.0022489322930992,0.8679781123594251,-1.8702270446525242,0
+fidelity_single,ranked_original_d08,239,Chloroxuron (Ref: C 1983),3,ranked_original_d08,3,0,-0.8096246618327604,0.8679781123594251,-1.6776027741921855,0
+fidelity_single,ranked_original_d08,242,Methyl trithion,52,ranked_original_d08,3,1,1.4317982219530168,0.8679781123594251,0.5638201095935916,1
+fidelity_single,ranked_original_d08,252,Monolinuron (Ref: HOE 002747),3,ranked_original_d08,3,0,-1.0236082405180527,0.8679781123594251,-1.8915863528774777,0
+fidelity_single,ranked_original_d08,257,Captafol (Ref: Ortho-5865),80,ranked_original_d08,3,0,-0.6208676639456846,0.8679781123594251,-1.4888457763051097,0
+fidelity_single,ranked_original_d08,266,"Phosphorothioic acid, O,O-Diethyl O(4-methylsulfinyl)phenyl)ester",103,ranked_original_d08,3,1,1.0938862287692805,0.8679781123594251,0.22590811640985542,1
+fidelity_single,ranked_original_d08,268,Terbuthylazine,8,ranked_original_d08,3,0,-1.0330538083168201,0.8679781123594251,-1.9010319206762452,0
+fidelity_single,ranked_original_d08,271,Quinoclamine,165,ranked_original_d08,3,0,-1.0215770344019803,0.8679781123594251,-1.8895551467614053,0
+fidelity_single,ranked_original_d08,278,"3-Cyclohexyl-6-(dimethylamino)-1-methyl-1,3,5-triazine-2,4-(1H,3H)dione",407,ranked_original_d08,3,0,-1.0299684237175855,0.8679781123594251,-1.8979465360770105,0
+fidelity_single,ranked_original_d08,279,Chlorbromuron (Ref: C6313),3,ranked_original_d08,3,0,-0.9334651770234145,0.8679781123594251,-1.8014432893828396,0
+fidelity_single,ranked_original_d08,284,"O,O-Dimethyl S-[2-(methylamino)-2-oxoethyl ester phosphorothioic acid",38,ranked_original_d08,3,1,1.0515750657768044,0.8679781123594251,0.18359695341737925,1
+fidelity_single,ranked_original_d08,285,"N,N-Dimethyl-N'-[3-(trifluoromethyl)phenyl]urea",3,ranked_original_d08,3,0,-0.9938866737472835,0.8679781123594251,-1.8618647861067086,0
+fidelity_single,ranked_original_d08,286,Metobromuron (Ref: C 3216),3,ranked_original_d08,3,0,-1.0249630426642005,0.8679781123594251,-1.8929411550236255,0
+fidelity_single,ranked_original_d08,287,"1,1-Dichloro-N-[(dimethylamino)sulfonyl]-1-fluoro-N-phenylmethanesulfenamide",158,ranked_original_d08,3,0,-0.7898993807181681,0.8679781123594251,-1.6578774930775932,0
+fidelity_single,ranked_original_d08,290,(1-Methylethyl)phosphoramidic acid ethyl-3-methyl-4-(methylthio)phenyl ester,164,ranked_original_d08,3,1,-0.01106974169737272,0.8679781123594251,-0.8790478540567979,0
+fidelity_single,ranked_original_d08,300,"Ethylphosphonodithioic acid, O-Ethyl S-phenyl ester",404,ranked_original_d08,3,1,0.05081703531315375,0.8679781123594251,-0.8171610770462714,0
+fidelity_single,ranked_original_d08,309,Looplure (Ref: ENT 33266),22,ranked_original_d08,3,0,-0.9800644992811377,0.8679781123594251,-1.8480426116405628,0
+fidelity_single,ranked_original_d08,320,"S-[2-(Ethylsulfonyl)ethyl]O,O-dimethyl ester phosphorothioic acid",38,ranked_original_d08,3,1,1.1196909670429671,0.8679781123594251,0.251712854683542,1
+fidelity_single,ranked_original_d08,321,Asulam (Ref: M&B 9057),397,ranked_original_d08,3,0,-0.9679627350744296,0.8679781123594251,-1.8359408474338548,0
+fidelity_single,ranked_original_d08,323,Metoxuron (Ref: SAN 6915H),3,ranked_original_d08,3,0,-1.0149646385960354,0.8679781123594251,-1.8829427509554604,0
+fidelity_single,ranked_original_d08,327,Monalide (Ref: SN 35830),3,ranked_original_d08,3,0,-0.8137752674655089,0.8679781123594251,-1.681753379824934,0
+fidelity_single,ranked_original_d08,332,"O,O-Dimethyl O-[2-(methylthio)ethyl]ester phosphorothioic acid mixt. with O,O-dimethyl S-[2-(methylthio)ethyl]phosphorothioate",38,ranked_original_d08,3,1,1.1666596519782255,0.8679781123594251,0.2986815396188004,1
+fidelity_single,ranked_original_d08,333,Cyanazine,8,ranked_original_d08,3,0,-1.0125490480196697,0.8679781123594251,-1.8805271603790947,0
+fidelity_single,ranked_original_d08,341,"2aR,3S,4S,4aR,5S,7aS,8S,10R,10aS,10bR)-10-(Acetyloxy)octahydro-3,5-dihydroxy-4-methyl-8-[[(2E)-2-methyl-1-oxo-2-buten-1-yl]oxy]-4-[(1aR,2S,3aS,6aS,7S,7aS)-3a,6a,7,7a-tetrahydro-6a-hydroxy-7a-methyl-2,7-methanofuro[2,3-b]oxireno[e]oxepin-1a(2H)-yl]-1H,7H-naptho[1,8-bc:4,4a-c']difuran-5,10a(8H)-dicarboxylic acid 5-10a-dimethyl ester",135,ranked_original_d08,3,1,-0.17586832638203184,0.8679781123594251,-1.043846438741457,0
+fidelity_single,ranked_original_d08,348,Chlorotoluron (Ref: C 2242),3,ranked_original_d08,3,0,-0.9952972560406365,0.8679781123594251,-1.8632753684000616,0
+fidelity_single,ranked_original_d08,349,8-dodecenol,22,ranked_original_d08,3,1,-1.0927878850641475,0.8679781123594251,-1.9607659974235725,0
+fidelity_single,ranked_original_d08,353,Diflubenzuron (Ref: OMS 1804),3,ranked_original_d08,3,1,-0.9647187066584609,0.8679781123594251,-1.832696819017886,0
+fidelity_single,ranked_original_d08,354,"Benzoyl chloride, (2,4,6-Trichlorophenyl)hydrazone",391,ranked_original_d08,3,1,-0.4919947379875572,0.8679781123594251,-1.3599728503469823,0
+fidelity_single,ranked_original_d08,356,Piperalin (Ref: HSDB 7058),390,ranked_original_d08,3,0,-0.6604393021547724,0.8679781123594251,-1.5284174145141975,0
+fidelity_single,ranked_original_d08,363,Codlemone (Ref: BAS 2851),22,ranked_original_d08,3,0,-1.0690532381942857,0.8679781123594251,-1.9370313505537107,0
+fidelity_single,ranked_original_d08,370,Dipropetryn (Ref: GC 16068),8,ranked_original_d08,3,0,-0.9434901984268719,0.8679781123594251,-1.811468310786297,0
+fidelity_single,ranked_original_d08,387,"5-Amino-1-[2,6-dichloro-4-(trifluoromethyl)phenyl]-4-[(trifluoromethyl)sulfinyl]-1H-pyrazole-3-carbonitrile",383,ranked_original_d08,3,1,-0.5697951641102267,0.8679781123594251,-1.4377732764696518,0
+fidelity_single,ranked_original_d08,406,Procymidone (Ref: S 7131),78,ranked_original_d08,3,0,-0.8535304589259683,0.8679781123594251,-1.7215085712853935,0
+fidelity_single,ranked_original_d08,412,Isoproturon (Ref: HOE 16410),3,ranked_original_d08,3,0,-0.9649834933379092,0.8679781123594251,-1.8329616056973344,0
+fidelity_single,ranked_original_d08,414,Difenoxuron (Ref: C3470),3,ranked_original_d08,3,0,-0.9184930410130806,0.8679781123594251,-1.7864711533725057,0
+fidelity_single,ranked_original_d08,416,Mefluidide (Ref: MBR 12325),378,ranked_original_d08,3,0,-0.9362995890594269,0.8679781123594251,-1.804277701418852,0
+fidelity_single,ranked_original_d08,417,(E)-dec-5-enyl acetate,22,ranked_original_d08,3,0,-0.9925262107040601,0.8679781123594251,-1.8605043230634852,0
+fidelity_single,ranked_original_d08,419,O-(4-bromo-2-chlorophenyl) O-ethyl S-propyl ester phosphorothioic acid,154,ranked_original_d08,3,1,1.5252760050568457,0.8679781123594251,0.6572978926974206,1
+fidelity_single,ranked_original_d08,421,"beta-(4-Chlorophenoxy)-alpha-(1,1-dimethylethyl)-1H-1,2,4-triazole-1-ethanol",27,ranked_original_d08,3,0,-0.9861871355335,0.8679781123594251,-1.8541652478929251,0
+fidelity_single,ranked_original_d08,424,Bitertanol (Ref: KWG 0599),27,ranked_original_d08,3,0,-0.9041792927605864,0.8679781123594251,-1.7721574051200115,0
+fidelity_single,ranked_original_d08,437,"1,1-Dichloro-N-[(dimethylamino)sulfonyl]-1-fluoro-N-(4-methylphenyl)methanesulfenamide",158,ranked_original_d08,3,0,-0.7219878792974991,0.8679781123594251,-1.5899659916569242,0
+fidelity_single,ranked_original_d08,438,Climbazole (Ref: 106162),96,ranked_original_d08,3,1,-0.8401666824376725,0.8679781123594251,-1.7081447947970976,0
+fidelity_single,ranked_original_d08,441,Diclobutrazol (Ref: PP296),27,ranked_original_d08,3,1,-0.8418647030520655,0.8679781123594251,-1.7098428154114906,0
+fidelity_single,ranked_original_d08,443,Triclopyr-triethylammonium,372,ranked_original_d08,3,0,-1.0847147921390599,0.8679781123594251,-1.9526929044984849,0
+fidelity_single,ranked_original_d08,448,Fluazifop-butyl (Ref: SL 236),13,ranked_original_d08,3,0,-0.584104916730645,0.8679781123594251,-1.4520830290900701,0
+fidelity_single,ranked_original_d08,450,Dimefuron (Ref: RP 23465),3,ranked_original_d08,3,0,-0.9038952563089565,0.8679781123594251,-1.7718733686683816,0
+fidelity_single,ranked_original_d08,451,Pencycuron (Ref: NTN 19701),3,ranked_original_d08,3,0,-0.5602029629305639,0.8679781123594251,-1.428181075289989,0
+fidelity_single,ranked_original_d08,456,Chlozolinate (Ref: M 8164),78,ranked_original_d08,3,0,-0.800169675496809,0.8679781123594251,-1.668147787856234,0
+fidelity_single,ranked_original_d08,469,Dimethametryn (Ref: C 18898),8,ranked_original_d08,3,0,-0.9649765095051918,0.8679781123594251,-1.8329546218646169,0
+fidelity_single,ranked_original_d08,473,5-decenol (Ref: BAS 287 1),22,ranked_original_d08,3,0,-1.086216002780011,0.8679781123594251,-1.954194115139436,0
+fidelity_single,ranked_original_d08,483,Diniconazole (Ref: XE-779),27,ranked_original_d08,3,0,-0.7994892489500102,0.8679781123594251,-1.6674673613094353,0
+fidelity_single,ranked_original_d08,490,Triflumizole (Ref: NF 114 ),364,ranked_original_d08,3,0,-0.6678996231961952,0.8679781123594251,-1.5358777355556203,0
+fidelity_single,ranked_original_d08,511,"2-[(2-Chlorophenyl)methyl]-4,4-dimethyl-3-isoxazolidinone",129,ranked_original_d08,3,0,-0.978409321358466,0.8679781123594251,-1.8463874337178912,0
+fidelity_single,ranked_original_d08,522,Pyraclofos (Ref: OMS 3040),154,ranked_original_d08,3,1,1.300229152719606,0.8679781123594251,0.4322510403601808,1
+fidelity_single,ranked_original_d08,544,Chlorantraniliprole (Ref: DPX E2Y45),63,ranked_original_d08,3,1,-0.7175911655209343,0.8679781123594251,-1.5855692778803594,0
+fidelity_single,ranked_original_d08,547,"4,6-Dimethyl-N-phenyl-2-pyrimidinamine",77,ranked_original_d08,3,0,-1.0223523384096393,0.8679781123594251,-1.8903304507690644,0
+fidelity_single,ranked_original_d08,550,"[3-(4,5-Dihydro-3-isoxazolyl)-2-methyl-4-(methylsulfonyl)phenyl](5-hydroxy-1-methyl-1H-pyrazol-4-yl)methanone",354,ranked_original_d08,3,0,-1.0247114850394483,0.8679781123594251,-1.8926895973988733,0
+fidelity_single,ranked_original_d08,556,Propaquizafop (Ref: CGA 233380),13,ranked_original_d08,3,0,-0.6280616924144765,0.8679781123594251,-1.4960398047739016,0
+fidelity_single,ranked_original_d08,567,Quizalofop-P-tefuryl (Ref: UBI C4874 ),13,ranked_original_d08,3,0,-0.6500487971464127,0.8679781123594251,-1.5180269095058379,0
+fidelity_single,ranked_original_d08,580,"4-[2-[4-(1,1-Dimethylethyl)phenyl]ethoxy]quinazoline",348,ranked_original_d08,3,1,-0.7618316283148266,0.8679781123594251,-1.6298097406742518,0
+fidelity_single,ranked_original_d08,597,"1,2,3-Benzothiadiazole-7-carbothioic acid S-methyl ester",341,ranked_original_d08,3,0,-0.8848625674512237,0.8679781123594251,-1.7528406798106488,0
+fidelity_single,ranked_original_d08,606,Fluquinconazole (Ref: AE C597265),337,ranked_original_d08,3,0,-1.0620810495915902,0.8679781123594251,-1.9300591619510152,0
+fidelity_single,ranked_original_d08,628,"3-Chloro-2-[[(5-ethoxy-7-fluoro[1,2,4]triazolo[1,5-c]pyrimidin-2-yl)sulfonyl]amino]benzoic acid, Methyl ester",147,ranked_original_d08,3,0,-1.0725418211456679,0.8679781123594251,-1.9405199335050929,0
+fidelity_single,ranked_original_d08,632,Cyprodinil (Ref: CGA 219417),77,ranked_original_d08,3,0,-0.9523800646547133,0.8679781123594251,-1.8203581770141384,0
+fidelity_single,ranked_original_d08,649,2-[2-Chloro-5-[4-chloro-5-(difluoromethoxy)-1-methyl-1H-pyrazol-3-yl]-4-fluorophenoxy]acetic acid ethyl ester,89,ranked_original_d08,3,0,-0.7157083841158299,0.8679781123594251,-1.583686496475255,0
+fidelity_single,ranked_original_d08,652,Fenhexamid (Ref: KBR 2738),328,ranked_original_d08,3,0,-0.6881958268190757,0.8679781123594251,-1.5561739391785008,0
+fidelity_single,ranked_original_d08,681,Cafenstrole (Ref: CH 900),318,ranked_original_d08,3,0,-0.872902970978373,0.8679781123594251,-1.7408810833377981,0
+fidelity_single,ranked_original_d08,685,Propoxycarbazone,33,ranked_original_d08,3,0,-1.0067749020231298,0.8679781123594251,-1.8747530143825548,0
+fidelity_single,ranked_original_d08,686,"2-(4-Methoxy[1,1'-biphenyl]-3-yl)hydrazinecarboxylic acid, 1-Methylethyl ester",144,ranked_original_d08,3,1,-0.9291871536447686,0.8679781123594251,-1.7971652660041937,0
+fidelity_single,ranked_original_d08,690,Fentrazamide (Ref: BAY YRC 2388),315,ranked_original_d08,3,0,-0.8814864172655915,0.8679781123594251,-1.7494645296250166,0
+fidelity_single,ranked_original_d08,694,Flucarbazone,33,ranked_original_d08,3,0,-1.015731024911403,0.8679781123594251,-1.8837091372708281,0
+fidelity_single,ranked_original_d08,696,"2-[2-Chloro-4-fluoro-5-[5-methyl-6-oxo-4-(trifluoromethyl)-1(6H)-pyridazinyl]phenoxy]acetic acid, Ethyl ester",89,ranked_original_d08,3,0,-0.7832990453830585,0.8679781123594251,-1.6512771577424836,0
+fidelity_single,ranked_original_d08,717,Profoxydim (Ref: BAS 625H),140,ranked_original_d08,3,0,-0.2356070305815566,0.8679781123594251,-1.1035851429409818,0
+fidelity_single,ranked_original_d08,718,Picloram-tripromine,308,ranked_original_d08,3,0,-1.2432348629583048,0.8679781123594251,-2.11121297531773,0
+fidelity_single,ranked_original_d08,743,Haloxyfop-etotyl (Ref: DOWCO 453EE),13,ranked_original_d08,3,0,-0.5645666348018724,0.8679781123594251,-1.4325447471612975,0
+fidelity_single,ranked_original_d08,756,"N-[2-(1,3-Dimethylbutyl)-3-thienyl]-1-methyl-3-(trifluoromethyl)-1H-pyrazole-4-carboxamide",303,ranked_original_d08,3,0,-0.5258091056621089,0.8679781123594251,-1.393787218021534,0
+fidelity_single,ranked_original_d08,767,3-Bromo-1-(3-chloro-2-pyridinyl)-N-[4-cyano-2-methyl-6-[(methylamino)carbonyl]phenyl]-1H-pyrazole-5-carboxamide,63,ranked_original_d08,3,1,-0.8510724501869741,0.8679781123594251,-1.7190505625463992,0
+fidelity_single,ranked_original_d08,768,Iprobenfos,300,ranked_original_d08,3,0,1.2939884367114287,0.8679781123594251,0.4260103243520036,1
+fidelity_single,ranked_original_d08,769,Dihydroazadirachtin,135,ranked_original_d08,3,0,-0.17657166030487467,0.8679781123594251,-1.0445497726642998,0
+fidelity_single,ranked_original_d08,801,Ametoctradin (Ref: BAS 650F),290,ranked_original_d08,3,0,-1.0315542380754257,0.8679781123594251,-1.8995323504348507,0
+fidelity_single,ranked_original_d08,805,Cyclaniliprole (Ref: IKI-3106),63,ranked_original_d08,3,1,-0.07901092463760749,0.8679781123594251,-0.9469890369970326,0
+fidelity_single,ranked_original_d08,807,Fluazaindolizine (Ref: DPX-Q8U80),288,ranked_original_d08,3,0,-0.7694560080917386,0.8679781123594251,-1.6374341204511638,0
+fidelity_single,ranked_original_d08,808,Thiencarbazone-methyl (Ref: BYH 18636 ),33,ranked_original_d08,3,0,-0.8673795542550947,0.8679781123594251,-1.7353576666145198,0
+fidelity_single,ranked_original_d08,813,Thiencarbazone,33,ranked_original_d08,3,0,-0.9139416655996299,0.8679781123594251,-1.781919777959055,0
+fidelity_single,ranked_original_d08,821,Isoflucypram (Ref: BCS-CN88460),282,ranked_original_d08,3,0,-0.493471848432934,0.8679781123594251,-1.3614499607923591,0
+fidelity_single,ranked_original_d08,827,Bixlozone (Ref: F9600),129,ranked_original_d08,3,0,-0.883715901447509,0.8679781123594251,-1.7516940138069341,0
+fidelity_single,ranked_original_d08,847,Cinnamaldehyde,274,ranked_original_d08,3,0,-1.0422688085792318,0.8679781123594251,-1.9102469209386568,0
+fidelity_single,ranked_original_d08,854,"N,N'-[1,4-Piperazinediylbis(2,2,2-trichloroethylidene)]bis-formamide",271,ranked_original_d08,3,0,-0.9891435859168921,0.8679781123594251,-1.8571216982763172,0
+fidelity_single,ranked_original_d08,864,Garlic extract,264,ranked_original_d08,3,0,-0.9541813299565404,0.8679781123594251,-1.8221594423159655,0
+fidelity_single,ranked_original_d08,866,"N,N,N',N'-Tetramethylthioperoxydicarbonic diamide ([(H2N)C(S)]2S2)",262,ranked_original_d08,3,0,-0.5524855258776923,0.8679781123594251,-1.4204636382371174,0
+fidelity_single,ranked_original_d08,869,Captan (Ref: SR 406),80,ranked_original_d08,3,0,-0.7483483626052773,0.8679781123594251,-1.6163264749647024,0
+fidelity_single,ranked_original_d08,881,"2-[4-(1,1-Dimethylethyl)phenoxy]cyclohexyl 2-propynyl ester sulfurous acid",259,ranked_original_d08,3,0,-0.6393942748324511,0.8679781123594251,-1.5073723871918763,0
+fidelity_single,ranked_original_d08,883,Chlordane (Technical Grade),59,ranked_original_d08,3,1,-0.28175158129192635,0.8679781123594251,-1.1497296936513515,0
+fidelity_single,ranked_original_d08,893,"1H-1,2,4-Triazol-3-amine",253,ranked_original_d08,3,0,-0.9368567023197193,0.8679781123594251,-1.8048348146791444,0
+fidelity_single,ranked_original_d08,899,"Phosphorothioic acid O-(3-chloro-4-methyl-2-oxo-2H-1-benzopyran-7-yl) O,O-diethyl ester",123,ranked_original_d08,3,1,1.2635024865505466,0.8679781123594251,0.3955243741911215,1
+fidelity_single,ranked_original_d08,904,"S-[(4,6-Diamino-1,3,5-triazin-2-yl)methyl]O,O-dimethyl ester phosphorodithioic acid",52,ranked_original_d08,3,1,1.1321963499112206,0.8679781123594251,0.2642182375517955,1
+fidelity_single,ranked_original_d08,913,"1,1a,2,2,3,3a,4,5,5,5a,5b,6-Dodecachlorooctahydro-1,3,4-metheno-1H-cyclobuta[cd]pentalene",121,ranked_original_d08,3,1,0.19721665631403532,0.8679781123594251,-0.6707614560453898,0
+fidelity_single,ranked_original_d08,917,Molinate (Ref: OMS 1373),243,ranked_original_d08,3,1,-0.8098999488951363,0.8679781123594251,-1.6778780612545614,0
+fidelity_single,ranked_original_d08,920,Silthiofam (Ref: MON 65500),241,ranked_original_d08,3,0,-0.8911004663967182,0.8679781123594251,-1.7590785787561434,0
+fidelity_single,ranked_original_d08,921,"2-(2,4-Dichlorophenoxy)acetic acid, 2-Ethylhexyl ester",16,ranked_original_d08,3,0,-0.6569533603854064,0.8679781123594251,-1.5249314727448315,0
+fidelity_single,ranked_original_d08,930,Camphechlor (Ref: Hercules 3956),235,ranked_original_d08,3,1,-0.25613624565695925,0.8679781123594251,-1.1241143580163844,0
+fidelity_single,ranked_original_d08,935,Grandlure (Ref: SHA 112401),231,ranked_original_d08,3,0,-0.9275778499572044,0.8679781123594251,-1.7955559623166295,0
+fidelity_single,ranked_original_d08,940,Vinclozolin (Ref: BAS 352F),78,ranked_original_d08,3,0,-0.8161426572242528,0.8679781123594251,-1.684120769583678,0
+fidelity_single,ranked_original_d08,945,2-Cyano-N-[(ethylamino)carbonyl]-2-(methoxyimino)acetamide,227,ranked_original_d08,3,0,-0.8573410809458472,0.8679781123594251,-1.7253191933052723,0
+fidelity_single,ranked_original_d08,962,Pyroquilon (Ref: CGA 49104),218,ranked_original_d08,3,0,-1.0978473804753166,0.8679781123594251,-1.9658254928347416,0
+fidelity_single,ranked_original_d08,963,alpha-(1-Methylethyl)-alpha-[4-(trifluoromethoxy)phenyl]-5-pyrimidinemethanol,217,ranked_original_d08,3,0,-0.9397727756550792,0.8679781123594251,-1.8077508880145043,0
+fidelity_single,ranked_original_d08,973,Amisulbrom,210,ranked_original_d08,3,0,-1.0176362903672656,0.8679781123594251,-1.8856144027266906,0
+fidelity_single,ranked_original_d08,982,Mepanipyrim (Ref: KUF 6201),77,ranked_original_d08,3,0,-1.0213057900629943,0.8679781123594251,-1.8892839024224193,0
+fidelity_single,ranked_original_d08,988,Dinotefuran (Ref: MTI 446),202,ranked_original_d08,3,1,-0.9484486286646606,0.8679781123594251,-1.8164267410240857,0
+fidelity_single,ranked_original_d08,998,"2-Chloro-5-[3,6-dihydro-3-methyl-2,6-dioxo-4-(trifluoromethyl)-1(2H)-pyrimidinyl]benzoic acid 1,1-dimethyl-2-oxo-2-(2-propenyloxy)ethyl ester",198,ranked_original_d08,3,0,-0.6950098709600815,0.8679781123594251,-1.5629879833195066,0
+fidelity_single,ranked_original_d08,1002,"5-[[(2,6-Difluorophenyl)methoxy]methyl]-4,5-dihydro-5-methyl(3-methyl-2-thienyl)isoxazole",197,ranked_original_d08,3,0,-0.6388311565860895,0.8679781123594251,-1.5068092689455146,0
+fidelity_single,ranked_original_d08,1006,Metyltetraprole (Ref: S-2367),111,ranked_original_d08,3,0,-1.1347760912385672,0.8679781123594251,-2.002754203597992,0
+fidelity_single,ranked_original_d08,1017,"N2-[(1R,2S)-2,3-Dihydro-2,6-dimethyl-1H-inden-1-yl]-6-(1-fluoroethyl)-1,3,5-triazine-2,4-diamine",189,ranked_original_d08,3,0,-0.9271677718236403,0.8679781123594251,-1.7951458841830654,0
+fidelity_single,ranked_original_d08,1025,1-(3-Chloropyridin-2-yl)-N-[4-cyano-2-methyl-6-(methylcarbamoyl)phenyl]-3-{[5-(trifluoromethyl)-2H-tetrazol-2-yl]methyl}-1H-pyrazole-5-carboxamide,63,ranked_original_d08,3,1,-0.9922466191657263,0.8679781123594251,-1.8602247315251514,0
+fidelity_single,ranked_original_d08,1028,Penflufen (Ref: BYF-14182),184,ranked_original_d08,3,0,-0.7832225223254684,0.8679781123594251,-1.6512006346848935,0
+fidelity_single,ranked_original_d08,1029,"N-[6-[[[(Z)-[(1-Methyl-1H-tetrazol-5-yl)phenylmethylene]amino]oxy]methyl]-2-pyridinyl]-1,1-dimethylethyl ester carbamic acid",183,ranked_original_d08,3,0,-0.9362835034377052,0.8679781123594251,-1.8042616157971303,0
+fidelity_single,ranked_original_d08,16,2-[[Ethoxy[(1-methylethyl)amino]phosphinothioyl]oxy]benzoic acid 1-methylethyl ester,93,ranked_original_d08,4,1,0.8982056939549559,0.905345210192023,-0.007139516237067101,0
+fidelity_single,ranked_original_d08,19,(2-Chloroethyl)phosphonic acid,457,ranked_original_d08,4,0,-0.7594052504092531,0.905345210192023,-1.664750460601276,0
+fidelity_single,ranked_original_d08,27,"3,6-Dichloro-2-methyoxybenzoic acid",53,ranked_original_d08,4,0,0.835871341096533,0.905345210192023,-0.06947386909548992,0
+fidelity_single,ranked_original_d08,44,Anethole,450,ranked_original_d08,4,0,-1.4028784246824932,0.905345210192023,-2.3082236348745164,0
+fidelity_single,ranked_original_d08,60,"3-(2-Chloro-3,3,3-trifluoro-1-propenyl)-2,2-dimethylcyclopropanecarboxylic acid cyano(3-phenoxyphenyl)methyl ester",4,ranked_original_d08,4,1,-1.460050475564844,0.905345210192023,-2.3653956857568668,0
+fidelity_single,ranked_original_d08,62,Methyleugenol (Ref: Ent 21040),82,ranked_original_d08,4,0,-1.0452029912147665,0.905345210192023,-1.9505482014067894,0
+fidelity_single,ranked_original_d08,66,Capsaicin (Ref: NCI-C56564),82,ranked_original_d08,4,1,-1.1920202277065277,0.905345210192023,-2.0973654378985507,0
+fidelity_single,ranked_original_d08,69,2-phenylphenol,444,ranked_original_d08,4,0,-1.5097491491720898,0.905345210192023,-2.4150943593641125,0
+fidelity_single,ranked_original_d08,83,DDT (Ref: OMS 16),60,ranked_original_d08,4,1,-0.19005068797659322,0.905345210192023,-1.0953958981686163,0
+fidelity_single,ranked_original_d08,84,Ethion (Ref: ENT 24105),9,ranked_original_d08,4,1,0.34965501892254724,0.905345210192023,-0.5556901912694757,0
+fidelity_single,ranked_original_d08,86,"Phosphorodithioic acid O,O-diethyl S-[(4-oxo-1,2,3-benzotriazin-3(4H)-yl)methyl] ester",174,ranked_original_d08,4,1,1.0652514749254507,0.905345210192023,0.15990626473342773,1
+fidelity_single,ranked_original_d08,90,Chlormephos (Ref: MC 2188),9,ranked_original_d08,4,1,1.154500229702241,0.905345210192023,0.24915501951021812,1
+fidelity_single,ranked_original_d08,95,5-Amino-4-chloro-2-phenyl-3(2H)-pyridazinone,161,ranked_original_d08,4,0,0.2321417492523397,0.905345210192023,-0.6732034609396833,0
+fidelity_single,ranked_original_d08,102,(3-Methylphenyl)carbamic acid 3-[(methoxycarbonyl)amino]phenyl ester,15,ranked_original_d08,4,0,-0.49736157941040293,0.905345210192023,-1.402706789602426,0
+fidelity_single,ranked_original_d08,112,"S-[2-(Ethylthio)ethyl]O,O-dimethyl ester phosphorodithioc acid",9,ranked_original_d08,4,1,1.2496041924825976,0.905345210192023,0.3442589822905746,1
+fidelity_single,ranked_original_d08,117,Piperonyl butoxide (Ref: ENT 14250),433,ranked_original_d08,4,0,-0.6433644503367326,0.905345210192023,-1.5487096605287556,0
+fidelity_single,ranked_original_d08,119,Metsulfuron-methyl (Ref: DPX T6376),0,ranked_original_d08,4,0,0.07898951837714424,0.905345210192023,-0.8263556918148787,0
+fidelity_single,ranked_original_d08,123,"Phosphorodithioic acid S-[[(1,1-dimethylethyl)thio]O,O-diethylmethyl]ester",9,ranked_original_d08,4,1,1.3104138890166392,0.905345210192023,0.4050686788246163,1
+fidelity_single,ranked_original_d08,131,"O,P'-DDT",170,ranked_original_d08,4,1,-0.19005068797659322,0.905345210192023,-1.0953958981686163,0
+fidelity_single,ranked_original_d08,134,"N-Phenylcarbamic acid, 1-Methylethyl ester",15,ranked_original_d08,4,0,0.19039381256736154,0.905345210192023,-0.7149513976246614,0
+fidelity_single,ranked_original_d08,138,Flurochloridone (Ref: R 40244),431,ranked_original_d08,4,0,-1.5334926222343712,0.905345210192023,-2.438837832426394,0
+fidelity_single,ranked_original_d08,142,Cyclosulfamuron (Ref: BAS 710H),0,ranked_original_d08,4,0,-0.4598271330121224,0.905345210192023,-1.3651723432041454,0
+fidelity_single,ranked_original_d08,156,"O,O-Diethyl S-[2-(ethylsulfanyl)ethyl] phosphorothioate",9,ranked_original_d08,4,1,1.116244389554593,0.905345210192023,0.21089917936257008,1
+fidelity_single,ranked_original_d08,157,"2-Chloro-N-[[(4-methoxy-6-methyl-1,3,5-triazin-2-yl)amino]carbonyl]benzenesulfonamide",0,ranked_original_d08,4,0,-0.9679342727165388,0.905345210192023,-1.8732794829085617,0
+fidelity_single,ranked_original_d08,159,"3-(2,2-Dichloroethenyl)-2,2-dimethylcyclopropanecarboxylic acid, (3-Phenoxyphenyl)methyl ester",4,ranked_original_d08,4,1,-0.8767079233672009,0.905345210192023,-1.782053133559224,0
+fidelity_single,ranked_original_d08,169,Demeton-O-methyl (Ref: ENT 18862),9,ranked_original_d08,4,1,1.1960923948501658,0.905345210192023,0.29074718465814287,1
+fidelity_single,ranked_original_d08,170,"1,1'-(2,2-Dichloroethylidene)bis[4-ethylbenzene",60,ranked_original_d08,4,1,0.06365457679107916,0.905345210192023,-0.8416906334009437,0
+fidelity_single,ranked_original_d08,178,"N-(3-Chlorophenyl)carbamic acid, 1-Methylethyl ester",54,ranked_original_d08,4,0,-0.07543850991039106,0.905345210192023,-0.980783720102414,0
+fidelity_single,ranked_original_d08,181,Demeton (Ref: ENT 17295),9,ranked_original_d08,4,1,1.0242587227110074,0.905345210192023,0.11891351251898441,1
+fidelity_single,ranked_original_d08,183,"2,2-Dichloropropanoic acid",422,ranked_original_d08,4,0,-0.10917285484953025,0.905345210192023,-1.0145180650415533,0
+fidelity_single,ranked_original_d08,184,Beta-cypermethrin (Ref: OMS 3068),4,ranked_original_d08,4,1,-1.4636337246819489,0.905345210192023,-2.368978934873972,0
+fidelity_single,ranked_original_d08,187,"Phosphorodithioic acid, O,O-Diethyl-S-[2-(ethylthio)ethyl] ester",9,ranked_original_d08,4,1,1.1812698434882143,0.905345210192023,0.2759246332961913,1
+fidelity_single,ranked_original_d08,193,"S-[2-(Ethylthio)ethyl]O,O-dimethyl ester phosphorothioic acid",9,ranked_original_d08,4,1,1.2015128214046613,0.905345210192023,0.29616761121263835,1
+fidelity_single,ranked_original_d08,198,"2,3,6-TBA (Ref: HC 1281)",53,ranked_original_d08,4,0,0.34235834361694295,0.905345210192023,-0.56298686657508,0
+fidelity_single,ranked_original_d08,201,"O,O-Diethyl S-[(ethylthio)methyl])ester, Phosphorodithioic acid",9,ranked_original_d08,4,1,1.319647804907339,0.905345210192023,0.41430259471531605,1
+fidelity_single,ranked_original_d08,206,Dichlobenil (Ref: H 133),125,ranked_original_d08,4,1,-0.7834505513030888,0.905345210192023,-1.6887957614951117,0
+fidelity_single,ranked_original_d08,210,"S-[(6-Chloro-2-oxo-3(2H)-benzoxazolyl)methyl]O,O-diethyl ester phosphorodithioic acid",104,ranked_original_d08,4,1,1.2556845771070768,0.905345210192023,0.35033936691505385,1
+fidelity_single,ranked_original_d08,221,Carbofenthion,9,ranked_original_d08,4,1,1.242303056225514,0.905345210192023,0.336957846033491,1
+fidelity_single,ranked_original_d08,236,1-methylcyclopropene,416,ranked_original_d08,4,1,-0.170233041932906,0.905345210192023,-1.075578252124929,0
+fidelity_single,ranked_original_d08,258,Chloramben (Ref: ACP M-629),35,ranked_original_d08,4,0,0.05016188875324579,0.905345210192023,-0.8551833214387772,0
+fidelity_single,ranked_original_d08,277,Pebulate (Ref: R 2061),102,ranked_original_d08,4,1,-0.5228645873454927,0.905345210192023,-1.4282097975375156,0
+fidelity_single,ranked_original_d08,294,Fuberidazole,122,ranked_original_d08,4,0,0.04910765243278245,0.905345210192023,-0.8562375577592405,0
+fidelity_single,ranked_original_d08,304,Terbutryn (Ref: GS 14260),24,ranked_original_d08,4,1,-0.8769906450975815,0.905345210192023,-1.7823358552896045,0
+fidelity_single,ranked_original_d08,310,"5-Chloro-3-(1,1-dimethylethyl)-6-methyl-2,4(1H,3H)-pyrimidinedione",401,ranked_original_d08,4,0,0.23651804188260644,0.905345210192023,-0.6688271683094165,0
+fidelity_single,ranked_original_d08,311,Chlorophacinone (Ref: LM 91),400,ranked_original_d08,4,1,-0.8067070395240166,0.905345210192023,-1.7120522497160395,0
+fidelity_single,ranked_original_d08,322,Thiophanate,15,ranked_original_d08,4,0,-0.16944895760070788,0.905345210192023,-1.0747941677927308,0
+fidelity_single,ranked_original_d08,335,"N-[3-[[(Phenylamino)carbonyl]oxy]phenyl]carbamic acid, Ethyl ester",15,ranked_original_d08,4,0,-0.5975503986034333,0.905345210192023,-1.5028956087954564,0
+fidelity_single,ranked_original_d08,337,Carbetamide (Ref: RP 11561),15,ranked_original_d08,4,0,-0.6621431765408217,0.905345210192023,-1.5674883867328446,0
+fidelity_single,ranked_original_d08,355,Proximpham,15,ranked_original_d08,4,0,1.1965132043633468,0.905345210192023,0.2911679941713239,1
+fidelity_single,ranked_original_d08,358,Dodemorph,389,ranked_original_d08,4,0,0.12499911259307728,0.905345210192023,-0.7803460975989457,0
+fidelity_single,ranked_original_d08,371,Norflurazon (Ref: H 52143),161,ranked_original_d08,4,0,-0.9842822889854528,0.905345210192023,-1.8896274991774757,0
+fidelity_single,ranked_original_d08,379,Terbumeton (Ref: GS 14259),24,ranked_original_d08,4,0,-0.6749338296108023,0.905345210192023,-1.5802790398028252,0
+fidelity_single,ranked_original_d08,382,Multistriatin,384,ranked_original_d08,4,0,-1.383794652979911,0.905345210192023,-2.289139863171934,0
+fidelity_single,ranked_original_d08,384,Tembotrione (Ref: AE 0172747),69,ranked_original_d08,4,0,-0.7741880974458797,0.905345210192023,-1.6795333076379027,0
+fidelity_single,ranked_original_d08,386,Fenpropathrin (Ref: OMS 1999),4,ranked_original_d08,4,1,-1.1556423553913073,0.905345210192023,-2.0609875655833303,0
+fidelity_single,ranked_original_d08,392,"2,2-Dimethyl-3-(1,1,2,2-tetrabromoethyl)cyclopropanecarboxylic acid cyano(3-phenoxyphenyl)methyl ester",4,ranked_original_d08,4,1,-0.23796196766919048,0.905345210192023,-1.1433071778612134,0
+fidelity_single,ranked_original_d08,393,"2-[[[[(4-Chloro-6-methoxy-2-pyrimidinyl)amino]carbonyl]amino]sulfonyl]benzoic acid, Ethyl ester",0,ranked_original_d08,4,0,-1.0862743779410913,0.905345210192023,-1.9916195881331142,0
+fidelity_single,ranked_original_d08,400,2-Chloro-1-(3-ethoxy-4-nitrophenoxy)-4-(trifluoromethyl)benzene,28,ranked_original_d08,4,0,-1.172525355846639,0.905345210192023,-2.077870566038662,0
+fidelity_single,ranked_original_d08,401,4-Chloro-alpha-(1-methylethyl)benzeneacetic acid cyano(3-phenoxyphenyl)methyl ester,4,ranked_original_d08,4,1,-1.033574243007454,0.905345210192023,-1.938919453199477,0
+fidelity_single,ranked_original_d08,404,"3,6-Dichloro-2-pyridinecarboxylic acid",35,ranked_original_d08,4,0,-0.28187096959881897,0.905345210192023,-1.187216179790842,0
+fidelity_single,ranked_original_d08,405,"3-(3,5-Dichlorophenyl)-N-(1-methylethyl)-2,4-dioxo-1-imidazolidinecarboxamide",379,ranked_original_d08,4,0,-0.517191171648993,0.905345210192023,-1.422536381841016,0
+fidelity_single,ranked_original_d08,407,Nuarimol (Ref: EL 228),160,ranked_original_d08,4,0,-0.8566204023998054,0.905345210192023,-1.7619656125918284,0
+fidelity_single,ranked_original_d08,409,"(1R,3R)-3-(2,2-Dibromoethenyl)-2,2-dimethylcyclopropanecarboxylic acid (S)cyano(3-phenoxyphenyl)methyl ester",4,ranked_original_d08,4,1,-1.1194563214721787,0.905345210192023,-2.0248015316642016,0
+fidelity_single,ranked_original_d08,423,Triflumuron (Ref: OMS 2015),50,ranked_original_d08,4,0,-0.676711463633882,0.905345210192023,-1.582056673825905,0
+fidelity_single,ranked_original_d08,430,Flucythrinate (Ref: OMS 2007),4,ranked_original_d08,4,1,-0.7526131131837765,0.905345210192023,-1.6579583233757995,0
+fidelity_single,ranked_original_d08,434,Etrimfos,97,ranked_original_d08,4,1,1.2347125733873565,0.905345210192023,0.32936736319533355,1
+fidelity_single,ranked_original_d08,446,Cyphenothrin (Ref: S 2703),4,ranked_original_d08,4,1,-1.2968953520289166,0.905345210192023,-2.20224056222094,0
+fidelity_single,ranked_original_d08,454,Azamethiphos (Ref: GCA 18809),104,ranked_original_d08,4,1,0.8625061179157791,0.905345210192023,-0.04283909227624383,0
+fidelity_single,ranked_original_d08,455,2-[(Aminomethoxyphosphinothioyl)oxy]benzoic acid 1-methylethyl ester,93,ranked_original_d08,4,1,0.2668734999208249,0.905345210192023,-0.6384717102711981,0
+fidelity_single,ranked_original_d08,462,Fenoxycarb (Ref: OMS 3010),15,ranked_original_d08,4,0,-0.7876916982323277,0.905345210192023,-1.6930369084243506,0
+fidelity_single,ranked_original_d08,464,Bifenthrin (Ref: FMC 54800),4,ranked_original_d08,4,1,-0.8764143975250213,0.905345210192023,-1.7817596077170443,0
+fidelity_single,ranked_original_d08,465,"3-[2-Chloro-2-(4-chlorophenyl)ethenyl]-2,2-dimethylcyclopropanecarboxylic acid cyano(4-fluoro-3-phenoxyphenyl)methyl ester",4,ranked_original_d08,4,1,-0.25124329189070604,0.905345210192023,-1.156588502082729,0
+fidelity_single,ranked_original_d08,466,"2-[[[[(4,6-Dimethyl-2-pyrimidinyl)amino]carbonyl]amino]sulfonyl]benzoic acid, Methyl ester",0,ranked_original_d08,4,0,-1.1140413476538102,0.905345210192023,-2.0193865578458334,0
+fidelity_single,ranked_original_d08,470,Sulfometuron,0,ranked_original_d08,4,0,-0.23907225715565078,0.905345210192023,-1.1444174673476737,0
+fidelity_single,ranked_original_d08,480,"2-Ethoxy-2,3-dihydro-3,3-dimethyl-5-benzofuranol 5-methanesulfonate",367,ranked_original_d08,4,0,-0.5721260949469331,0.905345210192023,-1.477471305138956,0
+fidelity_single,ranked_original_d08,481,Beta-cyfluthrin (Ref: OMS 3051),4,ranked_original_d08,4,1,-1.4762911567401267,0.905345210192023,-2.38163636693215,0
+fidelity_single,ranked_original_d08,484,2-[1-Methyl-2-(4-phenoxyphenoxy)ethoxy]pyridine,365,ranked_original_d08,4,0,-0.42047175978695595,0.905345210192023,-1.325816969978979,0
+fidelity_single,ranked_original_d08,495,Metsulfuron (Ref: IN F5438),0,ranked_original_d08,4,0,0.6699929669977999,0.905345210192023,-0.2353522431942231,0
+fidelity_single,ranked_original_d08,498,Diethofencarb (Ref: S 1605),54,ranked_original_d08,4,0,-0.40864090975411255,0.905345210192023,-1.3139861199461356,0
+fidelity_single,ranked_original_d08,499,Mepronil (Ref: B1 2459),15,ranked_original_d08,4,0,-0.7684373631482725,0.905345210192023,-1.6737825733402953,0
+fidelity_single,ranked_original_d08,500,"5-[2-Chloro-4-(trifluoromethyl)phenoxy]-2-nitrobenzoic acid, 2-Ethoxy-1-methyl-2-oxoethyl ester",28,ranked_original_d08,4,0,-0.32159575607421936,0.905345210192023,-1.2269409662662423,0
+fidelity_single,ranked_original_d08,501,Uniconazole (Ref: XE 1019),72,ranked_original_d08,4,0,-0.8941347509560519,0.905345210192023,-1.7994799611480747,0
+fidelity_single,ranked_original_d08,503,Isofenphos-methyl,93,ranked_original_d08,4,1,0.764916635633896,0.905345210192023,-0.14042857455812696,0
+fidelity_single,ranked_original_d08,506,"2-(2-Chloroethoxy)-N-[[(4-methoxy-6-methyl-1,3,5-triazin-2-yl)amino]carbonyl]benzenesulfonamide",0,ranked_original_d08,4,0,-1.0919005426085482,0.905345210192023,-1.9972457528005712,0
+fidelity_single,ranked_original_d08,517,Pyrazosulfuron-ethyl (Ref: NC 311),0,ranked_original_d08,4,0,0.5277293931030999,0.905345210192023,-0.3776158170889231,0
+fidelity_single,ranked_original_d08,519,Quinmerac (Ref: BAS 518H),53,ranked_original_d08,4,0,0.5074851670812409,0.905345210192023,-0.39786004311078205,0
+fidelity_single,ranked_original_d08,520,"3,7-Dichloro-8-quinolinecarboxylic acidZ",53,ranked_original_d08,4,0,0.3292646040625552,0.905345210192023,-0.5760806061294678,0
+fidelity_single,ranked_original_d08,524,Bensulfuron-methyl (Ref: DPX F5384),0,ranked_original_d08,4,0,-0.4926160591414234,0.905345210192023,-1.3979612693334464,0
+fidelity_single,ranked_original_d08,525,Flutolanil (Ref: NNF 136),15,ranked_original_d08,4,0,-0.8094386134332876,0.905345210192023,-1.7147838236253106,0
+fidelity_single,ranked_original_d08,527,Bensulfuron (Ref: IN R9419),0,ranked_original_d08,4,0,0.4356204025388306,0.905345210192023,-0.46972480765319236,0
+fidelity_single,ranked_original_d08,528,Diclomezine (Ref: F-850),359,ranked_original_d08,4,0,-0.39467850838100516,0.905345210192023,-1.3000237185730281,0
+fidelity_single,ranked_original_d08,529,"2-[[[[[4,6-Bis(difluoromethoxy)-2-pyrimidinyl]amino]carbonyl]amino]sulfonyl]benzoic acid, Methyl ester",0,ranked_original_d08,4,0,-1.1108797008221005,0.905345210192023,-2.0162249110141235,0
+fidelity_single,ranked_original_d08,542,Aminopyralid (Ref: XDE 750),35,ranked_original_d08,4,1,-1.0797907579180954,0.905345210192023,-1.9851359681101184,0
+fidelity_single,ranked_original_d08,543,"N-[[4,6-Dimethoxy-2-pyrimidinyl)amino]carbonyl]-3-(trifluoromethyl)-2-pyridinesulfonamide",0,ranked_original_d08,4,0,-1.0332019004830748,0.905345210192023,-1.9385471106750978,0
+fidelity_single,ranked_original_d08,545,Tebufenpyrad (Ref: AC 801757),136,ranked_original_d08,4,1,-1.1327932045971423,0.905345210192023,-2.0381384147891652,0
+fidelity_single,ranked_original_d08,553,Chlorimuron,0,ranked_original_d08,4,0,0.27025032954400446,0.905345210192023,-0.6350948806480186,0
+fidelity_single,ranked_original_d08,559,Flamprop-M-isopropyl (Ref: WL 43425),351,ranked_original_d08,4,0,-1.1069214051788006,0.905345210192023,-2.0122666153708235,0
+fidelity_single,ranked_original_d08,560,Cinosulfuron (Ref: CGA 142464),0,ranked_original_d08,4,0,0.11209487563192932,0.905345210192023,-0.7932503345600936,0
+fidelity_single,ranked_original_d08,568,"N-[[(4,6-Dimethoxy-2-pyrimidinyl)amino]carbonyl]-2-(ethylsulfonyl)imidazo[1,2-a]pyridine-3-sulfonamide",0,ranked_original_d08,4,0,0.5022770889664381,0.905345210192023,-0.4030681212255849,0
+fidelity_single,ranked_original_d08,570,Thifensulfuron (Ref: IN L9225),0,ranked_original_d08,4,1,0.5805705574323019,0.905345210192023,-0.32477465275972106,0
+fidelity_single,ranked_original_d08,572,Nicosulfuron (Ref: DPX V9360),0,ranked_original_d08,4,1,0.07542494787448384,0.905345210192023,-0.8299202623175391,0
+fidelity_single,ranked_original_d08,577,(alphaE)-alpha-(Methoxyimino)-2-[[[(E)-[1-[3-(trifluoromethyl)phenyl]ethylidene]amino]oxy]methyl]benzeneacteic acid methyl ester,44,ranked_original_d08,4,0,-1.047232174025187,0.905345210192023,-1.95257738421721,0
+fidelity_single,ranked_original_d08,581,"N-(4-Fluorophenyl)-N-(1-methylethyl)-2-[[5-(trifluoromethyl)-1,3,4-thiadiazol-2-yl]oxy]acetamide",347,ranked_original_d08,4,0,-1.0682772712866238,0.905345210192023,-1.9736224814786467,0
+fidelity_single,ranked_original_d08,582,(alphaE)-alpha-(Methoxyimino)-2-[(2-methylphenoxy)methyl]benzeneacetic acid methyl ester,44,ranked_original_d08,4,0,-1.2232286502571328,0.905345210192023,-2.1285738604491558,0
+fidelity_single,ranked_original_d08,583,Sulcotrione (Ref: SC 0051),69,ranked_original_d08,4,0,-1.3922316835825723,0.905345210192023,-2.297576893774595,0
+fidelity_single,ranked_original_d08,588,Fenchlorazole (Ref: HOE 072829),344,ranked_original_d08,4,0,-0.3097350722646275,0.905345210192023,-1.2150802824566505,0
+fidelity_single,ranked_original_d08,592,Ethametsulfuron-methyl (Ref: DPX-A7881),0,ranked_original_d08,4,1,0.5526028061723077,0.905345210192023,-0.35274240401971524,0
+fidelity_single,ranked_original_d08,595,Aminocyclopyrachlor (Ref: DPX-MAT28),35,ranked_original_d08,4,0,-1.1394587460547716,0.905345210192023,-2.0448039562467946,0
+fidelity_single,ranked_original_d08,600,Tebutam (Ref: GPC-5544),151,ranked_original_d08,4,0,-1.3296951073190624,0.905345210192023,-2.2350403175110856,0
+fidelity_single,ranked_original_d08,602,Cymiazol (Ref: CGA 50439),338,ranked_original_d08,4,0,-0.6559816903392719,0.905345210192023,-1.5613269005312949,0
+fidelity_single,ranked_original_d08,604,"N-[[(4,6-Dimethoxy-2-pyrimidinyl)amino]carbonyl]-3-(ethylsulfonyl)-2-pyridine sulfonamide",0,ranked_original_d08,4,0,0.6140282419926524,0.905345210192023,-0.2913169681993706,0
+fidelity_single,ranked_original_d08,605,"2-[[[[[(4,6-Dimethoxy-2-pyrimidinyl)amino]carbonyl]amino]sulfonyl]amino]-N,N-dimethylbenzamide",0,ranked_original_d08,4,0,0.0731160882934942,0.905345210192023,-0.8322291218985287,0
+fidelity_single,ranked_original_d08,607,Tribenuron (Ref: IN R9803),0,ranked_original_d08,4,1,0.12917475048199428,0.905345210192023,-0.7761704597100287,0
+fidelity_single,ranked_original_d08,608,Amidosulfuron,0,ranked_original_d08,4,0,-0.155498998829316,0.905345210192023,-1.060844209021339,0
+fidelity_single,ranked_original_d08,610,"2-Chloro-N-[[(4,6-dimethoxy-2-pyrimidinyl)amino]carbonyl]imidazo[1,2-a]pyridine-3-sulfonamide",0,ranked_original_d08,4,0,-0.49986374577192016,0.905345210192023,-1.4052089559639431,0
+fidelity_single,ranked_original_d08,611,Triflusulfuron,0,ranked_original_d08,4,0,-0.13031744743695498,0.905345210192023,-1.035662657628978,0
+fidelity_single,ranked_original_d08,613,(alphaE)-2-[[6-(2-Cyanophenoxy)-4-pyrimidinyl]oxy]-alpha-(methoxymethylene)benzeneacetic acid methyl ester,85,ranked_original_d08,4,0,-0.4379441824262829,0.905345210192023,-1.3432893926183058,0
+fidelity_single,ranked_original_d08,615,"2-[[[[[4-Ethoxy-6-(methylamino)-1,3,5-triazin-2-yl]amino]carbonyl]amino]sulfonyl]benzoic acid",0,ranked_original_d08,4,0,0.5029111030983745,0.905345210192023,-0.40243410709364846,0
+fidelity_single,ranked_original_d08,627,Diofenolan (Ref: CGA 059205),335,ranked_original_d08,4,0,-0.9756714633602155,0.905345210192023,-1.8810166735522384,0
+fidelity_single,ranked_original_d08,633,"N-[[(4-Methoxy-6-methyl-1,3,5-triazin-2-yl)amino]carbonyl]-2-(3,3,3-trifluoropropyl)benzenesulfonamide",0,ranked_original_d08,4,0,-1.4519837376275315,0.905345210192023,-2.3573289478195543,0
+fidelity_single,ranked_original_d08,646,Mesosulfuron-methyl (Ref: AE F130060),0,ranked_original_d08,4,0,0.7407048201555485,0.905345210192023,-0.16464039003647446,0
+fidelity_single,ranked_original_d08,647,Flupyrsulfuron,0,ranked_original_d08,4,0,0.448080122603032,0.905345210192023,-0.457265087588991,0
+fidelity_single,ranked_original_d08,648,4-Chloro-N-[2-[3-methoxy-4-(2-propynyloxy)phenyl]ethyl]-alpha-(2-propynyloxy)benzeneacetamide,329,ranked_original_d08,4,0,-0.4901325368017867,0.905345210192023,-1.3954777469938096,0
+fidelity_single,ranked_original_d08,657,Acrinathrin (Ref: RU 38702),4,ranked_original_d08,4,1,-0.6840012610108218,0.905345210192023,-1.5893464712028447,0
+fidelity_single,ranked_original_d08,662,Foramsulfuron (Ref: AE F130360),0,ranked_original_d08,4,0,0.6919879808933677,0.905345210192023,-0.2133572292986553,0
+fidelity_single,ranked_original_d08,665,Mesotrione (Ref: ZA 1296),69,ranked_original_d08,4,1,-0.5995979402054021,0.905345210192023,-1.504943150397425,0
+fidelity_single,ranked_original_d08,666,Metominostrobin (Ref: SSF 126),44,ranked_original_d08,4,0,-0.6917319311516082,0.905345210192023,-1.597077141343631,0
+fidelity_single,ranked_original_d08,667,Primisulfuron,0,ranked_original_d08,4,0,-0.14973470251844395,0.905345210192023,-1.0550799127104669,0
+fidelity_single,ranked_original_d08,671,"3-[(2-Chloro-5-thiazolyl)methyl]tetrahydro-5-methyl-N-nitro-4H-1,3,5-oxadiazin-4-imine",321,ranked_original_d08,4,1,-1.2191127123736958,0.905345210192023,-2.1244579225657185,0
+fidelity_single,ranked_original_d08,674,Tau-fluvalinate (Ref: SAN 527l),4,ranked_original_d08,4,0,-0.2745787006163972,0.905345210192023,-1.1799239108084203,0
+fidelity_single,ranked_original_d08,683,Pyribenzoxim (Ref: LGC 40863 ),142,ranked_original_d08,4,0,0.08591629623661029,0.905345210192023,-0.8194289139554127,0
+fidelity_single,ranked_original_d08,691,Pyriminobac-methyl (Ref: KIH-6127),142,ranked_original_d08,4,0,-1.2368537350951505,0.905345210192023,-2.1421989452871735,0
+fidelity_single,ranked_original_d08,692,Pyrazosulfuron,0,ranked_original_d08,4,0,0.5352805293080372,0.905345210192023,-0.3700646808839858,0
+fidelity_single,ranked_original_d08,693,Ethoxysulfuron (Ref: AE F095404),0,ranked_original_d08,4,0,-0.8327862717586201,0.905345210192023,-1.738131481950643,0
+fidelity_single,ranked_original_d08,699,Azimsulfuron,0,ranked_original_d08,4,0,0.21048997073971387,0.905345210192023,-0.6948552394523091,0
+fidelity_single,ranked_original_d08,701,Mesosulfuron (Ref: AE F154851),0,ranked_original_d08,4,1,0.4646433454554235,0.905345210192023,-0.44070186473659945,0
+fidelity_single,ranked_original_d08,704,Mefenpyr diethyl (Ref: HOE 107892),313,ranked_original_d08,4,0,-1.2133815919813429,0.905345210192023,-2.1187268021733656,0
+fidelity_single,ranked_original_d08,706,Oxasulfuron (Ref: CGA 277476 ),0,ranked_original_d08,4,0,-1.0117483838895382,0.905345210192023,-1.9170935940815612,0
+fidelity_single,ranked_original_d08,715,Sumithrin ,4,ranked_original_d08,4,1,-0.6280746466726373,0.905345210192023,-1.5334198568646604,0
+fidelity_single,ranked_original_d08,729,Trifloxysulfuron (Ref: CGA 292230),0,ranked_original_d08,4,0,-0.858770373671082,0.905345210192023,-1.7641155838631049,0
+fidelity_single,ranked_original_d08,731,"1,1'-(2-Nitrobutylidene)bis(4-chlorobenzene), Mixt. with 1,1'-(2-Nitropropylidene)bis(4-chlorobenzene)",60,ranked_original_d08,4,0,-0.8406611518132634,0.905345210192023,-1.7460063620052864,0
+fidelity_single,ranked_original_d08,735,"(3-Bromo-6-methoxy-2-methylphenyl)(2,3,4-trimethoxy-6-methylphenyl)methanone",132,ranked_original_d08,4,0,-1.1311691122524228,0.905345210192023,-2.0365143224444457,0
+fidelity_single,ranked_original_d08,737,Fluacrypyrim,85,ranked_original_d08,4,1,-0.4729694611391771,0.905345210192023,-1.3783146713312,0
+fidelity_single,ranked_original_d08,738,4-Chloro-3-ethyl-1-methyl-N-[[4-(4-methylphenoxy)phenyl]methyl]-1H-pyrazole-5-carboxamide,136,ranked_original_d08,4,1,-0.961800918815331,0.905345210192023,-1.867146129007354,0
+fidelity_single,ranked_original_d08,740,Dimoxystrobin (Ref: BAS 505F),44,ranked_original_d08,4,0,-1.251188770944307,0.905345210192023,-2.15653398113633,0
+fidelity_single,ranked_original_d08,742,Sintofen (Ref: SC 2053),305,ranked_original_d08,4,0,-1.1028202962105182,0.905345210192023,-2.008165506402541,0
+fidelity_single,ranked_original_d08,745,Tritosulfuron,0,ranked_original_d08,4,0,-1.350170830184904,0.905345210192023,-2.2555160403769268,0
+fidelity_single,ranked_original_d08,753,(alphaE)-alpha-(Methoxymethylene)-2-[[[6-(trifluoromethyl)-2-pyridinyl]oxy]methyl]benzeneacetic acid methyl ester,85,ranked_original_d08,4,0,-1.2902671570314619,0.905345210192023,-2.195612367223485,0
+fidelity_single,ranked_original_d08,761,Orysastrobin,44,ranked_original_d08,4,0,-0.5055689678236659,0.905345210192023,-1.4109141780156889,0
+fidelity_single,ranked_original_d08,776,Trifludimoxazin,298,ranked_original_d08,4,0,-0.8006907252258472,0.905345210192023,-1.7060359354178702,0
+fidelity_single,ranked_original_d08,794,Iodosulfuron,0,ranked_original_d08,4,0,-0.030858635446834204,0.905345210192023,-0.9362038456388572,0
+fidelity_single,ranked_original_d08,796,Picloram-dimethylammonium,35,ranked_original_d08,4,0,-0.9243911391854551,0.905345210192023,-1.829736349377478,0
+fidelity_single,ranked_original_d08,800,"(5-Chloro-2-methoxy-4-methylpyridin-3-yl)(2,3,4-trimethoxy-6-methylphenyl)methanone",132,ranked_original_d08,4,0,-1.2765115186186857,0.905345210192023,-2.1818567288107085,0
+fidelity_single,ranked_original_d08,803,N-[(2-Chlorophenyl)methyl]-N'-(1-methyl-1-phenylethyl)urea,289,ranked_original_d08,4,0,-0.7877046763234102,0.905345210192023,-1.6930498865154333,0
+fidelity_single,ranked_original_d08,818,Flupyrimin,283,ranked_original_d08,4,0,-1.1380600885990857,0.905345210192023,-2.0434052987911087,0
+fidelity_single,ranked_original_d08,822,Halauxifen (Ref: X11393729),35,ranked_original_d08,4,0,-0.697919907321018,0.905345210192023,-1.603265117513041,0
+fidelity_single,ranked_original_d08,839,Eugenol,82,ranked_original_d08,4,0,-0.7136655311051702,0.905345210192023,-1.6190107412971932,0
+fidelity_single,ranked_original_d08,844,Trichloronitromethane,276,ranked_original_d08,4,0,-1.5191804151277528,0.905345210192023,-2.4245256253197756,0
+fidelity_single,ranked_original_d08,855,Dibromochloropropane (Ref: OS1897),270,ranked_original_d08,4,0,-0.9691134688090731,0.905345210192023,-1.874458679001096,0
+fidelity_single,ranked_original_d08,865,Dicyclopentadiene,263,ranked_original_d08,4,0,-1.2360427869603052,0.905345210192023,-2.141387997152328,0
+fidelity_single,ranked_original_d08,867,"1,1'-(2,2-Dichloroethylidene)bis[4-chlorobenzene]",60,ranked_original_d08,4,0,0.006359476832117378,0.905345210192023,-0.8989857333599056,0
+fidelity_single,ranked_original_d08,885,Karanjin,256,ranked_original_d08,4,0,-0.8514133952778893,0.905345210192023,-1.7567586054699122,0
+fidelity_single,ranked_original_d08,888,"1,3-dichloropropene (Ref: D D92)",254,ranked_original_d08,4,1,-1.2082295070222346,0.905345210192023,-2.1135747172142576,0
+fidelity_single,ranked_original_d08,891,"2,4,5,6-Tetrachloro-1,3-benzenedicarbonitrile",125,ranked_original_d08,4,0,-0.3471283800831855,0.905345210192023,-1.2524735902752084,0
+fidelity_single,ranked_original_d08,902,2-(4-Thiazolyl)-1H-benzimidazole,122,ranked_original_d08,4,1,0.7301150636172852,0.905345210192023,-0.1752301465747378,0
+fidelity_single,ranked_original_d08,907,"5-Bromo-6-methyl-3-(1-methylpropyl)-2,4(1H,3H)-pyrimidinedione",246,ranked_original_d08,4,0,0.3820592287093897,0.905345210192023,-0.5232859814826333,0
+fidelity_single,ranked_original_d08,918,Oxolinic acid,242,ranked_original_d08,4,0,-0.43177731517498863,0.905345210192023,-1.3371225253670116,0
+fidelity_single,ranked_original_d08,931,Propyzamide (Ref: RH 315),234,ranked_original_d08,4,0,-1.3894240212958229,0.905345210192023,-2.294769231487846,0
+fidelity_single,ranked_original_d08,949,Difenzoquat metilsulfate (Ref: AC 84777),224,ranked_original_d08,4,0,-0.4089292136768157,0.905345210192023,-1.3142744238688386,0
+fidelity_single,ranked_original_d08,954,"(1R,3R)-rel-3-[(1Z)-2-Chloro-3,3,3-trifluoro-1-propen-1-yl]-2,2-dimethylcyclopropanecarboxylic acid (2,3,5,6-tetrafluoro-4-methylphenyl)methyl ester",4,ranked_original_d08,4,1,-0.9644358563661655,0.905345210192023,-1.8697810665581884,0
+fidelity_single,ranked_original_d08,968,Diafenthiuron (Ref: CGA 106630),214,ranked_original_d08,4,1,-1.459630273258146,0.905345210192023,-2.364975483450169,0
+fidelity_single,ranked_original_d08,980,"2-[2-(1-Chlorocyclopropyl)-3-(2-chlorophenyl)-2-hydroxypropyl]-1,2-dihydro-3H-1,2,4-triazole-3-thione",207,ranked_original_d08,4,0,-1.1024004791632254,0.905345210192023,-2.0077456893552483,0
+fidelity_single,ranked_original_d08,981,Furilazole (Ref: MON 13900),206,ranked_original_d08,4,0,-0.586326827408699,0.905345210192023,-1.491672037600722,0
+fidelity_single,ranked_original_d08,984,"8-(1,1-Dimethylethyl)-N-ethyl-N-propyl-1,4-dioxaspiro[4.5]decane-2-methanamine",204,ranked_original_d08,4,1,-0.32474521374414433,0.905345210192023,-1.2300904239361672,0
+fidelity_single,ranked_original_d08,991,"3-Chloro-5-[[[[(4,6-dimethoxy-2-pyrimidinyl)amino]carbonyl]amino]sulfonyl]-1-methyl-1H-pyrazole-4-carboxylic acid, Methyl ester",0,ranked_original_d08,4,0,0.34468914021140074,0.905345210192023,-0.5606560699806222,0
+fidelity_single,ranked_original_d08,993,3-[2-Chloro-4-(methanesulfonyl)benzoyl]-4-(phenylsulfanyl)bicyclo[3.2.1]oct-3-en-2-one,69,ranked_original_d08,4,0,-0.4821258262226517,0.905345210192023,-1.3874710364146747,0
+fidelity_single,ranked_original_d08,995,Benthiavalicarb,112,ranked_original_d08,4,0,-0.9863048193566125,0.905345210192023,-1.8916500295486354,0
+fidelity_single,ranked_original_d08,1016,N-[Methyloxido[1-[6-(trifluoromethyl)-3-pyridinyl]ethyl]-lambda4-sulfanylidene]cyanamide,190,ranked_original_d08,4,1,-0.4325256807931929,0.905345210192023,-1.337870890985216,0
+fidelity_single,ranked_original_d08,1024,Brofluthrinate (Ref: ZXI 8901),4,ranked_original_d08,4,1,-0.18662698092717217,0.905345210192023,-1.091972191119195,0
+fidelity_single,ranked_original_d08,1031,"Cyclopropanecarboxylic acid, [(3S,4R,4aR,6S,6aS,12R,12aS,12bS)-3-[(Cyclopropylcarbonyl)oxy]-1,3,4,4a,5,6,6a,12,12a,12b-decahydro-6,12-dihydroxy-4,6a,12b-trimethyl-11-oxo-9-(3-pyridinyl)-2H,11H-naphtho[2,1-b]pyrano[3,4-e]pyran-4-yl]methyl ester",181,ranked_original_d08,4,0,0.05455389611760478,0.905345210192023,-0.8507913140744182,0
+fidelity_single,ranked_original_d08,1033,Fluindapyr (Ref: IR9792),179,ranked_original_d08,4,0,-0.9278690411884983,0.905345210192023,-1.8332142513805212,0
+fidelity_single,ranked_original_d08,5,"S-[(1,3-Dihydro-1,3-dioxo-2H-isoindol-2-yl)methyl]O,O-dimethyl ester, Phosphorodithioic acid",31,ranked_original_d08,5,1,1.25145084596568,0.22263662662838035,1.0288142193372996,1
+fidelity_single,ranked_original_d08,6,"(2E)-3,7-Dimethyl-2,6-octadien-1-ol",61,ranked_original_d08,5,0,-0.8070803870088348,0.22263662662838035,-1.0297170136372151,0
+fidelity_single,ranked_original_d08,15,"Phosphoric acid 2,2-dichloroethenyl dimethyl ester",458,ranked_original_d08,5,1,1.22446401787621,0.22263662662838035,1.0018273912478297,1
+fidelity_single,ranked_original_d08,23,Hexadecanoic acid,11,ranked_original_d08,5,0,0.08829782191472368,0.22263662662838035,-0.13433880471365667,0
+fidelity_single,ranked_original_d08,26,N-Dodecylguanidine acetate (1:1),11,ranked_original_d08,5,0,-0.742272279201126,0.22263662662838035,-0.9649089058295064,0
+fidelity_single,ranked_original_d08,41,8-hydroxyquinoline,451,ranked_original_d08,5,0,-1.304718227496931,0.22263662662838035,-1.5273548541253112,0
+fidelity_single,ranked_original_d08,46,Parathion-methyl (Ref: OMS 213),18,ranked_original_d08,5,0,1.143182738556165,0.22263662662838035,0.9205461119277847,1
+fidelity_single,ranked_original_d08,49,Caprylic acid,11,ranked_original_d08,5,0,-1.001660171129208,0.22263662662838035,-1.2242967977575883,0
+fidelity_single,ranked_original_d08,52,2-Furancarboxaldehyde,448,ranked_original_d08,5,0,-1.378278293678008,0.22263662662838035,-1.6009149203063884,0
+fidelity_single,ranked_original_d08,57,Linalool,61,ranked_original_d08,5,0,-0.7982302983111165,0.22263662662838035,-1.0208669249394968,0
+fidelity_single,ranked_original_d08,58,Nonanoic acid,11,ranked_original_d08,5,0,-0.9172219395885559,0.22263662662838035,-1.1398585662169363,0
+fidelity_single,ranked_original_d08,59,Myristyl alcohol,11,ranked_original_d08,5,0,-0.2826918094570985,0.22263662662838035,-0.5053284360854788,0
+fidelity_single,ranked_original_d08,76,Pentacosane,11,ranked_original_d08,5,0,2.4411568711441696,0.22263662662838035,2.218520244515789,1
+fidelity_single,ranked_original_d08,79,Methoxychlor (Ref: OMS 466),175,ranked_original_d08,5,1,-0.022547238695414862,0.22263662662838035,-0.2451838653237952,0
+fidelity_single,ranked_original_d08,85,"Phosphorothioic acid O,O-diethyl O-2-quinoxalinyl ester  ",17,ranked_original_d08,5,1,1.0336667091914542,0.22263662662838035,0.8110300825630739,1
+fidelity_single,ranked_original_d08,96,"Phosphorothioic acid, O,O-Dimethyl O-(2,4,5-trichlorophenyl)ester",18,ranked_original_d08,5,1,1.739389189856448,0.22263662662838035,1.5167525632280676,1
+fidelity_single,ranked_original_d08,98,Verbenone,438,ranked_original_d08,5,0,-0.815255101145226,0.22263662662838035,-1.0378917277736064,0
+fidelity_single,ranked_original_d08,100,"O,O-Dimethyl S-[2-(methylamino)-2-oxoethyl]phosphorodithioic acid ester",31,ranked_original_d08,5,1,1.1414814305608996,0.22263662662838035,0.9188448039325192,1
+fidelity_single,ranked_original_d08,105,Rotenone (Ref: ENT 133),437,ranked_original_d08,5,1,-0.5107352791811213,0.22263662662838035,-0.7333719058095016,0
+fidelity_single,ranked_original_d08,106,"Phosphorothioic acid, O,O-Diethyl-O-(4-nitrophenyl)ester",18,ranked_original_d08,5,1,1.2757904023106175,0.22263662662838035,1.0531537756822371,1
+fidelity_single,ranked_original_d08,111,"1,2,3,4,5-Pentachloro-6-nitrobenzene",106,ranked_original_d08,5,0,-0.1529287913395958,0.22263662662838035,-0.37556541796797616,0
+fidelity_single,ranked_original_d08,116,Streptomycin sulphate,434,ranked_original_d08,5,0,0.9014093234111726,0.22263662662838035,0.6787726967827923,1
+fidelity_single,ranked_original_d08,130,"1-[2-(2,4-Dichlorophenyl)-3-(1,1,2,2-tetrafluoroethoxy)propyl]-1H-1,2,4-triazole",171,ranked_original_d08,5,0,-0.5380878102343072,0.22263662662838035,-0.7607244368626875,0
+fidelity_single,ranked_original_d08,132,"Phosphorothioic acid O,O-dimethyl O-(3-methyl-4-nitrophenyl)ester",18,ranked_original_d08,5,1,1.217806083348254,0.22263662662838035,0.9951694567198737,1
+fidelity_single,ranked_original_d08,141,"2,6-Dichloro-4-nitrobenzenamine",106,ranked_original_d08,5,0,-0.9512217971122912,0.22263662662838035,-1.1738584237406715,0
+fidelity_single,ranked_original_d08,149,Tecnazene,106,ranked_original_d08,5,0,-0.4661211315664584,0.22263662662838035,-0.6887577581948388,0
+fidelity_single,ranked_original_d08,150,"Phosphoric acid, Dimethyl 4-nitrophenyl ester",55,ranked_original_d08,5,1,1.044156545176243,0.22263662662838035,0.8215199185478625,1
+fidelity_single,ranked_original_d08,152,Oxytetracycline,429,ranked_original_d08,5,0,-0.8872781126755331,0.22263662662838035,-1.1099147393039135,0
+fidelity_single,ranked_original_d08,161,"N,N-Bis(1-methylethyl)carbamothioic acid, S-(2,3,3-trichloro-2-propen-1-yl) ester",427,ranked_original_d08,5,0,0.16203184406686866,0.22263662662838035,-0.060604782561511694,0
+fidelity_single,ranked_original_d08,163,"O,O'-(Thiodi-4,1-phenylene) O,O,O',O'-tetramethyl ester phosphorothioic acid",18,ranked_original_d08,5,1,2.7208375284162454,0.22263662662838035,2.498200901787865,1
+fidelity_single,ranked_original_d08,165,"O,O-Diethyl O-[6-methyl-2-(1-methylethyl)-4-pyrimidinyl] ester phosphorothioic acid",17,ranked_original_d08,5,1,1.3629375260799996,0.22263662662838035,1.1403008994516193,1
+fidelity_single,ranked_original_d08,167,Chlorthion (Ref: BAY 22/190 ),18,ranked_original_d08,5,1,1.3345539038044496,0.22263662662838035,1.1119172771760693,1
+fidelity_single,ranked_original_d08,172,"Thiodiphosphoric acid, Tetrapropyl ester",423,ranked_original_d08,5,0,1.6054233619938714,0.22263662662838035,1.382786735365491,1
+fidelity_single,ranked_original_d08,179,Myristyl acetate,11,ranked_original_d08,5,0,-0.037232716478690975,0.22263662662838035,-0.2598693431070713,0
+fidelity_single,ranked_original_d08,182,"O,O-Dimethyl S-[(4-oxo-1,2,3-benzotriazin-3(4H)-yl)methyl] ester, Phosphorodithioic acid",31,ranked_original_d08,5,1,0.9355167340025154,0.22263662662838035,0.7128801073741351,1
+fidelity_single,ranked_original_d08,186,"O,O-Dimethyl O-[3-methyl-4-(methylthio)phenyl]ester phosphorothioic acid",18,ranked_original_d08,5,1,1.38371183193137,0.22263662662838035,1.1610752053029896,1
+fidelity_single,ranked_original_d08,195,"Phosphorodithioic acid S-[(5-methoxy-2-oxo-1,3,4-thiadiazol-3(2H)yl)methyl] O,O-dimethyl ester",31,ranked_original_d08,5,1,1.2010877361504253,0.22263662662838035,0.978451109522045,1
+fidelity_single,ranked_original_d08,208,Dialifos (Ref: AC 14503),31,ranked_original_d08,5,1,1.6621515395477022,0.22263662662838035,1.4395149129193219,1
+fidelity_single,ranked_original_d08,215,Farnesol,61,ranked_original_d08,5,0,-0.2348012528997998,0.22263662662838035,-0.45743787952818016,0
+fidelity_single,ranked_original_d08,219,Chlormequat,418,ranked_original_d08,5,0,-1.1030842770226208,0.22263662662838035,-1.3257209036510011,0
+fidelity_single,ranked_original_d08,223,6-Chloro-3-pyridinecarboxylic acid,68,ranked_original_d08,5,0,-1.2351447870468188,0.22263662662838035,-1.4577814136751992,0
+fidelity_single,ranked_original_d08,225,P-Phenylphosphonothioic acid O-ethyl O-(4-nitrophenyl) ester ,55,ranked_original_d08,5,1,-0.07899610949013258,0.22263662662838035,-0.30163273611851293,0
+fidelity_single,ranked_original_d08,231,Diquat,417,ranked_original_d08,5,0,-1.4224766437555711,0.22263662662838035,-1.6451132703839515,0
+fidelity_single,ranked_original_d08,233,"Phosphorothioic acid, O,O-Diethyl O-2-pyrazinyl ester  ",17,ranked_original_d08,5,1,0.940824151796436,0.22263662662838035,0.7181875251680556,1
+fidelity_single,ranked_original_d08,255,Diphenamid (Ref: L 34314),410,ranked_original_d08,5,0,-1.0712441473676417,0.22263662662838035,-1.293880773996022,0
+fidelity_single,ranked_original_d08,256,"O-[4[(Dimethylamino)sulfonyl]phenyl]O,O-dimethylester phosphorothioic acid",18,ranked_original_d08,5,1,1.0664476312423083,0.22263662662838035,0.843811004613928,1
+fidelity_single,ranked_original_d08,259,2-Chloro-6-(trichloromethyl)pyridine,409,ranked_original_d08,5,0,-0.5596699836799726,0.22263662662838035,-0.7823066103083529,0
+fidelity_single,ranked_original_d08,261,2-Methyl-2-(methylthio)propanol O-[(methylamino)carbonyl]oxime,25,ranked_original_d08,5,1,-0.9758864121444919,0.22263662662838035,-1.1985230387728723,0
+fidelity_single,ranked_original_d08,273,2-(Dimethylamino)-N-[[(methylamino)carbonyl]oxy]-2-oxo-ethanimidothioic acid methyl ester,25,ranked_original_d08,5,1,-0.9238248547102739,0.22263662662838035,-1.1464614813386542,0
+fidelity_single,ranked_original_d08,276,"Phosphorothioic acid, O,O-Diethyl O-(3,5,6-trichloro-2-pyridinyl) ester",17,ranked_original_d08,5,1,1.820539141164275,0.22263662662838035,1.5979025145358947,1
+fidelity_single,ranked_original_d08,297,"5,6-Dihydro-2-methyl-N-phenyl-1,4-oxathiin-3-carboxamide",163,ranked_original_d08,5,0,-0.8991303496628493,0.22263662662838035,-1.1217669762912297,0
+fidelity_single,ranked_original_d08,298,N-1H-Benzimidazol-2-yl carbamic acid methyl ester,405,ranked_original_d08,5,0,-1.3218565779365914,0.22263662662838035,-1.5444932045649717,0
+fidelity_single,ranked_original_d08,316,Aldoxycarb,100,ranked_original_d08,5,0,-1.0195961518179484,0.22263662662838035,-1.2422327784463287,0
+fidelity_single,ranked_original_d08,319,Oxycarboxin (Ref: F 461),163,ranked_original_d08,5,0,-1.1033027466931546,0.22263662662838035,-1.325939373321535,0
+fidelity_single,ranked_original_d08,326,"4-Ethoxy-7-phenyl-3,5-dioxa-6-aza-4-phosphaoct-6-ene-8-nitrile 4-sulfide",157,ranked_original_d08,5,1,-0.024621583378085177,0.22263662662838035,-0.24725821000646553,0
+fidelity_single,ranked_original_d08,330,Methabenzthiazuron (Ref: BAY 74283 ),76,ranked_original_d08,5,1,-1.2167460673270387,0.22263662662838035,-1.439382693955419,0
+fidelity_single,ranked_original_d08,334,Glufosinate (Ref: HOE 00661),394,ranked_original_d08,5,0,-1.1015501082032806,0.22263662662838035,-1.324186734831661,0
+fidelity_single,ranked_original_d08,336,Dimethyl 4-(methylsulfanyl)phenyl phosphate,55,ranked_original_d08,5,1,1.1685639715571217,0.22263662662838035,0.9459273449287413,1
+fidelity_single,ranked_original_d08,338,"2-[(Diethoxyphosphinothionyl)oxy]-5-methylpyrazolo[1,5-a]pyrimidine-6-carboxylic acid ethyl ester",17,ranked_original_d08,5,1,1.075580377653134,0.22263662662838035,0.8529437510247537,1
+fidelity_single,ranked_original_d08,339,Muscalure,11,ranked_original_d08,5,0,1.9119084794887904,0.22263662662838035,1.68927185286041,1
+fidelity_single,ranked_original_d08,340,"2-Fluoroethyl ([1,1'-biphenyl]-4-yl)acetate",393,ranked_original_d08,5,0,-0.9976240923529804,0.22263662662838035,-1.2202607189813608,0
+fidelity_single,ranked_original_d08,343,"O-[2-(Diethylamino)-6-methyl-4-pyrimidinyl]O,O-dimethyl ester, Phosphorothioic acid",17,ranked_original_d08,5,1,1.088345317861032,0.22263662662838035,0.8657086912326517,1
+fidelity_single,ranked_original_d08,347,"Phosphorothioic acid O-[2-(diethylamino)-6-methyl-4-pyrimidinyl] O,O-diethyl ester",17,ranked_original_d08,5,1,1.2799056554500723,0.22263662662838035,1.057269028821692,1
+fidelity_single,ranked_original_d08,351,2-Methyl-2-(methylsulfinyl)propanal O-[(methylamino)carbonyl]oxime,100,ranked_original_d08,5,1,-1.0844123124166725,0.22263662662838035,-1.3070489390450528,0
+fidelity_single,ranked_original_d08,357,"O,O-Dimethyl O-(3,5,6-trichloro-2-pyridinyl) ester phosphorothioic acid",37,ranked_original_d08,5,1,1.5495523756794665,0.22263662662838035,1.3269157490510861,1
+fidelity_single,ranked_original_d08,364,"3,3-Dimethyl-1-(methylthio)-2-butanone O-[(methylamino)carbonyl]oxime",25,ranked_original_d08,5,1,-0.8137824734636006,0.22263662662838035,-1.036419100091981,0
+fidelity_single,ranked_original_d08,372,Isoxathion (Ref: SL 6711),17,ranked_original_d08,5,1,1.2347592295783976,0.22263662662838035,1.0121226029500172,1
+fidelity_single,ranked_original_d08,377,Frontalin,386,ranked_original_d08,5,0,-0.9482755879953633,0.22263662662838035,-1.1709122146237436,0
+fidelity_single,ranked_original_d08,381,"N-[5-(1,1-Dimethylethyl)-1,3,4-thiadiazol-2-yl]-N,N'-dimethylurea",76,ranked_original_d08,5,0,-1.0407299895132116,0.22263662662838035,-1.263366616141592,0
+fidelity_single,ranked_original_d08,397,2-(Octylsulfanyl)ethan-1-ol,11,ranked_original_d08,5,0,-0.8334780779318791,0.22263662662838035,-1.0561147045602595,0
+fidelity_single,ranked_original_d08,402,5-Methyl-3(2H)-isoxazolone,380,ranked_original_d08,5,0,-1.3125019124220252,0.22263662662838035,-1.5351385390504055,0
+fidelity_single,ranked_original_d08,435,Ipsenol,374,ranked_original_d08,5,0,-0.8778856600953002,0.22263662662838035,-1.1005222867236806,0
+fidelity_single,ranked_original_d08,436,"N,N'-[Thiobis[(methylimino)carbonyloxy]]bisethanimidothioic acid dimethyl ester",25,ranked_original_d08,5,1,-0.12567668899411188,0.22263662662838035,-0.34831331562249224,0
+fidelity_single,ranked_original_d08,458,"Phosphorothioic acid O-(2,6-dichloro-4-methylphenyl) O,O-dimethyl ester",18,ranked_original_d08,5,0,1.5864435168057192,0.22263662662838035,1.3638068901773388,1
+fidelity_single,ranked_original_d08,459,Butocarboxim (Ref: Co 755),25,ranked_original_d08,5,1,-0.975584930377698,0.22263662662838035,-1.1982215570060784,0
+fidelity_single,ranked_original_d08,468,Aviglycine,370,ranked_original_d08,5,0,-1.2356604328338712,0.22263662662838035,-1.4582970594622515,0
+fidelity_single,ranked_original_d08,479,Thiocyclam,368,ranked_original_d08,5,0,-0.813158253156482,0.22263662662838035,-1.0357948797848624,0
+fidelity_single,ranked_original_d08,486,Oxabetrinil (Ref: CGA 92194),157,ranked_original_d08,5,0,-1.3107014887188821,0.22263662662838035,-1.5333381153472625,0
+fidelity_single,ranked_original_d08,494,"[(3,5,6-Trichloro-2-pyridinyl)oxy]acetic acid, 2-Butoxyethyl ester",94,ranked_original_d08,5,0,-0.6033977719281172,0.22263662662838035,-0.8260343985564975,0
+fidelity_single,ranked_original_d08,533,Methoxyfenozide (Ref: RH 2485),71,ranked_original_d08,5,0,-0.3233654254415388,0.22263662662838035,-0.5460020520699191,0
+fidelity_single,ranked_original_d08,536,Halofenozide (Ref: RH 0345),71,ranked_original_d08,5,0,-0.49941366155473155,0.22263662662838035,-0.7220502881831119,0
+fidelity_single,ranked_original_d08,549,"3,5-Dichloro-N-(3-chloro-1-ethyl-1-methyl-2-oxopropyl)-4-methylbenzamide",355,ranked_original_d08,5,0,-0.3552277365153369,0.22263662662838035,-0.5778643631437173,0
+fidelity_single,ranked_original_d08,555,"Phosphorothioic acid O,O-diethyl-O-(1,2,2,2-tetrachloroethyl) ester",352,ranked_original_d08,5,1,1.8814535886651083,0.22263662662838035,1.658816962036728,1
+fidelity_single,ranked_original_d08,557,"2-[2-Chloro-4-fluoro-5-(1,3,4,5,6,7-hexahydro-1,3-dioxo-2H-isoindol-2-yl)phenoxy]acetic acid pentyl ester",66,ranked_original_d08,5,0,-0.12905308247064973,0.22263662662838035,-0.3516897090990301,0
+fidelity_single,ranked_original_d08,563,"1-(1,1-Dimethylethyl)-2-(4-ethylbenzoyl)hydrazide-3,5-dimethylbenzoic acid",71,ranked_original_d08,5,0,-0.2616541386473141,0.22263662662838035,-0.4842907652756945,0
+fidelity_single,ranked_original_d08,575,"2-(Difluoromethyl)-5-(4,5-dihydro-2-thiazolyl)-4-(2-methylpropyl)-6-(trifluoromethyl)-3-pyridinecarboxylic acid methyl ester",115,ranked_original_d08,5,0,-0.009068771533767617,0.22263662662838035,-0.23170539816214797,0
+fidelity_single,ranked_original_d08,579,Fenpiclonil (Ref: CGA 142705),114,ranked_original_d08,5,1,-0.6975059268033075,0.22263662662838035,-0.9201425534316878,0
+fidelity_single,ranked_original_d08,585,Anilofos (Ref: HOE 30374),31,ranked_original_d08,5,1,1.757451318279779,0.22263662662838035,1.5348146916513987,1
+fidelity_single,ranked_original_d08,587,"2-(Acetyloxy)-3-dodecyl-1,4-naphthalenedione",345,ranked_original_d08,5,0,0.4587186710548625,0.22263662662838035,0.23608204442648217,1
+fidelity_single,ranked_original_d08,601,"4,5-Dihydro-6-methyl-4-[(E)-(3-pyridinylmethylene)amino]-1,2,4-triazin-3(2H)-one",339,ranked_original_d08,5,0,-1.264555012379537,0.22263662662838035,-1.4871916390079174,0
+fidelity_single,ranked_original_d08,612,Metosulam (Ref: XDE 511),87,ranked_original_d08,5,0,-1.0263928826189588,0.22263662662838035,-1.2490295092473391,0
+fidelity_single,ranked_original_d08,620,6-chloro-3-pyridinemethanol,68,ranked_original_d08,5,0,-1.290803133570975,0.22263662662838035,-1.5134397601993554,0
+fidelity_single,ranked_original_d08,634,Butathiofos (Ref: Dowco 429),17,ranked_original_d08,5,1,1.3628902267461829,0.22263662662838035,1.1402536001178025,1
+fidelity_single,ranked_original_d08,635,Acetamiprid,68,ranked_original_d08,5,1,-1.105715740268538,0.22263662662838035,-1.3283523668969184,0
+fidelity_single,ranked_original_d08,640,Isoxaflutole (Ref: RPA 201772),146,ranked_original_d08,5,0,-0.8189789843391484,0.22263662662838035,-1.0416156109675287,0
+fidelity_single,ranked_original_d08,641,Flumiclorac,66,ranked_original_d08,5,0,-0.7248529779599817,0.22263662662838035,-0.9474896045883621,0
+fidelity_single,ranked_original_d08,643,"4-Amino-N-(1,1-dimethylethyl)-4,5-dihydro-3-(1-methylethyl)-5-oxo-1H-1,2,4-triazole-1-carboxamide",330,ranked_original_d08,5,0,-1.1737853130029787,0.22263662662838035,-1.396421939631359,0
+fidelity_single,ranked_original_d08,645,"(5-Hydroxy-1,3-dimethyl-1H-pyrazol-4-yl)[2-(methylsulfonyl)-4-(trifluoromethyl)phenyl]methanone",146,ranked_original_d08,5,0,-1.0918687110203162,0.22263662662838035,-1.3145053376486966,0
+fidelity_single,ranked_original_d08,656,"2,2-Dimethylpropanoic acid  8-(2,6-diethyl-4-methylphenyl)-1,2,4,5- tetrahydro-7-oxo-7H-pyrazolo[1,2-d][1,4,5]oxadiazepin-9-yl ester",326,ranked_original_d08,5,0,-0.47393411645724903,0.22263662662838035,-0.6965707430856294,0
+fidelity_single,ranked_original_d08,664,Diflovidazin (Ref: SZ1 121),116,ranked_original_d08,5,0,-0.9904539043502734,0.22263662662838035,-1.2130905309786537,0
+fidelity_single,ranked_original_d08,675,Chromafenozide (Ref: ANS 118),71,ranked_original_d08,5,0,-0.07806294517671297,0.22263662662838035,-0.3006995718050933,0
+fidelity_single,ranked_original_d08,682,Pyriftalid (Ref: CGA 279233),317,ranked_original_d08,5,0,-0.9978730010512695,0.22263662662838035,-1.2205096276796499,0
+fidelity_single,ranked_original_d08,688,2-Chloro-N-(2-ethoxyethyl)-N-(2-methyl-1-phenyl-1-propen-1-yl)acetamide,143,ranked_original_d08,5,0,-0.7110468063031004,0.22263662662838035,-0.9336834329314807,0
+fidelity_single,ranked_original_d08,698,Beflubutamid (Ref: UBH 820),314,ranked_original_d08,5,0,-0.44280759549668325,0.22263662662838035,-0.6654442221250636,0
+fidelity_single,ranked_original_d08,711,Cycloxydim (Ref: BAS 517H),45,ranked_original_d08,5,0,-0.37770829164364805,0.22263662662838035,-0.6003449182720284,0
+fidelity_single,ranked_original_d08,723,"N-[[(Methylamino)carbonyl]oxy]ethanimidothioic acid, 2-Cyanoethylester",25,ranked_original_d08,5,0,-0.8946033091972474,0.22263662662838035,-1.1172399358256278,0
+fidelity_single,ranked_original_d08,725,Sethoxydim (Ref: BAS 9052H),45,ranked_original_d08,5,1,-0.3508977170429972,0.22263662662838035,-0.5735343436713776,0
+fidelity_single,ranked_original_d08,726,"S-[(5-Ethoxy-2-oxo-1,3,4-thiadiazol-3(2H)-yl)methyl] O,O-dimethyl phosphorodithioate",31,ranked_original_d08,5,1,1.21169931233816,0.22263662662838035,0.9890626857097797,1
+fidelity_single,ranked_original_d08,732,Tralkoxydim (Ref: PP 604),45,ranked_original_d08,5,0,-0.41489358108317553,0.22263662662838035,-0.6375302077115559,0
+fidelity_single,ranked_original_d08,736,Imibenconazole (Ref: HF 6305),137,ranked_original_d08,5,0,0.14026349254688775,0.22263662662838035,-0.0823731340814926,0
+fidelity_single,ranked_original_d08,741,N-(Cyanomethyl)-4-(trifluoromethyl)-3-pyridinecarboxamide,306,ranked_original_d08,5,0,-1.189546894277525,0.22263662662838035,-1.4121835209059053,0
+fidelity_single,ranked_original_d08,744,"N-(5,7-Dimethoxy[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)-2-methoxy-4-(trifluoromethyl)-3-pyridinesulfonamide",87,ranked_original_d08,5,0,-1.1974858520665492,0.22263662662838035,-1.4201224786949296,0
+fidelity_single,ranked_original_d08,749,"C6-12 Fatty acids, Me esters",11,ranked_original_d08,5,0,-0.7885891327667043,0.22263662662838035,-1.0112257593950846,0
+fidelity_single,ranked_original_d08,799,Butroxydim (Ref: ICIA0500),45,ranked_original_d08,5,0,0.05420961307970096,0.22263662662838035,-0.1684270135486794,0
+fidelity_single,ranked_original_d08,802,"2-{2-[(2,5-Dimethylphenoxy)methyl]phenyl}-2-methoxy-N-methylacetamide",131,ranked_original_d08,5,0,-0.9233640297754544,0.22263662662838035,-1.1460006564038347,0
+fidelity_single,ranked_original_d08,816,"3-(Difluoromethyl)-N-methoxy-1-methyl-N-[1-(2,4,6-trichlorophenyl)propan-2-yl]-1H-pyrazole-4-carboxamide",284,ranked_original_d08,5,0,-0.026862411409522835,0.22263662662838035,-0.2494990380379032,0
+fidelity_single,ranked_original_d08,837,Hydroquinone,278,ranked_original_d08,5,0,-1.2593876275839584,0.22263662662838035,-1.4820242542123387,0
+fidelity_single,ranked_original_d08,845,1-decanol,11,ranked_original_d08,5,0,-0.8181563681629793,0.22263662662838035,-1.0407929947913597,0
+fidelity_single,ranked_original_d08,857,Metaldehyde,268,ranked_original_d08,5,0,-0.95491364212557,0.22263662662838035,-1.1775502687539503,0
+fidelity_single,ranked_original_d08,858,Nerolidol,61,ranked_original_d08,5,0,-0.23362982586938585,0.22263662662838035,-0.4562664524977662,0
+fidelity_single,ranked_original_d08,860,Paraffin oils,266,ranked_original_d08,5,0,-1.1773707759429097,0.22263662662838035,-1.40000740257129,0
+fidelity_single,ranked_original_d08,870,Lenacil (Ref: DPX B634),260,ranked_original_d08,5,0,-1.0894561226324218,0.22263662662838035,-1.312092749260802,0
+fidelity_single,ranked_original_d08,900,Dikegulac,249,ranked_original_d08,5,0,-0.8828970013384634,0.22263662662838035,-1.1055336279668437,0
+fidelity_single,ranked_original_d08,906,Bupirimate (Ref: PP 588),247,ranked_original_d08,5,0,-1.1582838329592153,0.22263662662838035,-1.3809204595875957,0
+fidelity_single,ranked_original_d08,915,N-[[(Methylamino)carbonyl]oxy]ethanimidothioic acid methyl ester,25,ranked_original_d08,5,1,-0.959724850600999,0.22263662662838035,-1.1823614772293793,0
+fidelity_single,ranked_original_d08,926,Pirimicarb (Ref: OMS 1330),238,ranked_original_d08,5,1,-1.216785727683975,0.22263662662838035,-1.4394223543123554,0
+fidelity_single,ranked_original_d08,939,4-Bromo-2-(4-chlorophenyl)-1-(ethoxymethyl)-5-(trifluoromethyl)-1H-pyrrole-3-carbonitrile,229,ranked_original_d08,5,1,0.2309540410467168,0.22263662662838035,0.008317414418336444,1
+fidelity_single,ranked_original_d08,948,24-epibrassinolide,225,ranked_original_d08,5,1,0.04899719462680885,0.22263662662838035,-0.1736394320015715,0
+fidelity_single,ranked_original_d08,958,Triazoxide (Ref: SAS 9244),220,ranked_original_d08,5,0,-1.5738266156128358,0.22263662662838035,-1.7964632422412161,0
+fidelity_single,ranked_original_d08,960,"3,6-Bis(2-chlorophenyl)-1,2,4,5-tetrazine",116,ranked_original_d08,5,0,-0.8710607355198281,0.22263662662838035,-1.0936973621482085,0
+fidelity_single,ranked_original_d08,969,"2-(Difluoromethyl)-4-(2-methylpropyl)-6-(trifluoromethyl)-3,5-pyridinedicarbothioic acid, S3,S5-Dimethyl ester",115,ranked_original_d08,5,0,0.30342255726358935,0.22263662662838035,0.080785930635209,1
+fidelity_single,ranked_original_d08,971,Silafluofen (Ref: HOE 084498),212,ranked_original_d08,5,1,0.45479256837979065,0.22263662662838035,0.2321559417514103,1
+fidelity_single,ranked_original_d08,972,Rhyncolure,211,ranked_original_d08,5,0,-0.9572568973747551,0.22263662662838035,-1.1798935240031354,0
+fidelity_single,ranked_original_d08,974,Clethodim (Ref: RE 45601),45,ranked_original_d08,5,0,-0.1493717511615653,0.22263662662838035,-0.37200837778994567,0
+fidelity_single,ranked_original_d08,975,"2-[7-Fluoro-3,4-dihydro-3-oxo-4-(2-propynyl)-2H-1,4-benzoxazin-6-yl]-4,5,6,7-tetrahydro-1H-isoindole-1,3(2H)-dione",66,ranked_original_d08,5,0,-0.8406894703163861,0.22263662662838035,-1.0633260969447664,0
+fidelity_single,ranked_original_d08,979,"4-(2,2-Difluoro-1,3-benzodioxol-4-yl)-1H-pyrrole-3-carbonitrile",114,ranked_original_d08,5,0,-1.0328024640844564,0.22263662662838035,-1.2554390907128368,0
+fidelity_single,ranked_original_d08,990,Phthalide (Ref: BAY 96610),201,ranked_original_d08,5,0,-0.4408359606247654,0.22263662662838035,-0.6634725872531457,0
+fidelity_single,ranked_original_d08,1008,Ethidimuron (Ref: MET 1486 ),76,ranked_original_d08,5,0,-1.057607652606949,0.22263662662838035,-1.2802442792353292,0
+fidelity_single,ranked_original_d08,1010,Cyenopyrafen (Ref: NC-512 ),194,ranked_original_d08,5,0,0.18606988450565431,0.22263662662838035,-0.03656674212272604,0
+fidelity_single,ranked_original_d08,1015,"3-Phenyl-5-(2-thienyl)-1,2,4-oxadiazole",191,ranked_original_d08,5,1,-1.1549302919954503,0.22263662662838035,-1.3775669186238306,0
+fidelity_single,ranked_original_d08,1027,Broflanilide (Ref: MCI-8007),185,ranked_original_d08,5,1,2.52497595487824,0.22263662662838035,2.3023393282498597,1
+fidelity_single,ranked_original_d08,1032,Fenpicoxamid (Ref: XDE 777),180,ranked_original_d08,5,0,-0.22987761488441372,0.22263662662838035,-0.45251424151279407,0

@@ -1,0 +1,21 @@
+{
+  "C": 1.0,
+  "FAMILY": "rbf_median",
+  "FEATURES": [
+    "n_OP",
+    "MolLogP",
+    "NumHDonors"
+  ],
+  "MODEL_SHA256": "5f02c56f2138c4aec0558a05812089e5ae0016db3ad81a6f9aa7f183724dc22b",
+  "N_TRAIN": 712,
+  "PARAMS": {
+    "family": "rbf_median",
+    "gamma_fixed": null,
+    "gamma_mode": "median_heuristic",
+    "gamma_multiplier": 2.0
+  },
+  "REALIZED_GAMMA": 0.7744561184029803,
+  "REPRESENTATION": "ranked_d03",
+  "SEED": 20260824,
+  "THRESHOLD": 0.4043168401948558
+}

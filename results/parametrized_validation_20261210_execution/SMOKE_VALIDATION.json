@@ -1,0 +1,27 @@
+{
+  "conditions": 20,
+  "warnings": [],
+  "legacy_max_abs_error": 0.0,
+  "numeric_columns": {
+    "QUBITS": 0.0,
+    "AUROC_MEAN": 0.0,
+    "AUROC_SD": 0.0,
+    "AUPRC_MEAN": 0.0,
+    "AUPRC_SD": 0.0,
+    "POOLED_AUROC": 0.0,
+    "POOLED_BA": 0.0,
+    "POOLED_MCC": 0.0,
+    "SENSITIVITY": 0.0,
+    "SPECIFICITY": 0.0,
+    "TP": 0.0,
+    "TN": 0.0,
+    "FP": 0.0,
+    "FN": 0.0,
+    "FINAL_C": 0.0,
+    "FINAL_THRESHOLD": 0.0,
+    "FINAL_EFFECTIVE_RANK": 0.0,
+    "CANDIDATES": 0.0
+  },
+  "postfreeze_conditions": 20,
+  "maximum_reload_error": 0.0
+}

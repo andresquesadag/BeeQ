@@ -1,0 +1,7 @@
+FAMILY,REPRESENTATION,QUBITS,SCOPE,C,PARAMS,THRESHOLD,INNER_AUROC_MEAN,INNER_AUROC_SD
+iqp_zz,original_d05,5,outer_1,1.0,"{""family"": ""iqp_zz"", ""feature_scale"": 0.5, ""interaction_strength"": 1.0}",0.9166930509266851,0.7784741579255037,0.047668149336253095
+iqp_zz,original_d05,5,outer_2,100.0,"{""family"": ""iqp_zz"", ""feature_scale"": 0.125, ""interaction_strength"": 1.0}",0.15839483334365223,0.7506482078503779,0.10039160027118064
+iqp_zz,original_d05,5,outer_3,100.0,"{""family"": ""iqp_zz"", ""feature_scale"": 0.125, ""interaction_strength"": 1.0}",0.028568446314247653,0.6715930668484347,0.10775043611976415
+iqp_zz,original_d05,5,outer_4,1.0,"{""family"": ""iqp_zz"", ""feature_scale"": 0.5, ""interaction_strength"": 1.0}",0.7764569022941912,0.6663821207128428,0.08374677954630343
+iqp_zz,original_d05,5,outer_5,10.0,"{""family"": ""iqp_zz"", ""feature_scale"": 0.125, ""interaction_strength"": 1.0}",0.01827739466869094,0.6980315379663262,0.06279521346215618
+iqp_zz,original_d05,5,final,1.0,"{""family"": ""iqp_zz"", ""feature_scale"": 0.5, ""interaction_strength"": 1.0}",0.7970807773103901,0.7107562282571601,0.11405518816480262

@@ -51,3 +51,14 @@ SVC fitting; retaining the historical C-contiguous outer-training layout
 resolved it before complete runs. Failed scratch outputs are retained locally
 under `tmp`, not advertised as completed campaigns. Both complete runs contain
 1,293 fits with zero captured warnings and match all 19 scientific artifacts.
+
+## R1 sweep and its audited replay
+
+This file also serves as the baseline protocol reference in R1 configurations.
+The broader family/representation grids and their training-only width rule are
+specified in `PROTOCOL_R1_PARAMETRIZED.md` and in each run's self-contained
+`CONFIG.json`. R1 is not the three-condition IQP experiment above. Its audited
+replay adds persistent models, local preprocessing and threshold OOF records,
+per-condition Development freezes and captured source files. The final evidence
+and corrections are indexed in `HANDOFF_VALIDADO_FINAL_R1.md`; no historical
+numeric result or source hash is silently replaced.

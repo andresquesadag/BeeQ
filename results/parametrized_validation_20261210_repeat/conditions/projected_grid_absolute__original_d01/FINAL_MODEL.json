@@ -1,0 +1,24 @@
+{
+  "C": 0.1,
+  "FAMILY": "projected_grid_absolute",
+  "FEATURES": [
+    "MolLogP"
+  ],
+  "MODEL_SHA256": "ced8c06b78905e06a0e4bca1e2878c8d0edc996d55b77bcfbccf17b4fc297e8f",
+  "N_TRAIN": 712,
+  "PARAMS": {
+    "edge_mode": "chain",
+    "entangler": true,
+    "eta": 1.0,
+    "family": "projected_grid_absolute",
+    "feature_scale": 0.125,
+    "gamma_fixed": 0.1,
+    "gamma_mode": "fixed",
+    "gamma_multiplier": 1.0,
+    "layers": 2
+  },
+  "REALIZED_GAMMA": 0.1,
+  "REPRESENTATION": "original_d01",
+  "SEED": 20260824,
+  "THRESHOLD": 0.9833548582611681
+}

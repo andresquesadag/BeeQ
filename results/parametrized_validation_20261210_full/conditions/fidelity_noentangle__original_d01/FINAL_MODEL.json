@@ -1,0 +1,20 @@
+{
+  "C": 0.1,
+  "FAMILY": "fidelity_noentangle",
+  "FEATURES": [
+    "MolLogP"
+  ],
+  "MODEL_SHA256": "094b4713d4adfd8e6750fe9ce48b5b7a625f7ad71417c1b64e764b5c89a11663",
+  "N_TRAIN": 712,
+  "PARAMS": {
+    "edge_mode": "chain",
+    "entangler": false,
+    "family": "fidelity_noentangle",
+    "feature_scale": 0.125,
+    "layers": 2
+  },
+  "REALIZED_GAMMA": null,
+  "REPRESENTATION": "original_d01",
+  "SEED": 20260824,
+  "THRESHOLD": 0.8710077397025114
+}

@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "sources_unchanged": true,
+  "comparisons": [
+    {
+      "file": "geometry/GEOMETRY.csv",
+      "rows": 1120,
+      "exact_data_match": true
+    },
+    {
+      "file": "geometry/PAIRWISE_ANCHOR_CKA.csv",
+      "rows": 9730,
+      "exact_data_match": true
+    },
+    {
+      "file": "geometry/ARM_REPRESENTATION_MAP.csv",
+      "rows": 30,
+      "exact_data_match": true
+    },
+    {
+      "file": "ablation/ABLATION_PAIRS.csv",
+      "rows": 560,
+      "exact_data_match": true
+    },
+    {
+      "file": "ablation/ABLATION_DIGEST.csv",
+      "rows": 20,
+      "exact_data_match": true
+    }
+  ]
+}

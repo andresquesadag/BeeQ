@@ -1,0 +1,26 @@
+{
+  "C": 1.0,
+  "FAMILY": "projected_local",
+  "FEATURES": [
+    "n_OP",
+    "MolLogP",
+    "NumHDonors"
+  ],
+  "MODEL_SHA256": "8d731f84eb017c8a1ba1bc9d461628d39307b7505fd3148d6349f5a86c41d772",
+  "N_TRAIN": 712,
+  "PARAMS": {
+    "edge_mode": "chain",
+    "entangler": true,
+    "eta": 0.0,
+    "family": "projected_local",
+    "feature_scale": 0.25,
+    "gamma_fixed": null,
+    "gamma_mode": "median_heuristic",
+    "gamma_multiplier": 1.0,
+    "layers": 2
+  },
+  "REALIZED_GAMMA": 15.716329090892055,
+  "REPRESENTATION": "ranked_d03",
+  "SEED": 20260824,
+  "THRESHOLD": 0.8773212499750611
+}

@@ -1,0 +1,25 @@
+{
+  "C": 1.0,
+  "FAMILY": "rbf_fixed",
+  "FEATURES": [
+    "MolLogP",
+    "MolWt",
+    "TPSA_SP",
+    "NumHDonors",
+    "NumRotatableBonds",
+    "NumAromaticRings",
+    "nHalogen"
+  ],
+  "MODEL_SHA256": "3dfe05fae23118dcf3d194ab7b0f322baeaa89ec8eac15515ee407e09327a9ed",
+  "N_TRAIN": 712,
+  "PARAMS": {
+    "family": "rbf_fixed",
+    "gamma_fixed": 0.1,
+    "gamma_mode": "fixed",
+    "gamma_multiplier": 1.0
+  },
+  "REALIZED_GAMMA": 0.1,
+  "REPRESENTATION": "original_d07",
+  "SEED": 20260824,
+  "THRESHOLD": 0.2517149429487109
+}

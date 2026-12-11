@@ -1,0 +1,22 @@
+{
+  "C": 1.0,
+  "FAMILY": "rbf_fixed",
+  "FEATURES": [
+    "MolLogP",
+    "MolWt",
+    "TPSA_SP",
+    "NumHDonors"
+  ],
+  "MODEL_SHA256": "1bee40c511da1017a400667572825b4db002d12f1320937d8c3e572ca3bc26fc",
+  "N_TRAIN": 712,
+  "PARAMS": {
+    "family": "rbf_fixed",
+    "gamma_fixed": 0.3,
+    "gamma_mode": "fixed",
+    "gamma_multiplier": 1.0
+  },
+  "REALIZED_GAMMA": 0.3,
+  "REPRESENTATION": "original_d04",
+  "SEED": 20260824,
+  "THRESHOLD": 0.3411057497459059
+}

@@ -1,0 +1,24 @@
+{
+  "C": 1.0,
+  "FAMILY": "projected_local",
+  "FEATURES": [
+    "MolLogP"
+  ],
+  "MODEL_SHA256": "7d9fb8c875d1c26ab5a4b1f5d3f5019c6ae8fd1da3a864775724d1ddb484434d",
+  "N_TRAIN": 712,
+  "PARAMS": {
+    "edge_mode": "chain",
+    "entangler": true,
+    "eta": 0.0,
+    "family": "projected_local",
+    "feature_scale": 0.25,
+    "gamma_fixed": null,
+    "gamma_mode": "median_heuristic",
+    "gamma_multiplier": 1.0,
+    "layers": 2
+  },
+  "REALIZED_GAMMA": 16.02702246402912,
+  "REPRESENTATION": "original_d01",
+  "SEED": 20260824,
+  "THRESHOLD": -0.2294350787031039
+}

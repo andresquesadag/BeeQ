@@ -1,0 +1,27 @@
+{
+  "C": 10.0,
+  "FAMILY": "projected_grid_absolute",
+  "FEATURES": [
+    "n_OP",
+    "MolLogP",
+    "NumHDonors",
+    "NumRotatableBonds"
+  ],
+  "MODEL_SHA256": "6ea6611eab08d6cf090f9e1f72056e81eb8072b9993c7da681e1d7e6468dcb74",
+  "N_TRAIN": 712,
+  "PARAMS": {
+    "edge_mode": "chain",
+    "entangler": true,
+    "eta": 1.0,
+    "family": "projected_grid_absolute",
+    "feature_scale": 0.125,
+    "gamma_fixed": 0.1,
+    "gamma_mode": "fixed",
+    "gamma_multiplier": 1.0,
+    "layers": 2
+  },
+  "REALIZED_GAMMA": 0.1,
+  "REPRESENTATION": "ranked_d04",
+  "SEED": 20260824,
+  "THRESHOLD": -0.35254982137355134
+}

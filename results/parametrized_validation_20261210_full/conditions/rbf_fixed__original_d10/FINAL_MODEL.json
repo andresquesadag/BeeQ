@@ -1,0 +1,28 @@
+{
+  "C": 1.0,
+  "FAMILY": "rbf_fixed",
+  "FEATURES": [
+    "MolLogP",
+    "MolWt",
+    "TPSA_SP",
+    "NumHDonors",
+    "NumRotatableBonds",
+    "NumAromaticRings",
+    "nHalogen",
+    "n_OP",
+    "LiPHEX_prediction",
+    "sasa002_frac_polar_hetero_only"
+  ],
+  "MODEL_SHA256": "a26d26a91f450ed95b747692c0d0126985e4d1e4b7f3f60e86b73e7abc5b3ff7",
+  "N_TRAIN": 712,
+  "PARAMS": {
+    "family": "rbf_fixed",
+    "gamma_fixed": 0.03,
+    "gamma_mode": "fixed",
+    "gamma_multiplier": 1.0
+  },
+  "REALIZED_GAMMA": 0.03,
+  "REPRESENTATION": "original_d10",
+  "SEED": 20260824,
+  "THRESHOLD": 0.9159659629362303
+}

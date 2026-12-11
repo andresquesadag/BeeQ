@@ -1,0 +1,190 @@
+FAMILY,REPRESENTATION,EVALUATION,ID,name,BUTINA_CLUSTER_ID,MODEL,OUTER_FOLD,LABEL,SCORE,THRESHOLD,MARGIN,PRED
+projected_grid_median,original_d06,historical_holdout,1,Ethanedioic acid,461.0,original_d06,historical_holdout,0,-1.0891066730283727,0.5598129500533343,-1.648919623081707,0
+projected_grid_median,original_d06,historical_holdout,4,Tetradifon (Ref: ENT 23737),459.0,original_d06,historical_holdout,1,-0.5134953025255324,0.5598129500533343,-1.0733082525788666,0
+projected_grid_median,original_d06,historical_holdout,9,Bromophos,29.0,original_d06,historical_holdout,1,0.058111078345874034,0.5598129500533343,-0.5017018717074603,0
+projected_grid_median,original_d06,historical_holdout,28,Cartap (Ref: TL 1258),454.0,original_d06,historical_holdout,1,1.0452808021734024,0.5598129500533343,0.48546785212006804,1
+projected_grid_median,original_d06,historical_holdout,45,"N-Acetylphosphoramidothioic acid O,S-dimethyl ester",449.0,original_d06,historical_holdout,1,1.0500876387861409,0.5598129500533343,0.49027468873280655,1
+projected_grid_median,original_d06,historical_holdout,54,"2,4-Dichloro-1-(4-nitrophenoxy)benzene",1.0,original_d06,historical_holdout,0,-0.30773513278008835,0.5598129500533343,-0.8675480828334227,0
+projected_grid_median,original_d06,historical_holdout,61,"2,4-D (Ref: L 208)",1.0,original_d06,historical_holdout,0,-0.8078058617116621,0.5598129500533343,-1.3676188117649963,0
+projected_grid_median,original_d06,historical_holdout,63,"N-(1-Ethylpropyl)-3,4-dimethyl-2,6-dinitro-benzenamine",162.0,original_d06,historical_holdout,0,1.0654114689410452,0.5598129500533343,0.5055985188877109,1
+projected_grid_median,original_d06,historical_holdout,64,Vernolate (Ref: R-106),34.0,original_d06,historical_holdout,1,0.184572468754304,0.5598129500533343,-0.3752404812990303,0
+projected_grid_median,original_d06,historical_holdout,73,"N,N-Bis(2-methylpropyl)carbamothioic acid S-ethyl ester",176.0,original_d06,historical_holdout,0,0.23684976196317997,0.5598129500533343,-0.32296318809015434,0
+projected_grid_median,original_d06,historical_holdout,74,4-Chloro-alpha-(4-chlorophenyl)-alpha-methylbenzenemethanol,74.0,original_d06,historical_holdout,0,-0.85353192368623,0.5598129500533343,-1.4133448737395642,0
+projected_grid_median,original_d06,historical_holdout,80,Jasmone,442.0,original_d06,historical_holdout,0,-0.9500465438742793,0.5598129500533343,-1.5098594939276135,0
+projected_grid_median,original_d06,historical_holdout,82,"N-[1-[(Butylamino)carbonyl]-1H-benzimidazol-2-yl]carbamic acid, Methyl ester",440.0,original_d06,historical_holdout,1,-1.015708022185315,0.5598129500533343,-1.5755209722386492,0
+projected_grid_median,original_d06,historical_holdout,91,4-Chloro-alpha-(4-chlorophenyl)-alpha-(trichloromethyl)benzenemethanol,74.0,original_d06,historical_holdout,1,-0.06948659397122725,0.5598129500533343,-0.6292995440245616,0
+projected_grid_median,original_d06,historical_holdout,103,Pyrethrins (pyrethrin I),14.0,original_d06,historical_holdout,1,0.820289133162305,0.5598129500533343,0.2604761831089707,1
+projected_grid_median,original_d06,historical_holdout,113,Carene,435.0,original_d06,historical_holdout,0,-1.1746879553081486,0.5598129500533343,-1.7345009053614828,0
+projected_grid_median,original_d06,historical_holdout,120,(4-chlorophenoxy)acetic acid,10.0,original_d06,historical_holdout,0,-0.7270625786247376,0.5598129500533343,-1.2868755286780718,0
+projected_grid_median,original_d06,historical_holdout,121,Pyrethrins and Pyrethroids,14.0,original_d06,historical_holdout,1,1.0534613095959138,0.5598129500533343,0.49364835954257946,1
+projected_grid_median,original_d06,historical_holdout,124,Acifluorfen (Ref: RH 5781),5.0,original_d06,historical_holdout,0,-0.3138548537234609,0.5598129500533343,-0.8736678037767952,0
+projected_grid_median,original_d06,historical_holdout,136,"1-[[2-(2,4-Dichlorophenyl)-4-propyl-1,3-dioxolan-2-yl]methyl]-1H-1,2,4-triazole",57.0,original_d06,historical_holdout,0,-1.102066406806678,0.5598129500533343,-1.661879356860012,0
+projected_grid_median,original_d06,historical_holdout,137,2-(4-Chloro-2-methylphenoxy)acetic acid,10.0,original_d06,historical_holdout,0,-0.7531765338587704,0.5598129500533343,-1.3129894839121046,0
+projected_grid_median,original_d06,historical_holdout,139,"2,2-Dimethyl-3-(2-methyl-1-propen-1-yl)cyclopropanecarboxylic acid [5-(phenylmethyl)-3-furanyl]methyl ester",20.0,original_d06,historical_holdout,1,0.2213015057043286,0.5598129500533343,-0.3385114443490057,0
+projected_grid_median,original_d06,historical_holdout,151,Bioallethrin,14.0,original_d06,historical_holdout,1,0.46517269236300507,0.5598129500533343,-0.09464025769032924,0
+projected_grid_median,original_d06,historical_holdout,162,Chitosan hydrochloride,426.0,original_d06,historical_holdout,0,-0.27198417083587106,0.5598129500533343,-0.8317971208892054,0
+projected_grid_median,original_d06,historical_holdout,185,Delnav,105.0,original_d06,historical_holdout,0,1.0868707587499995,0.5598129500533343,0.5270578086966652,1
+projected_grid_median,original_d06,historical_holdout,188,"2-(2,4,5-Trichlorophenoxy)propanoic acid",1.0,original_d06,historical_holdout,0,-0.8629654324382443,0.5598129500533343,-1.4227783824915785,0
+projected_grid_median,original_d06,historical_holdout,191,Naptalam (Ref: ACP 322),169.0,original_d06,historical_holdout,0,-0.4667032384054526,0.5598129500533343,-1.0265161884587868,0
+projected_grid_median,original_d06,historical_holdout,199,2-[4-[(6-Chloro-2-quinoxalinyl)oxy]phenoxy]propanoic acid,1.0,original_d06,historical_holdout,0,-0.5419444120334003,0.5598129500533343,-1.1017573620867345,0
+projected_grid_median,original_d06,historical_holdout,200,"2-[(3,5,6-Trichloro-2-pyridinyl)oxy]acetic acid",10.0,original_d06,historical_holdout,0,-0.6872689791610096,0.5598129500533343,-1.2470819292143438,0
+projected_grid_median,original_d06,historical_holdout,203,"N,N-dipropylcarbamothioic acid S-ethyl ester",34.0,original_d06,historical_holdout,1,0.10976428788205261,0.5598129500533343,-0.4500486621712817,0
+projected_grid_median,original_d06,historical_holdout,207,Mecoprop (Ref: RD 4593),1.0,original_d06,historical_holdout,0,-0.7771211285497035,0.5598129500533343,-1.3369340786030377,0
+projected_grid_median,original_d06,historical_holdout,212,Daminozide,419.0,original_d06,historical_holdout,0,-0.6626525166951946,0.5598129500533343,-1.2224654667485289,0
+projected_grid_median,original_d06,historical_holdout,214,MCPB (Ref: MB 3046),10.0,original_d06,historical_holdout,0,-0.746751496259483,0.5598129500533343,-1.3065644463128172,0
+projected_grid_median,original_d06,historical_holdout,222,"2,4-DB (Ref: ENT 8538)",1.0,original_d06,historical_holdout,0,-0.736682662459204,0.5598129500533343,-1.2964956125125382,0
+projected_grid_median,original_d06,historical_holdout,224,Dichlorprop (Ref: RD 406),1.0,original_d06,historical_holdout,0,-0.8284549764518481,0.5598129500533343,-1.3882679265051823,0
+projected_grid_median,original_d06,historical_holdout,234,"p-Phenylphosphonothioic acid, O-(4-Bromo-2,5-dichlorophenyl) O-methyl ester",29.0,original_d06,historical_holdout,1,-0.07638690233671674,0.5598129500533343,-0.6361998523900511,0
+projected_grid_median,original_d06,historical_holdout,244,"1,3-Dithiolo[4,5-b]quinoxaline-2-thione",413.0,original_d06,historical_holdout,0,-0.7230040658194987,0.5598129500533343,-1.282817015872833,0
+projected_grid_median,original_d06,historical_holdout,260,Ioxynil (Ref: ACP 63-303),49.0,original_d06,historical_holdout,1,-0.9018816864754609,0.5598129500533343,-1.461694636528795,0
+projected_grid_median,original_d06,historical_holdout,263,"1,3-Dithiolan-2-ylidenephosphoramidic acid diethyl ester",120.0,original_d06,historical_holdout,1,2.427978868501885,0.5598129500533343,1.8681659184485508,1
+projected_grid_median,original_d06,historical_holdout,264,Chlorthal-dimethyl (Ref: DAC 893),51.0,original_d06,historical_holdout,0,-0.750299834866917,0.5598129500533343,-1.3101127849202512,0
+projected_grid_median,original_d06,historical_holdout,267,Chlorthiamid (Ref: WL 5792.),408.0,original_d06,historical_holdout,0,-0.794858102908389,0.5598129500533343,-1.3546710529617232,0
+projected_grid_median,original_d06,historical_holdout,274,"O-Ethyl O-(2,4,5-trichlorophenyl)ester ethylphosphonothioic acid",29.0,original_d06,historical_holdout,1,0.739258658038823,0.5598129500533343,0.17944570798548864,1
+projected_grid_median,original_d06,historical_holdout,280,Tetramethrin (Ref: ENT 27339),14.0,original_d06,historical_holdout,1,0.6446931599239569,0.5598129500533343,0.08488020987062261,1
+projected_grid_median,original_d06,historical_holdout,288,Chlordimeform (Ref: ENT 27335),128.0,original_d06,historical_holdout,0,-1.1167618930699152,0.5598129500533343,-1.6765748431232494,0
+projected_grid_median,original_d06,historical_holdout,292,Pyrethrins (jasmolin I),14.0,original_d06,historical_holdout,1,0.9513192833602488,0.5598129500533343,0.39150633330691453,1
+projected_grid_median,original_d06,historical_holdout,293,Formetanate (Ref: SN 36056),39.0,original_d06,historical_holdout,1,-0.70777755792367,0.5598129500533343,-1.2675905079770042,0
+projected_grid_median,original_d06,historical_holdout,295,Pyrethrins (jasmolin II),14.0,original_d06,historical_holdout,1,1.1762398028193886,0.5598129500533343,0.6164268527660542,1
+projected_grid_median,original_d06,historical_holdout,296,Diclofop-methyl (Ref: HOE 023408),1.0,original_d06,historical_holdout,0,-0.28580212850208575,0.5598129500533343,-0.8456150785554201,0
+projected_grid_median,original_d06,historical_holdout,299,"Phosphorothioic acid, O-(2,5-Dichloro-4-iodophenyl) O,O-dimethyl ester",29.0,original_d06,historical_holdout,1,-0.06774804900271825,0.5598129500533343,-0.6275609990560526,0
+projected_grid_median,original_d06,historical_holdout,312,Kelevan (Ref: GC-9160),399.0,original_d06,historical_holdout,0,2.1129148335414545,0.5598129500533343,1.5531018834881203,1
+projected_grid_median,original_d06,historical_holdout,313,Picloram-methyl,51.0,original_d06,historical_holdout,0,-0.8960117660623563,0.5598129500533343,-1.4558247161156905,0
+projected_grid_median,original_d06,historical_holdout,317,"Octanoic acid, 2,6-Dibromo-4-cyanophenyl ester",49.0,original_d06,historical_holdout,0,0.6626114378899288,0.5598129500533343,0.10279848783659451,1
+projected_grid_median,original_d06,historical_holdout,324,"alpha, alpha-bis(4-Chlorophenyl)-3-pyridinemethanol",74.0,original_d06,historical_holdout,1,-0.49845122673695386,0.5598129500533343,-1.058264176790288,0
+projected_grid_median,original_d06,historical_holdout,329,Bromophos-ethyl (Ref: SHG-2225),29.0,original_d06,historical_holdout,1,0.9373606527980254,0.5598129500533343,0.37754770274469107,1
+projected_grid_median,original_d06,historical_holdout,342,N-(Phosphonomethyl)glycine,392.0,original_d06,historical_holdout,0,-2.1106842360184914,0.5598129500533343,-2.6704971860718256,0
+projected_grid_median,original_d06,historical_holdout,352,"N,N-Diethylcarbamothioic acid S-[(4-chlorophenyl)methyl] ester",34.0,original_d06,historical_holdout,0,-0.27726504372402516,0.5598129500533343,-0.8370779937773595,0
+projected_grid_median,original_d06,historical_holdout,360,"4-(1,1-Dimethylethyl)-N-(1-methylpropyl)-2,6-dinitrobenzenamine",162.0,original_d06,historical_holdout,0,0.7178701326927452,0.5598129500533343,0.15805718263941093,1
+projected_grid_median,original_d06,historical_holdout,369,Bifenox,1.0,original_d06,historical_holdout,0,-0.23444047959119452,0.5598129500533343,-0.7942534296445288,0
+projected_grid_median,original_d06,historical_holdout,373,N-(2-Chloro-4-pyridinyl)-N'-phenylurea  ,126.0,original_d06,historical_holdout,0,-1.056320192776127,0.5598129500533343,-1.6161331428294612,0
+projected_grid_median,original_d06,historical_holdout,374,Pyrethrins (cinerin II),14.0,original_d06,historical_holdout,1,1.0586317428196104,0.5598129500533343,0.49881879276627605,1
+projected_grid_median,original_d06,historical_holdout,375,Pyrethrins (cinerin I),14.0,original_d06,historical_holdout,1,0.6695317266257934,0.5598129500533343,0.1097187765724591,1
+projected_grid_median,original_d06,historical_holdout,380,Piproctanyl bromide (Ref: ACR-1222),385.0,original_d06,historical_holdout,0,-0.7012784611610279,0.5598129500533343,-1.261091411214362,0
+projected_grid_median,original_d06,historical_holdout,388,1-Methyl-3-phenyl-5-[3-(trifluoromethyl)phenyl]-4(1H)pyridinone,155.0,original_d06,historical_holdout,0,-0.545274819191647,0.5598129500533343,-1.1050877692449812,0
+projected_grid_median,original_d06,historical_holdout,391,Lufenuron (Ref: CGA 184699),5.0,original_d06,historical_holdout,0,0.5242489039138061,0.5598129500533343,-0.03556404613952824,0
+projected_grid_median,original_d06,historical_holdout,394,"alpha-(4-Chlorophenyl)-alpha-(1-cyclopropylethyl)-1H-1,2,4-triazole-1-ethanol",21.0,original_d06,historical_holdout,0,-1.2901486115448932,0.5598129500533343,-1.8499615615982274,0
+projected_grid_median,original_d06,historical_holdout,395,alpha-(2-Chlorophenyl)-alpha-(4-chlorophenyl)-5-pyrimidinemethanol,74.0,original_d06,historical_holdout,1,-0.8245134051205341,0.5598129500533343,-1.3843263551738683,0
+projected_grid_median,original_d06,historical_holdout,398,Sulprofos (Ref: NTN 9306),99.0,original_d06,historical_holdout,1,2.4957448906256285,0.5598129500533343,1.9359319405722943,1
+projected_grid_median,original_d06,historical_holdout,399,N-[2-[3-Chloro-5-(trifluoromethyl)-2-pyridinyl]ethyl]-2-(trifluoromethyl)benzamide,86.0,original_d06,historical_holdout,0,-0.701868020967094,0.5598129500533343,-1.2616809710204282,0
+projected_grid_median,original_d06,historical_holdout,410,Flutriafol (Ref: PP 450),92.0,original_d06,historical_holdout,1,-1.411222758112471,0.5598129500533343,-1.9710357081658052,0
+projected_grid_median,original_d06,historical_holdout,420,"2,6-Difluoro-N-[[[4-(trifluoromethyl)phenyl]amino]carbonyl]benzamide",5.0,original_d06,historical_holdout,1,-1.0716471297603771,0.5598129500533343,-1.6314600798137113,0
+projected_grid_median,original_d06,historical_holdout,422,P-(Aminocarbonyl)phosphonic acid monoethyl ester ammonium salt (1:1),159.0,original_d06,historical_holdout,0,0.14589466769018689,0.5598129500533343,-0.4139182823631474,0
+projected_grid_median,original_d06,historical_holdout,429,Pyridate (Ref: CL 11344),376.0,original_d06,historical_holdout,0,1.860485537362682,0.5598129500533343,1.3006725873093479,1
+projected_grid_median,original_d06,historical_holdout,440,Propamocarb (Ref: SN 39744),373.0,original_d06,historical_holdout,0,-0.8570085485148917,0.5598129500533343,-1.416821498568226,0
+projected_grid_median,original_d06,historical_holdout,447,Diclofop (Ref: AE F021079),1.0,original_d06,historical_holdout,0,-0.34821413811940616,0.5598129500533343,-0.9080270881727405,0
+projected_grid_median,original_d06,historical_holdout,449,Ioxynil octanoate,49.0,original_d06,historical_holdout,1,0.3006917077180109,0.5598129500533343,-0.2591212423353234,0
+projected_grid_median,original_d06,historical_holdout,453,Polyoxorim,138.0,original_d06,historical_holdout,0,-1.441098914172966,0.5598129500533343,-2.0009118642263,0
+projected_grid_median,original_d06,historical_holdout,457,"2,2-Dimethyl-3-(2-methyl-1-propenyl)cyclopropanecarboxylic acid 2-methyl-4-oxo-3-(2-propynyl)-2-cyclopenten-1-yl ester",14.0,original_d06,historical_holdout,1,0.22888669418731666,0.5598129500533343,-0.33092625586601765,0
+projected_grid_median,original_d06,historical_holdout,460,Teflubenzuron (Ref: CME 13406),5.0,original_d06,historical_holdout,0,-0.8134480513500897,0.5598129500533343,-1.3732610014034239,0
+projected_grid_median,original_d06,historical_holdout,463,Clodinafop propargyl (Ref: CGA 184927),1.0,original_d06,historical_holdout,0,-1.0202058719832223,0.5598129500533343,-1.5800188220365565,0
+projected_grid_median,original_d06,historical_holdout,471,Piperophos (Ref: C 19 490),369.0,original_d06,historical_holdout,0,2.084274411734656,0.5598129500533343,1.5244614616813217,1
+projected_grid_median,original_d06,historical_holdout,472,Quizalofop-ethyl (Ref: DPX Y6202),1.0,original_d06,historical_holdout,1,-0.6992159232693673,0.5598129500533343,-1.2590288733227015,0
+projected_grid_median,original_d06,historical_holdout,474,Haloxyfop (Ref: DOWCO 453),1.0,original_d06,historical_holdout,0,-0.5838207729966722,0.5598129500533343,-1.1436337230500064,0
+projected_grid_median,original_d06,historical_holdout,475,Fomesafen (Ref: PP 021),5.0,original_d06,historical_holdout,0,-0.44494761430255103,0.5598129500533343,-1.0047605643558852,0
+projected_grid_median,original_d06,historical_holdout,477,Fluroxypyr (Ref: DOW 43304-H),91.0,original_d06,historical_holdout,0,-0.934944398555734,0.5598129500533343,-1.4947573486090682,0
+projected_grid_median,original_d06,historical_holdout,482,Mepiquat,366.0,original_d06,historical_holdout,0,-1.164186905238937,0.5598129500533343,-1.7239998552922713,0
+projected_grid_median,original_d06,historical_holdout,485,Chlorfluazuron (Ref: CGA 112913),5.0,original_d06,historical_holdout,0,1.2665523061716861,0.5598129500533343,0.7067393561183518,1
+projected_grid_median,original_d06,historical_holdout,491,Hexaflumuron (Ref: XRD 473),5.0,original_d06,historical_holdout,0,-0.0008823962909794147,0.5598129500533343,-0.5606953463443137,0
+projected_grid_median,original_d06,historical_holdout,493,1-[[2-(4-Ethoxyphenyl)-2-methylpropoxy]methyl]-3-phenoxybenzene,84.0,original_d06,historical_holdout,1,1.0791163918291335,0.5598129500533343,0.5193034417757992,1
+projected_grid_median,original_d06,historical_holdout,496,Paclobutrazol (Ref: PP 333),21.0,original_d06,historical_holdout,1,-1.1577287345424025,0.5598129500533343,-1.7175416845957368,0
+projected_grid_median,original_d06,historical_holdout,497,"alpha-Butyl-alpha-(4-chlorophenyl)-1H-1,2,4-triazole-1-propanenitrile",21.0,original_d06,historical_holdout,0,-0.46486108923076586,0.5598129500533343,-1.0246740392841,0
+projected_grid_median,original_d06,historical_holdout,502,Isoxaben (Ref: EAF 496),363.0,original_d06,historical_holdout,0,-0.28336501092274524,0.5598129500533343,-0.8431779609760796,0
+projected_grid_median,original_d06,historical_holdout,504,Flufenoxuron (Ref: BAS 3071),5.0,original_d06,historical_holdout,0,1.0216403653423534,0.5598129500533343,0.46182741528901905,1
+projected_grid_median,original_d06,historical_holdout,508,Tebuconazole (Ref: HWG 1608),21.0,original_d06,historical_holdout,0,-1.1725559531625915,0.5598129500533343,-1.7323689032159257,0
+projected_grid_median,original_d06,historical_holdout,510,Fenoxaprop-ethyl,1.0,original_d06,historical_holdout,0,-0.42563281513377227,0.5598129500533343,-0.9854457651871066,0
+projected_grid_median,original_d06,historical_holdout,513,Flusilazole (Ref: DPX H6573),92.0,original_d06,historical_holdout,0,-2.038710217797254,0.5598129500533343,-2.5985231678505882,0
+projected_grid_median,original_d06,historical_holdout,516,Flurtamone (Ref: RPA 590515),155.0,original_d06,historical_holdout,0,-1.119544045406899,0.5598129500533343,-1.6793569954602332,0
+projected_grid_median,original_d06,historical_holdout,518,Diflufenican (Ref: AE 088657),5.0,original_d06,historical_holdout,0,-0.09367807583208432,0.5598129500533343,-0.6534910258854186,0
+projected_grid_median,original_d06,historical_holdout,537,Hexaconazole (Ref: PP 523),21.0,original_d06,historical_holdout,0,-1.0147630224876742,0.5598129500533343,-1.5745759725410085,0
+projected_grid_median,original_d06,historical_holdout,538,"4-Chloro-2-(1,1-dimethylethyl)-5-[[[4-(1,1-dimethylethyl)phenyl]methyl]thio]-3(2H)pyridazinene",357.0,original_d06,historical_holdout,1,-0.3267935737458849,0.5598129500533343,-0.8866065237992192,0
+projected_grid_median,original_d06,historical_holdout,539,Halfenprox (Ref: MTI 732),84.0,original_d06,historical_holdout,1,1.4281538497141053,0.5598129500533343,0.868340899660771,1
+projected_grid_median,original_d06,historical_holdout,540,"5,7-Dichloro-4-(4-fluorophenoxy)quinoline",356.0,original_d06,historical_holdout,0,-0.0590429251886917,0.5598129500533343,-0.618855875242026,0
+projected_grid_median,original_d06,historical_holdout,546,Triticonazole (Ref: RPA 400727),65.0,original_d06,historical_holdout,0,-1.1477829270428153,0.5598129500533343,-1.7075958770961495,0
+projected_grid_median,original_d06,historical_holdout,548,Tiocarbazil (Ref: M 3432),34.0,original_d06,historical_holdout,0,0.5118584266006714,0.5598129500533343,-0.047954523452662934,0
+projected_grid_median,original_d06,historical_holdout,554,"3-(4-Chlorophenyl)-3-(3,4-dimethoxyphenyl)-1-(4-morpholinyl)-2-propen-1-one",148.0,original_d06,historical_holdout,0,-1.4239046667532946,0.5598129500533343,-1.9837176168066288,0
+projected_grid_median,original_d06,historical_holdout,558,Flucycloxuron (Ref: OMS 3041),48.0,original_d06,historical_holdout,0,0.7129881874347461,0.5598129500533343,0.1531752373814118,1
+projected_grid_median,original_d06,historical_holdout,561,"N-(2,6-Difluorophenyl)-5-methyl-[1,2,4]triazolo[1,5-a]pyrimidine-2-sulfonamide",70.0,original_d06,historical_holdout,0,-1.0180005235319065,0.5598129500533343,-1.5778134735852407,0
+projected_grid_median,original_d06,historical_holdout,565,"alpha-[2-(4-Chlorophenyl)ethyl]-alpha-phenyl-1H-1,2,4-triazole-1-propanenitrile",21.0,original_d06,historical_holdout,1,-0.912322051462013,0.5598129500533343,-1.4721350015153472,0
+projected_grid_median,original_d06,historical_holdout,566,"2-[(4-Amino-3,5-dichloro-6-fluoro-2-pyridinyl)oxy]acetic acid 1-methylheptyl ester",91.0,original_d06,historical_holdout,0,0.1004809346008777,0.5598129500533343,-0.4593320154524566,0
+projected_grid_median,original_d06,historical_holdout,569,Fluoroglycofen,5.0,original_d06,historical_holdout,0,-0.09865001225604786,0.5598129500533343,-0.6584629623093822,0
+projected_grid_median,original_d06,historical_holdout,571,Florasulam (Ref: DE 570),70.0,original_d06,historical_holdout,0,-1.1806558882027094,0.5598129500533343,-1.7404688382560436,0
+projected_grid_median,original_d06,historical_holdout,574,Haloxyfop-P-methyl (Ref: DE 535),1.0,original_d06,historical_holdout,0,-0.568627046303952,0.5598129500533343,-1.1284399963572862,0
+projected_grid_median,original_d06,historical_holdout,594,Prosulfocarb (Ref: SC 0574),34.0,original_d06,historical_holdout,0,0.08701606303868559,0.5598129500533343,-0.4727968870146487,0
+projected_grid_median,original_d06,historical_holdout,596,Clofencet (Ref: MON 21250 ),342.0,original_d06,historical_holdout,0,-0.9292094383595515,0.5598129500533343,-1.4890223884128857,0
+projected_grid_median,original_d06,historical_holdout,614,Cloquintocet-mexyl (Ref: CGA 185072),91.0,original_d06,historical_holdout,0,0.04985671941778591,0.5598129500533343,-0.5099562306355484,0
+projected_grid_median,original_d06,historical_holdout,617,Clodinafop (Ref: CGA 193469),1.0,original_d06,historical_holdout,0,-0.7073352061739797,0.5598129500533343,-1.267148156227314,0
+projected_grid_median,original_d06,historical_holdout,618,"2,2-Dimethyl-3-(2-methyl-1-propenyl)cyclopropanecarboxylic acid, [2,5-dioxo-3-(2-propynyl)-1-imidazolidinyl]methyl ester",14.0,original_d06,historical_holdout,1,0.4105764657865336,0.5598129500533343,-0.1492364842668007,0
+projected_grid_median,original_d06,historical_holdout,619,Flusulfamide (Ref: MTF 651),336.0,original_d06,historical_holdout,0,-0.49509390342984183,0.5598129500533343,-1.054906853483176,0
+projected_grid_median,original_d06,historical_holdout,621,Bromuconazole (Ref: LS 860263),57.0,original_d06,historical_holdout,0,-1.2814700838376378,0.5598129500533343,-1.841283033890972,0
+projected_grid_median,original_d06,historical_holdout,622,Orbencarb (Ref: B-3356),34.0,original_d06,historical_holdout,0,-0.27726504372402516,0.5598129500533343,-0.8370779937773595,0
+projected_grid_median,original_d06,historical_holdout,625,Flumorph (Ref: SYP L190),148.0,original_d06,historical_holdout,0,-1.6892978671088024,0.5598129500533343,-2.2491108171621366,0
+projected_grid_median,original_d06,historical_holdout,626,Fenoxaprop-P (Ref: AE-F088406),1.0,original_d06,historical_holdout,0,-0.3307849198099557,0.5598129500533343,-0.89059786986329,0
+projected_grid_median,original_d06,historical_holdout,629,"N-[[[3-Chloro-4-[1,1,2-trifluoro-2-(trifluoromethoxy)ethoxy]phenyl]amino]carbonyl]-2,6-difluorobenzamide",5.0,original_d06,historical_holdout,0,0.016050449683694623,0.5598129500533343,-0.5437625003696397,0
+projected_grid_median,original_d06,historical_holdout,631,Epoxiconazole (Ref: BAS 480F),92.0,original_d06,historical_holdout,0,-1.1583737407934738,0.5598129500533343,-1.718186690846808,0
+projected_grid_median,original_d06,historical_holdout,638,"4-(Cyclopropylhydroxymethylene)-3,5-dioxocyclohexanecarboxylic acid ethyl ester",333.0,original_d06,historical_holdout,0,0.5990162209138248,0.5598129500533343,0.03920327086049047,1
+projected_grid_median,original_d06,historical_holdout,658,Pentoxazone (Ref: KPP-314),325.0,original_d06,historical_holdout,0,-0.3161024409718074,0.5598129500533343,-0.8759153910251417,0
+projected_grid_median,original_d06,historical_holdout,660,"4-Chloro-2-cyano-N,N-dimethyl-5-(4-methylphenyl)-1H-imidazole-1-sulfonamide",324.0,original_d06,historical_holdout,0,-0.8613891930040829,0.5598129500533343,-1.421202143057417,0
+projected_grid_median,original_d06,historical_holdout,663,"1-[[(2,4-Dichlorophenyl)amino]carbonyl]cyclopropane carboxylic acid",323.0,original_d06,historical_holdout,0,-1.1044146029439048,0.5598129500533343,-1.664227552997239,0
+projected_grid_median,original_d06,historical_holdout,668,"N-(2,6-Dichlorophenyl)-5-ethoxy-7-fluoro-[1,2,4-triazolo[1,5-c]pyrimidine-2-sulfonamide",70.0,original_d06,historical_holdout,0,-1.0144169151564615,0.5598129500533343,-1.5742298652097957,0
+projected_grid_median,original_d06,historical_holdout,669,"2-[(4-Chlorophenyl)methyl]-5-(1-methylethyl)-1-(1H-1,2,4-triazol-1-ylmethyl)cyclopentanol",65.0,original_d06,historical_holdout,0,-1.227778062338274,0.5598129500533343,-1.7875910123916081,0
+projected_grid_median,original_d06,historical_holdout,672,"5-[(4-Chlorophenyl)methyl]-2,2-dimethyl-1-(1H-1,2,4-triazol-1-ylmethyl)cyclopentanol",21.0,original_d06,historical_holdout,0,-1.2512585563373673,0.5598129500533343,-1.8110715063907015,0
+projected_grid_median,original_d06,historical_holdout,678,"(1R,3S)-3-(2,2-Dichloroethenyl)-2,2-dimethyl-(2,3,5,6-tetrafluorophenyl)methyl ester cyclopropanecarboxylic acid",20.0,original_d06,historical_holdout,1,-0.10123343871734214,0.5598129500533343,-0.6610463887706765,0
+projected_grid_median,original_d06,historical_holdout,684,Clothianidin (Ref: CGA 322704),316.0,original_d06,historical_holdout,1,-0.5757007238673921,0.5598129500533343,-1.1355136739207263,0
+projected_grid_median,original_d06,historical_holdout,689,Cyhalofop,1.0,original_d06,historical_holdout,0,-0.4072546427280841,0.5598129500533343,-0.9670675927814184,0
+projected_grid_median,original_d06,historical_holdout,700,Bromoxynil-butanoate,49.0,original_d06,historical_holdout,0,-0.6784129203271281,0.5598129500533343,-1.2382258703804623,0
+projected_grid_median,original_d06,historical_holdout,702,"2,2-Dimethylbutanoic acid, 3-(2,4-Dichlorophenyl)-2-oxo-1-oxaspiro[4.5]dec-3-en-4-yl ester",118.0,original_d06,historical_holdout,0,0.772081773261565,0.5598129500533343,0.2122688232082307,1
+projected_grid_median,original_d06,historical_holdout,703,Tepraloxydim (Ref: BAS 620H),141.0,original_d06,historical_holdout,0,0.2998988881491389,0.5598129500533343,-0.2599140619041954,0
+projected_grid_median,original_d06,historical_holdout,705,"2-Chloro-N-(4'-chloro[1,1'-biphenyl]-2-yl)-3-pyridinecarboxamide",312.0,original_d06,historical_holdout,0,-0.16124707243476166,0.5598129500533343,-0.721060022488096,0
+projected_grid_median,original_d06,historical_holdout,712,Bistrifluron (Ref: DBI-3204),5.0,original_d06,historical_holdout,0,-0.06145612536596268,0.5598129500533343,-0.621269075419297,0
+projected_grid_median,original_d06,historical_holdout,724,Mecoprop etexyl,10.0,original_d06,historical_holdout,0,0.27124729702771155,0.5598129500533343,-0.28856565302562276,0
+projected_grid_median,original_d06,historical_holdout,733,Polyoxin B,138.0,original_d06,historical_holdout,0,-1.4125416311904837,0.5598129500533343,-1.9723545812438181,0
+projected_grid_median,original_d06,historical_holdout,739,MCPA-thioethyl,10.0,original_d06,historical_holdout,0,-0.2803891502709064,0.5598129500533343,-0.8402021003242407,0
+projected_grid_median,original_d06,historical_holdout,746,2-[2-(4-Cyanophenyl)-1-[3-(trifluoromethyl)phenyl]ethylidene]-N-[4-(trifluoromethoxy)phenyl]hydrazinecarboxamide,304.0,original_d06,historical_holdout,1,0.9360628192130651,0.5598129500533343,0.3762498691597308,1
+projected_grid_median,original_d06,historical_holdout,747,"4-Amino-3,5,6-trichloro-2-pyridinecarboxylic acid, Isooctyl ester",51.0,original_d06,historical_holdout,0,0.46537570402674966,0.5598129500533343,-0.09443724602658465,0
+projected_grid_median,original_d06,historical_holdout,750,"2,6-Dichloro-N-[[3-chloro-5-(trifluoromethyl)-2-pyridinyl]methyl]benzamide",86.0,original_d06,historical_holdout,0,-0.5670317170891899,0.5598129500533343,-1.126844667142524,0
+projected_grid_median,original_d06,historical_holdout,760,"(2R)-2-(2,4-Dichlorophenoxy)propanoic acid 2-ethylhexyl ester",1.0,original_d06,historical_holdout,0,0.5861108182514645,0.5598129500533343,0.02629786819813018,1
+projected_grid_median,original_d06,historical_holdout,772,"2-(4-Chloro-2-methylphenoxy)acetic acid, 2-Ethylhexyl ester",10.0,original_d06,historical_holdout,0,-0.09796302687521319,0.5598129500533343,-0.6577759769285475,0
+projected_grid_median,original_d06,historical_holdout,774,"3-[[[5-(Difluoromethoxy)-1-methyl-3-(trifluoromethyl)-1H-pyrazol-4-yl]methyl]sulfonyl]-4,5-dihydro-5,5-dimethyl-isoxazole",299.0,original_d06,historical_holdout,0,-0.46133504420596694,0.5598129500533343,-1.0211479942593011,0
+projected_grid_median,original_d06,historical_holdout,778,Flufenprox (Ref: ICIA5682),84.0,original_d06,historical_holdout,1,1.6723471191621693,0.5598129500533343,1.112534169108835,1
+projected_grid_median,original_d06,historical_holdout,780,Guadipyr,133.0,original_d06,historical_holdout,0,0.6083128305522862,0.5598129500533343,0.04849988049895193,1
+projected_grid_median,original_d06,historical_holdout,792,"S-Prop-2-en-1-yl 5-amino-4-(2-methylphenyl)-3-oxo-2-(propan-2-yl)-2,3-dihydro-1H-pyrazole-1-carbothioate",293.0,original_d06,historical_holdout,0,-0.4199860585057298,0.5598129500533343,-0.9797990085590641,0
+projected_grid_median,original_d06,historical_holdout,798,4-Hydroxy-3-[[2-[(2-methoxyethoxy)methyl]-6-(trifluoromethyl)-3-pyridinyl]carbonyl]bicyclo[3.2.1]oct-3-en-2-one,291.0,original_d06,historical_holdout,0,-0.7091114077363976,0.5598129500533343,-1.2689243577897318,0
+projected_grid_median,original_d06,historical_holdout,804,4-Amino-3-chloro-6-(4-chloro-2-fluoro-3-methoxyphenyl)-2-pyridinecarboxylic acid methyl ester,51.0,original_d06,historical_holdout,0,-1.0561287572017175,0.5598129500533343,-1.6159417072550517,0
+projected_grid_median,original_d06,historical_holdout,809,"N-[1,1-Dimethyl-2-[2-methyl-4-(1-methylethoxy)phenyl]-2-oxoethyl]-3-methyl-2-thiophenecarboxamide",287.0,original_d06,historical_holdout,0,-0.04000725537851757,0.5598129500533343,-0.5998202054318519,0
+projected_grid_median,original_d06,historical_holdout,811,Momfluorothrin (Ref: S-1563),20.0,original_d06,historical_holdout,1,-0.19435961994639328,0.5598129500533343,-0.7541725699997276,0
+projected_grid_median,original_d06,historical_holdout,817,"2-[4-(4-Chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1H-1,2,4-triazol-1-yl)propan-2-ol",21.0,original_d06,historical_holdout,0,-0.6183126731153834,0.5598129500533343,-1.1781256231687176,0
+projected_grid_median,original_d06,historical_holdout,832,"(1alpha,2alpha,3beta,4alpha,5alpha,6beta)-1,2,3,4,5,6-Hexachlorocyclohexane",280.0,original_d06,historical_holdout,1,-0.21248834200711642,0.5598129500533343,-0.7723012920604507,0
+projected_grid_median,original_d06,historical_holdout,846,"Tetrahydro-3,5-dimethyl-2H-1,3,5-thiadiazine-2-thione",275.0,original_d06,historical_holdout,1,-0.44623198609984094,0.5598129500533343,-1.0060449361531751,0
+projected_grid_median,original_d06,historical_holdout,852,Amitraz (Ref: ENT 27967),128.0,original_d06,historical_holdout,0,-0.17839285599301036,0.5598129500533343,-0.7382058060463447,0
+projected_grid_median,original_d06,historical_holdout,856,"1,2-Dihydro-3,6-pyridazinedione",269.0,original_d06,historical_holdout,0,-1.65804085387182,0.5598129500533343,-2.2178538039251543,0
+projected_grid_median,original_d06,historical_holdout,861,L-ascorbic acid,265.0,original_d06,historical_holdout,1,-2.3867623570746446,0.5598129500533343,-2.9465753071279788,0
+projected_grid_median,original_d06,historical_holdout,882,Gentamicin,258.0,original_d06,historical_holdout,0,-1.1980404739959227,0.5598129500533343,-1.757853424049257,0
+projected_grid_median,original_d06,historical_holdout,890,"N-Phenyl-N'-1,2,3-thiadiazol-5-yl-urea",126.0,original_d06,historical_holdout,0,-0.7447591371889981,0.5598129500533343,-1.3045720872423323,0
+projected_grid_median,original_d06,historical_holdout,894,"N,N,N',N'-Tetramethylphosphorodiamidic fluoride",252.0,original_d06,historical_holdout,1,-0.5753051641874727,0.5598129500533343,-1.1351181142408069,0
+projected_grid_median,original_d06,historical_holdout,897,Maple lactone,250.0,original_d06,historical_holdout,0,-0.7637096094872575,0.5598129500533343,-1.3235225595405917,0
+projected_grid_median,original_d06,historical_holdout,916,S-abscisic acid,244.0,original_d06,historical_holdout,0,-0.08399872611034986,0.5598129500533343,-0.6438116761636842,0
+projected_grid_median,original_d06,historical_holdout,927,4-[4-(Acetyloxy)phenyl]-2-butanone,237.0,original_d06,historical_holdout,0,-0.582047471875816,0.5598129500533343,-1.1418604219291502,0
+projected_grid_median,original_d06,historical_holdout,928,"Phosphoramidothioic acid, O,S-Dimethyl ester",236.0,original_d06,historical_holdout,1,0.6627243213601854,0.5598129500533343,0.10291137130685113,1
+projected_grid_median,original_d06,historical_holdout,932,"5-Chloro-2-(3,4,4-trifluorobut-3-ene-1-sulfonyl)-1,3-thiazole",233.0,original_d06,historical_holdout,0,0.2882278266821885,0.5598129500533343,-0.2715851233711458,0
+projected_grid_median,original_d06,historical_holdout,942,Tricyclazole (Ref: EL 291),228.0,original_d06,historical_holdout,0,-0.9372410629201102,0.5598129500533343,-1.4970540129734444,0
+projected_grid_median,original_d06,historical_holdout,946,"N-(4-Methyl-1,3-dithiolan-2-ylidene)phosphoramidic acid diethyl ester",120.0,original_d06,historical_holdout,1,2.363940088794674,0.5598129500533343,1.80412713874134,1
+projected_grid_median,original_d06,historical_holdout,955,"3,3-Dimethylbutanoic acid 2-oxo-3-(2,4,6-trimethylphenyl)-1-oaxspiro[4.4]non-3-en-4-yl ester",118.0,original_d06,historical_holdout,0,-0.01669003776164857,0.5598129500533343,-0.5765029878149829,0
+projected_grid_median,original_d06,historical_holdout,957,Mildiomycin (Ref: AR-1F1870),221.0,original_d06,historical_holdout,0,-1.0726568553114366,0.5598129500533343,-1.6324698053647708,0
+projected_grid_median,original_d06,historical_holdout,966,"(4R,5R)-rel-5-(4-Chlorophenyl)-N-cyclohexyl-4-methyl-2-oxo-3-thiazolidinecarboxamide",215.0,original_d06,historical_holdout,0,-0.6583558102801366,0.5598129500533343,-1.2181687603334708,0
+projected_grid_median,original_d06,historical_holdout,977,"1-[[2-[2-Chloro-4-(4-chlorophenoxyl)phenyl]-4-methyl-1,3-dioxolan-2-yl]methyl]-1H-1,2,4-triazole",57.0,original_d06,historical_holdout,0,-0.8522274781361006,0.5598129500533343,-1.4120404281894348,0
+projected_grid_median,original_d06,historical_holdout,978,Fluazinam (Ref: IKF 1216),208.0,original_d06,historical_holdout,0,0.07668645590450396,0.5598129500533343,-0.48312649414883035,0
+projected_grid_median,original_d06,historical_holdout,985,"(1E)-[2-[[6-(2-Chlorophenoxy)-5-fluoro-4-pyrimidinyl]oxy]phenyl](5,6-dihydro-1,4,2-dioxazin-3-yl)-methanone, O-Methyloxime",203.0,original_d06,historical_holdout,0,-0.7971919259422044,0.5598129500533343,-1.3570048759955387,0
+projected_grid_median,original_d06,historical_holdout,987,"2-(2,2-Difluoroethoxy)-N-(5,8-dimethoxy[1,2,4]triazolo[1,5-c]pyrimidin-2-yl)-6-(trifluoromethyl)benzenesulfonamide",70.0,original_d06,historical_holdout,0,-1.4251187360837285,0.5598129500533343,-1.9849316861370627,0
+projected_grid_median,original_d06,historical_holdout,996,Indanofan (Ref: MK 243),199.0,original_d06,historical_holdout,0,-0.6294778458422492,0.5598129500533343,-1.1892907958955834,0
+projected_grid_median,original_d06,historical_holdout,999,Noviflumuron,5.0,original_d06,historical_holdout,0,0.6449030840957146,0.5598129500533343,0.0850901340423803,1
+projected_grid_median,original_d06,historical_holdout,1012,Proquinazid (Ref: DPX KQ926),193.0,original_d06,historical_holdout,0,-1.711450580287396,0.5598129500533343,-2.2712635303407303,0
+projected_grid_median,original_d06,historical_holdout,1013,Sordidin,192.0,original_d06,historical_holdout,0,-0.8929913516018626,0.5598129500533343,-1.4528043016551968,0
+projected_grid_median,original_d06,CR8,1,Isotianil,,original_d06,CR8,0,-0.7447301971371854,0.5598129500533343,-1.3045431471905196,0
+projected_grid_median,original_d06,CR8,2,Fluoxapiprolin,,original_d06,CR8,0,0.0014320494689208374,0.5598129500533343,-0.5583809005844135,0
+projected_grid_median,original_d06,CR8,3,Ethiprole,,original_d06,CR8,1,-1.0258378092597233,0.5598129500533343,-1.5856507593130575,0
+projected_grid_median,original_d06,CR8,4,Cyclobutrifluram,,original_d06,CR8,0,-0.50237114604227,0.5598129500533343,-1.0621840960956042,0
+projected_grid_median,original_d06,CR8,5,Isoprothiolane,,original_d06,CR8,0,1.7357115897446054,0.5598129500533343,1.1758986396912712,1
+projected_grid_median,original_d06,CR8,6,Isocycloseram,,original_d06,CR8,1,-0.1942886813801934,0.5598129500533343,-0.7541016314335277,0
+projected_grid_median,original_d06,CR8,7,Spiropidion,,original_d06,CR8,0,-0.4760832296908113,0.5598129500533343,-1.0358961797441455,0
+projected_grid_median,original_d06,CR8,8,Florylpicoxamid,,original_d06,CR8,0,-1.0584916540620277,0.5598129500533343,-1.618304604115362,0

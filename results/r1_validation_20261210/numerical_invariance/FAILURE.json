@@ -1,0 +1,4 @@
+{
+  "status": "aborted",
+  "error": "Diagnostic attempted private _fit without its QC bookkeeping; one fit completed before bookkeeping raised IndexError. No main artifact modified. Use numerical_invariance_v2."
+}

@@ -1,0 +1,28 @@
+{
+  "C": 1.0,
+  "FAMILY": "fidelity_single",
+  "FEATURES": [
+    "n_OP",
+    "MolLogP",
+    "NumHDonors",
+    "NumRotatableBonds",
+    "TPSA_SP",
+    "sasa002_frac_polar_hetero_only",
+    "NumAromaticRings",
+    "MolWt",
+    "nHalogen"
+  ],
+  "MODEL_SHA256": "72dadd0c8d1867cdc13359f651e971823858e36e7adf463d8d28e41dbaedc4e2",
+  "N_TRAIN": 712,
+  "PARAMS": {
+    "edge_mode": "chain",
+    "entangler": false,
+    "family": "fidelity_single",
+    "feature_scale": 0.25,
+    "layers": 1
+  },
+  "REALIZED_GAMMA": null,
+  "REPRESENTATION": "ranked_d09",
+  "SEED": 20260824,
+  "THRESHOLD": 0.5190275186523793
+}

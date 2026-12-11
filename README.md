@@ -153,6 +153,27 @@ See [the experimental protocol](docs/iqp_exploration/PROTOCOL.md),
 [independent review](docs/iqp_exploration/INDEPENDENT_REVIEW.md) and
 [separate trainable-kernel research](docs/iqp_exploration/TRAINABLE_KERNELS_RESEARCH.md).
 
+## Validated exploratory R1 kernel study
+
+The received R1 study was reproduced in two separately executed 336-condition
+campaigns, preserving the old bundles. Both numerical outputs and the selected
+parameter/descriptor identities reproduce the received results. The new runs
+also retain local preprocessing, fit and threshold audits, frozen final models,
+source snapshots and recursive manifests.
+
+Read the [final Spanish handoff](docs/iqp_exploration/HANDOFF_VALIDADO_FINAL_R1.md)
+and [executed validation record](docs/iqp_exploration/VALIDATION_R1_INDEPENDENT.md).
+The handoff distinguishes favorable and negative Development results, scale
+dependence of ordering effects, numerical sensitivity of invariant controls,
+unequal supplementary search budgets and the unresolved exact historical source
+versions. These are retrospective exploratory results, not a quantum advantage
+claim or nested feature selection.
+
+```powershell
+python -m src.parametrized_sweep --output-dir results/NEW_R1_FULL --jobs 8
+python -m src.parametrized_audit --run results/NEW_R1_FULL --output results/NEW_R1_AUDIT.json
+```
+
 ## Licensing
 
 Code is MIT licensed. Dataset and descriptor redistribution rights are separate;

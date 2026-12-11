@@ -1,0 +1,17 @@
+{
+  "verification": {
+    "conditions": 336,
+    "manifested_files": 5062,
+    "all_hashes_valid": true,
+    "frozen_files_unchanged": true,
+    "reloaded_scores_equal": true,
+    "kernel_qc_rows": 55216,
+    "all_kernel_qc_pass": true,
+    "threshold_oof_rows": 1196160
+  },
+  "legacy": {
+    "columns": 80,
+    "max_abs_error": 0.0,
+    "all_within_1e_12": true
+  }
+}

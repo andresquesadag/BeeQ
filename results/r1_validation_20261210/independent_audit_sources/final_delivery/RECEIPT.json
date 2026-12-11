@@ -1,0 +1,69 @@
+{
+  "phase": "Final delivery copies refreshed while packaging the authorized commit; not pre-execution snapshots. Per-run training snapshots remain in each run/sources.",
+  "files": [
+    {
+      "file": "src/parametrized_ablation.py",
+      "sha256": "1770bd5d195f0af52f387bbf4c7c1aa1b25594826c52c792776959c1b283538a"
+    },
+    {
+      "file": "src/parametrized_artifacts.py",
+      "sha256": "c39491d71f9cecdeb1b4a5243b5b1f060be54fdf015951d5762cb31462da0beb"
+    },
+    {
+      "file": "src/parametrized_audit.py",
+      "sha256": "1f0b99c1592ef1ccf40db3149c69b6ad6ac2a24b845f89def609ef07a7e0befb"
+    },
+    {
+      "file": "src/parametrized_claims_audit.py",
+      "sha256": "728d6bdca581160efdf44638c0f4b1c47bf1cb3cb8a82f17dee088c033bdd8d5"
+    },
+    {
+      "file": "src/parametrized_geometry.py",
+      "sha256": "3c1b75e01f0f380abda3d0e7c6609b8ff497c79e9355dd984690d56e7d3f4022"
+    },
+    {
+      "file": "src/parametrized_kernels.py",
+      "sha256": "aabd60f708c88aecccdc8eb9df7ff1b70244b353a6d8f27666bde62f52c9756b"
+    },
+    {
+      "file": "src/parametrized_sweep.py",
+      "sha256": "6a68c22ebaf59a8cda892c4aebb66d59bd17fe91afaa421120bd139dff295ddb"
+    },
+    {
+      "file": "src/parametrized_sweep_report.py",
+      "sha256": "85866985025160fc7afc7088496c4999f5fe4a75eb9667acd7f0033658ff4578"
+    },
+    {
+      "file": "src/r1_compare_artifacts.py",
+      "sha256": "7afa82f6d1bc05fb1fa5fb3c8d16f87eabc511f7ac4cc91fda487c6129ca360f"
+    },
+    {
+      "file": "src/r1_final_handoff.py",
+      "sha256": "e57ab1faa704356a3cff32041bc14d209e7e280c9286cfba73b8cfe90be8fff0"
+    },
+    {
+      "file": "src/r1_geometry_replay.py",
+      "sha256": "b73a23b8104a9809ead91b5315a3024733412ff224c1f21c064c188c0f39f508"
+    },
+    {
+      "file": "src/r1_numerical_order_audit.py",
+      "sha256": "7f0cd102d9f173bf178c30c0a5729f9d9e2c0265d3496ff0a5b5d5aee820d164"
+    },
+    {
+      "file": "src/r1_order_scale_validation.py",
+      "sha256": "5b02fb54e56936e141177c0baae47a4d26adac902e4dfdee053946d65ec947a6"
+    },
+    {
+      "file": "src/r1_validation_report.py",
+      "sha256": "8326c9e7ee5c1040ee2ab7e24eaa7357916cf1c72e1092e0b6d068184b812a84"
+    },
+    {
+      "file": "tests/test_parametrized_audit.py",
+      "sha256": "86d99d4d3c27acec2c0927dc5964640698d6f17987a9e4a2185e20763fda69b7"
+    },
+    {
+      "file": "tests/test_parametrized_kernels.py",
+      "sha256": "b6f78ca70dbf4d84dfc575ec544d3a1f3c500c87bbbe2d674cdc698f47745eda"
+    }
+  ]
+}

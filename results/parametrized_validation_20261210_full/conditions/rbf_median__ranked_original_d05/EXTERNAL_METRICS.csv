@@ -1,0 +1,3 @@
+FAMILY,REPRESENTATION,QUBITS,EVALUATION,THRESHOLD,C,PARAMS,AUROC,AUPRC,BALANCED_ACCURACY,MCC,SENSITIVITY,SPECIFICITY,TP,TN,FP,FN
+rbf_median,ranked_original_d05,5,historical_holdout,0.6652605795561983,10.0,"{""family"": ""rbf_median"", ""gamma_fixed"": null, ""gamma_mode"": ""median_heuristic"", ""gamma_multiplier"": 0.25}",0.6128633271490415,0.4931622764102381,0.623917748917749,0.3592644202555646,0.2857142857142857,0.9621212121212122,14,127,5,35
+rbf_median,ranked_original_d05,5,CR8,0.6652605795561983,10.0,"{""family"": ""rbf_median"", ""gamma_fixed"": null, ""gamma_mode"": ""median_heuristic"", ""gamma_multiplier"": 0.25}",0.5833333333333334,0.3666666666666667,0.5,0.0,0.0,1.0,0,6,0,2

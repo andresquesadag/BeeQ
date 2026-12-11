@@ -1,0 +1,129 @@
+{
+  "comparisons": 560,
+  "elapsed_seconds": 52.34754228591919,
+  "input_sha256": "06a0817c082d7715211ca62aae367079f192e1a6c6663c2005c8c8eb5c758984",
+  "labels_used": "none",
+  "note": "A pair that stays aligned over the whole scale grid shows that the ablated element is not reaching the kernel. It does not show the element is absent from the state.",
+  "pairs": [
+    {
+      "left": {
+        "edge_mode": "chain",
+        "entangler": true,
+        "family": "fidelity_reupload",
+        "feature_scale": 0.0,
+        "layers": 2
+      },
+      "pair": "entangler",
+      "question": "Does the intermediate CZ layer reach the fidelity overlap?",
+      "right": {
+        "edge_mode": "chain",
+        "entangler": false,
+        "family": "fidelity_noentangle",
+        "feature_scale": 0.0,
+        "layers": 2
+      }
+    },
+    {
+      "left": {
+        "edge_mode": "chain",
+        "entangler": true,
+        "family": "fidelity_reupload",
+        "feature_scale": 0.0,
+        "layers": 2
+      },
+      "pair": "reupload_depth",
+      "question": "Does the second data load change the fidelity?",
+      "right": {
+        "edge_mode": "chain",
+        "entangler": false,
+        "family": "fidelity_single",
+        "feature_scale": 0.0,
+        "layers": 1
+      }
+    },
+    {
+      "left": {
+        "edge_mode": "chain",
+        "entangler": true,
+        "eta": 1.0,
+        "family": "projected_eta1",
+        "feature_scale": 0.0,
+        "gamma_fixed": 1.0,
+        "gamma_mode": "fixed",
+        "gamma_multiplier": 1.0,
+        "layers": 2
+      },
+      "pair": "correlation_readout",
+      "question": "Does the connected-correlation block change the projected kernel?",
+      "right": {
+        "edge_mode": "chain",
+        "entangler": true,
+        "eta": 0.0,
+        "family": "projected_eta0",
+        "feature_scale": 0.0,
+        "gamma_fixed": 1.0,
+        "gamma_mode": "fixed",
+        "gamma_multiplier": 1.0,
+        "layers": 2
+      }
+    },
+    {
+      "left": {
+        "edge_mode": "all_pairs",
+        "entangler": true,
+        "eta": 1.0,
+        "family": "projected_all_pairs",
+        "feature_scale": 0.0,
+        "gamma_fixed": 1.0,
+        "gamma_mode": "fixed",
+        "gamma_multiplier": 1.0,
+        "layers": 2
+      },
+      "pair": "edge_set",
+      "question": "Does reading all pairs instead of chain edges change the readout?",
+      "right": {
+        "edge_mode": "chain",
+        "entangler": true,
+        "eta": 1.0,
+        "family": "projected_chain",
+        "feature_scale": 0.0,
+        "gamma_fixed": 1.0,
+        "gamma_mode": "fixed",
+        "gamma_multiplier": 1.0,
+        "layers": 2
+      }
+    },
+    {
+      "left": {
+        "edge_mode": "chain",
+        "entangler": true,
+        "eta": 1.0,
+        "family": "projected_eta1",
+        "feature_scale": 0.0,
+        "gamma_fixed": 1.0,
+        "gamma_mode": "fixed",
+        "gamma_multiplier": 1.0,
+        "layers": 2
+      },
+      "pair": "projected_vs_fidelity",
+      "question": "How far is the observable readout from the full-state overlap?",
+      "right": {
+        "edge_mode": "chain",
+        "entangler": true,
+        "family": "fidelity_reupload",
+        "feature_scale": 0.0,
+        "layers": 2
+      }
+    }
+  ],
+  "representations": 28,
+  "scaler": "StandardScaler fitted on all 712 Development rows (geometry-only)",
+  "scales": [
+    0.125,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "scope": "Matched-pair Development geometry over the declared scale grid; nothing is fitted, selected or scored.",
+  "source_sha256": "1770bd5d195f0af52f387bbf4c7c1aa1b25594826c52c792776959c1b283538a"
+}

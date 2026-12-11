@@ -1,0 +1,7 @@
+FAMILY,REPRESENTATION,QUBITS,SCOPE,C,PARAMS,THRESHOLD,INNER_AUROC_MEAN,INNER_AUROC_SD
+fidelity_single,ranked_original_d06,6,outer_1,100.0,"{""edge_mode"": ""chain"", ""entangler"": false, ""family"": ""fidelity_single"", ""feature_scale"": 0.125, ""layers"": 1}",-0.03460931244707188,0.7882845511209899,0.06505235975757412
+fidelity_single,ranked_original_d06,6,outer_2,1.0,"{""edge_mode"": ""chain"", ""entangler"": false, ""family"": ""fidelity_single"", ""feature_scale"": 0.5, ""layers"": 1}",0.4613967852103032,0.7678787150739685,0.08964726620374279
+fidelity_single,ranked_original_d06,6,outer_3,10.0,"{""edge_mode"": ""chain"", ""entangler"": false, ""family"": ""fidelity_single"", ""feature_scale"": 0.5, ""layers"": 1}",0.5969765451286656,0.7095470050878816,0.155253398254039
+fidelity_single,ranked_original_d06,6,outer_4,100.0,"{""edge_mode"": ""chain"", ""entangler"": false, ""family"": ""fidelity_single"", ""feature_scale"": 0.5, ""layers"": 1}",0.818099776378605,0.7430019144685573,0.07694590788783043
+fidelity_single,ranked_original_d06,6,outer_5,100.0,"{""edge_mode"": ""chain"", ""entangler"": false, ""family"": ""fidelity_single"", ""feature_scale"": 0.125, ""layers"": 1}",0.30163687032924846,0.738067350399017,0.053331044163634204
+fidelity_single,ranked_original_d06,6,final,10.0,"{""edge_mode"": ""chain"", ""entangler"": false, ""family"": ""fidelity_single"", ""feature_scale"": 0.125, ""layers"": 1}",0.834272503815507,0.7357611928814584,0.11257421016171318

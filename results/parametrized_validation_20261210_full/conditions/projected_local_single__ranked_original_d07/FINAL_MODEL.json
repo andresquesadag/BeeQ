@@ -1,0 +1,30 @@
+{
+  "C": 1.0,
+  "FAMILY": "projected_local_single",
+  "FEATURES": [
+    "MolLogP",
+    "TPSA_SP",
+    "NumHDonors",
+    "NumRotatableBonds",
+    "NumAromaticRings",
+    "n_OP",
+    "sasa002_frac_polar_hetero_only"
+  ],
+  "MODEL_SHA256": "9225a4996eeb0f4472a092139458f749825873028e51fa77a30140a99fdd661b",
+  "N_TRAIN": 712,
+  "PARAMS": {
+    "edge_mode": "chain",
+    "entangler": false,
+    "eta": 0.0,
+    "family": "projected_local_single",
+    "feature_scale": 0.25,
+    "gamma_fixed": null,
+    "gamma_mode": "median_heuristic",
+    "gamma_multiplier": 1.0,
+    "layers": 1
+  },
+  "REALIZED_GAMMA": 33.75255337130143,
+  "REPRESENTATION": "ranked_original_d07",
+  "SEED": 20260824,
+  "THRESHOLD": 0.5829376381289884
+}

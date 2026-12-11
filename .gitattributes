@@ -20,3 +20,20 @@ results/campaigns/BEEQ_FINAL_NESTED_STRUCT_IMPL_20260825T234128Z/** -text
 # Exploratory IQP bundles and their hash manifests preserve exact bytes.
 results/iqp_exploration/** -text
 results/iqp_geometry_control/** -text
+# R1 evidence and captured sources retain their recorded byte hashes.
+results/parametrized*/** -text
+results/r1_validation_20261210/** -text
+# R1 source snapshots record exact working-tree newlines across platforms.
+src/parametrized*.py text eol=lf
+src/r1_*.py text eol=lf
+src/iqp_exploration.py text eol=lf
+src/config.py text eol=crlf
+src/final_nested_campaign.py text eol=crlf
+src/kernels.py text eol=crlf
+src/quantum_feature_maps.py text eol=crlf
+tests/test_parametrized*.py text eol=lf
+docs/iqp_exploration/*R1* -text
+docs/iqp_exploration/PROPUESTA_GEOMETRIA_DOS_KERNELS.md -text
+docs/iqp_exploration/PROTOCOL.md text eol=lf
+README.md text eol=crlf
+.gitattributes text eol=crlf

@@ -1,0 +1,3 @@
+FAMILY,REPRESENTATION,QUBITS,EVALUATION,THRESHOLD,C,PARAMS,AUROC,AUPRC,BALANCED_ACCURACY,MCC,SENSITIVITY,SPECIFICITY,TP,TN,FP,FN
+fidelity_reupload,ranked_d04,4,historical_holdout,0.3334609877526264,100.0,"{""edge_mode"": ""chain"", ""entangler"": true, ""family"": ""fidelity_reupload"", ""feature_scale"": 0.125, ""layers"": 2}",0.5952380952380952,0.4507749598817963,0.5924551638837353,0.2180819378468358,0.30612244897959184,0.8787878787878788,15,116,16,34
+fidelity_reupload,ranked_d04,4,CR8,0.3334609877526264,100.0,"{""edge_mode"": ""chain"", ""entangler"": true, ""family"": ""fidelity_reupload"", ""feature_scale"": 0.125, ""layers"": 2}",0.7500000000000001,0.5,0.5,0.0,0.0,1.0,0,6,0,2

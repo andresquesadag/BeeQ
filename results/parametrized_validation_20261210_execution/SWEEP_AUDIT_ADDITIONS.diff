@@ -1,0 +1,233 @@
+diff --git a/results/r1_validation_20261210/received_snapshot/src/parametrized_sweep.py b/src/parametrized_sweep.py
+index 78af310..1b2c19d 100644
+--- a/results/r1_validation_20261210/received_snapshot/src/parametrized_sweep.py
++++ b/src/parametrized_sweep.py
+@@ -39,6 +39,9 @@ import argparse
+ import hashlib
+ import json
+ import platform
++import pickle
++import shutil
++import subprocess
+ import time
+ import warnings
+ from datetime import datetime, timezone
+@@ -70,6 +73,7 @@ from .final_nested_campaign import (
+ )
+ from .iqp_exploration import RANKED_FEATURES, threshold as select_threshold
+ from .kernels import centered_kernel_alignment, effective_rank
++from .parametrized_artifacts import FrozenParametrizedKernel
+ from .parametrized_kernels import (
+     EncoderSpec,
+     distance_diagnostics,
+@@ -337,6 +341,11 @@ class ConditionRunner:
+         self.candidates: list[dict] = []
+         self.selections: list[dict] = []
+         self.warnings: list[str] = []
++        self.preprocessing: list[dict] = []
++        self.fit_audit: list[dict] = []
++        self.threshold_predictions: list[dict] = []
++        self.scope = ''
++        self.fold = ''
+ 
+     # -- plumbing ---------------------------------------------------------
+     def _tag(self, **extra) -> dict:
+@@ -347,7 +356,13 @@ class ConditionRunner:
+             **extra,
+         }
+ 
+-    def _scaled(self, frame, train_index, evaluate_index):
++    def _scaled(self, frame, train_index, evaluate_index, scope='', fold='all'):
++        self.scope, self.fold = scope, str(fold)
++        a=frame.iloc[train_index]
++        b=None if evaluate_index is None else frame.iloc[evaluate_index]
++        if b is not None:
++            assert not (set(a.ID)&set(b.ID)), 'molecule leakage'
++            assert not (set(a.BUTINA_CLUSTER_ID)&set(b.BUTINA_CLUSTER_ID)), 'cluster leakage'
+         values = frame[list(self.features)].to_numpy(float)
+         scaler = StandardScaler().fit(values[train_index])
+         if not np.isfinite(scaler.mean_).all():
+@@ -358,6 +373,12 @@ class ConditionRunner:
+             if evaluate_index is None
+             else scaler.transform(values[evaluate_index])
+         )
++        self.preprocessing.append(self._tag(SCOPE=scope,FOLD=str(fold),FEATURES=json.dumps(self.features),
++            TRAIN_IDS=json.dumps(a.ID.astype(int).tolist()),
++            VALIDATION_IDS=json.dumps([] if b is None else b.ID.astype(int).tolist()),
++            SCALER_MEAN=json.dumps(scaler.mean_.tolist()),SCALER_SCALE=json.dumps(scaler.scale_.tolist()),
++            SCALER_VAR=json.dumps(scaler.var_.tolist()),SCALER_N_SAMPLES=int(scaler.n_samples_seen_),
++            N_TRAIN=len(a),N_VALIDATION=0 if b is None else len(b)))
+         return scaler, train, evaluate
+ 
+     def _qc(self, gram, spec, diagnostics, scope, fold) -> None:
+@@ -407,6 +428,12 @@ class ConditionRunner:
+             warnings.simplefilter("always")
+             classifier.fit(gram, labels)
+         self.warnings.extend(str(item.message) for item in captured)
++        self.fit_audit.append(self._tag(SCOPE=self.scope,FOLD=self.fold,C=float(c_value),SEED=SEED,
++            N_TRAIN=len(labels),NEGATIVE=int((labels==0).sum()),POSITIVE=int((labels==1).sum()),
++            CLASS_WEIGHT='balanced',CLASS_WEIGHTS=json.dumps(classifier.class_weight_.tolist()),
++            FIT_STATUS=int(classifier.fit_status_),N_ITER=json.dumps(classifier.n_iter_.tolist()),
++            PARAMS=self.qc[-1]['PARAMS'],REALIZED_GAMMA=self.qc[-1]['GAMMA'],
++            WARNINGS=json.dumps([str(item.message) for item in captured])))
+         if classifier.fit_status_ != 0:
+             raise AssertionError("SVC did not converge")
+         return classifier
+@@ -420,7 +447,7 @@ class ConditionRunner:
+             (index, c): [] for index in range(len(self.specs)) for c in C_VALUES
+         }
+         for fold, (train_index, validation_index) in enumerate(splits, 1):
+-            _, train, evaluate = self._scaled(frame, train_index, validation_index)
++            _, train, evaluate = self._scaled(frame, train_index, validation_index, scope, fold)
+             for index, spec, gram, cross, diagnostics in grouped_matrices(
+                 self.specs, train, evaluate
+             ):
+@@ -453,6 +480,7 @@ class ConditionRunner:
+                     ),
+                     AUROC_MEAN=mean,
+                     AUROC_SD=sd,
++                    AUROC_FOLDS=json.dumps(scores[(index, c_value)]),
+                 )
+             )
+         mean, sd, index, c_value = ranked[0]
+@@ -462,19 +490,22 @@ class ConditionRunner:
+         labels = frame.LABEL.to_numpy(int)
+         scores = np.full(len(frame), np.nan)
+         for fold, (train_index, validation_index) in enumerate(splits, 1):
+-            _, train, evaluate = self._scaled(frame, train_index, validation_index)
++            _, train, evaluate = self._scaled(frame, train_index, validation_index, scope, fold)
+             gram, cross, diagnostics = kernel_matrices(spec, train, evaluate)
+             self._qc(gram, spec, diagnostics, scope, fold)
+             classifier = self._fit(gram, labels[train_index], c_value)
+             scores[validation_index] = classifier.decision_function(cross)
+         if not np.isfinite(scores).all():
+             raise AssertionError("inner out-of-fold scores must be complete")
+-        return float(select_threshold(labels, scores)), scores
++        cut=float(select_threshold(labels, scores))
++        self.threshold_predictions.extend(self._tag(SCOPE=scope,**{k:v for k,v in row.items() if k!='name'}) for row in
++            prediction_rows(frame,self.representation,scope,scores,cut))
++        return cut, scores
+ 
+     def fit_frozen(self, frame, spec, c_value, scope):
+         """Fit on every row of ``frame``, returning the pieces needed to score."""
+ 
+-        scaler, train, _ = self._scaled(frame, np.arange(len(frame)), None)
++        scaler, train, _ = self._scaled(frame, np.arange(len(frame)), None, scope, 'all')
+         gram, _, diagnostics = kernel_matrices(spec, train, None)
+         self._qc(gram, spec, diagnostics, scope, "all")
+         classifier = self._fit(gram, frame.LABEL.to_numpy(int), c_value)
+@@ -486,7 +517,7 @@ class ConditionRunner:
+         return classifier.decision_function(cross)
+ 
+ 
+-def run_condition(family: str, representation: dict, train, holdout, cr8, outer):
++def run_condition(family: str, representation: dict, train, holdout, cr8, outer, audit_dir=None):
+     """Full nested CV plus post-freeze external scoring for one condition."""
+ 
+     runner = ConditionRunner(family, representation)
+@@ -564,6 +595,28 @@ def run_condition(family: str, representation: dict, train, holdout, cr8, outer)
+             **{key.upper(): value for key, value in diagnostics.items()},
+         )
+     )
++    # Persistent model, full Development-only audit, then a byte freeze before
++    # either external score vector is computed. No algorithm/grid/layout changes.
++    audit_dir=None if audit_dir is None else Path(audit_dir)
++    frozen_hashes={}
++    if audit_dir is not None:
++        audit_dir.mkdir(parents=True,exist_ok=False)
++        model=FrozenParametrizedKernel(tuple(runner.features),scaler,scaled,classifier,spec,cut,
++                                      diagnostics.get('gamma'))
++        (audit_dir/'model.pkl').write_bytes(pickle.dumps(model,protocol=pickle.HIGHEST_PROTOCOL))
++        for name, records in [('PREPROCESSING_AUDIT',runner.preprocessing),('FIT_AUDIT',runner.fit_audit),
++            ('THRESHOLD_OOF_PREDICTIONS',runner.threshold_predictions),('HPO_CANDIDATES',runner.candidates),
++            ('SELECTED_PARAMS',runner.selections),('KERNEL_QC',runner.qc),
++            ('NESTED_FOLD_METRICS',fold_rows),('NESTED_OOF_PREDICTIONS',oof_rows)]:
++            pd.DataFrame(records).to_csv(audit_dir/f'{name}.csv',index=False,lineterminator='\n')
++        dump(audit_dir/'FINAL_MODEL.json',dict(FAMILY=family,REPRESENTATION=runner.representation,
++             FEATURES=list(runner.features),PARAMS=spec.kernel_params(),C=c_value,THRESHOLD=cut,
++             REALIZED_GAMMA=diagnostics.get('gamma'),MODEL_SHA256=sha(audit_dir/'model.pkl'),
++             N_TRAIN=len(train),SEED=SEED))
++        frozen_hashes={p.name:sha(p) for p in sorted(audit_dir.iterdir()) if p.is_file()}
++        dump(audit_dir/'DEVELOPMENT_FREEZE.json',dict(status='frozen',utc=datetime.now(timezone.utc).isoformat(),
++             retrospective=True,external_inputs_loaded_for_validation=True,
++             external_used_for_selection=False,hashes=frozen_hashes))
+     for evaluation, frame in (("historical_holdout", holdout), ("CR8", cr8)):
+         scores = runner.score(scaler, scaled, classifier, spec, frame)
+         metrics = classification_metrics(frame.LABEL.to_numpy(int), scores, cut)
+@@ -582,6 +635,21 @@ def run_condition(family: str, representation: dict, train, holdout, cr8, outer)
+                 frame, runner.representation, evaluation, scores, cut
+             )
+         )
++    if audit_dir is not None:
++        assert all(sha(audit_dir/name)==expected for name,expected in frozen_hashes.items())
++        restored=pickle.loads((audit_dir/'model.pkl').read_bytes())
++        errors=[]
++        for evaluation,frame in [('historical_holdout',holdout),('CR8',cr8)]:
++            expected=np.array([r['SCORE'] for r in external_predictions if r['EVALUATION']==evaluation])
++            actual=restored.decision_function(frame)
++            error=float(np.max(abs(expected-actual)))
++            np.testing.assert_allclose(expected,actual,atol=1e-12,rtol=0)
++            errors.append(dict(EVALUATION=evaluation,MAX_SCORE_ERROR=error))
++        dump(audit_dir/'POSTFREEZE_AUDIT.json',dict(frozen_files_unchanged=True,reloaded_scores=errors))
++        pd.DataFrame(external_rows).to_csv(audit_dir/'EXTERNAL_METRICS.csv',index=False,lineterminator='\n')
++        pd.DataFrame(external_predictions).to_csv(audit_dir/'EXTERNAL_PREDICTIONS.csv',index=False,lineterminator='\n')
++        pd.DataFrame([dict(file=p.name,sha256=sha(p),bytes=p.stat().st_size) for p in sorted(audit_dir.iterdir())
++                      if p.is_file()]).to_csv(audit_dir/'MANIFEST_SHA256.csv',index=False,lineterminator='\n')
+ 
+     pooled = pd.DataFrame(oof_rows)
+     truth = pooled.LABEL.to_numpy(int)
+@@ -628,10 +696,11 @@ def run_condition(family: str, representation: dict, train, holdout, cr8, outer)
+     }
+ 
+ 
+-def _worker(family, representation, train, holdout, cr8):
++def _worker(family, representation, train, holdout, cr8, output=None):
+     with threadpool_limits(limits=1):
+         outer = frozen_outer_splits(train)
+-        return run_condition(family, representation, train, holdout, cr8, outer)
++        audit_dir=None if output is None else Path(output)/'conditions'/f"{family}__{representation['REPRESENTATION']}"
++        return run_condition(family, representation, train, holdout, cr8, outer, audit_dir)
+ 
+ 
+ def run(output: Path, *, families: tuple[str, ...], qubits: tuple[int, ...], jobs: int):
+@@ -701,10 +770,18 @@ def run(output: Path, *, families: tuple[str, ...], qubits: tuple[int, ...], job
+                 "src/iqp_exploration.py",
+                 "src/kernels.py",
+                 "src/config.py",
++                "src/parametrized_artifacts.py",
+             )
+         },
+     }
+     dump(output / "CONFIG.json", config)
++    for name,expected in config['source_hashes'].items():
++        snapshot=output/'sources'/name
++        snapshot.parent.mkdir(parents=True,exist_ok=True)
++        shutil.copyfile(ROOT/name,snapshot)
++        assert sha(snapshot)==expected
++    dump(output/'GIT_STATE.json',dict(commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
++        status=subprocess.check_output(['git','status','--short'],cwd=ROOT,text=True).splitlines()))
+     dump(output / "STATUS.json", {"status": "running"})
+     pd.DataFrame(mapping).to_csv(
+         output / "ARM_REPRESENTATION_MAP.csv", index=False, lineterminator="\n"
+@@ -729,7 +806,7 @@ def run(output: Path, *, families: tuple[str, ...], qubits: tuple[int, ...], job
+         flush=True,
+     )
+     results = Parallel(n_jobs=jobs, verbose=10, batch_size=1)(
+-        delayed(_worker)(family, record, train, holdout, cr8)
++        delayed(_worker)(family, record, train, holdout, cr8, output)
+         for family, record in tasks
+     )
+ 
+@@ -819,9 +896,9 @@ def run(output: Path, *, families: tuple[str, ...], qubits: tuple[int, ...], job
+     )
+     pd.DataFrame(
+         [
+-            {"file": path.name, "sha256": sha(path), "bytes": path.stat().st_size}
+-            for path in sorted(output.iterdir())
+-            if path.is_file() and path.name != "MANIFEST_SHA256.csv"
++            {"file": path.relative_to(output).as_posix(), "sha256": sha(path), "bytes": path.stat().st_size}
++            for path in sorted(output.rglob('*'))
++            if path.is_file() and path != output / "MANIFEST_SHA256.csv"
+         ]
+     ).to_csv(output / "MANIFEST_SHA256.csv", index=False, lineterminator="\n")
+     print(f"complete in {time.time() - start:.1f}s", flush=True)

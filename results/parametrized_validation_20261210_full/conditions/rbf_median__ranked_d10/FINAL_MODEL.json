@@ -1,0 +1,28 @@
+{
+  "C": 1.0,
+  "FAMILY": "rbf_median",
+  "FEATURES": [
+    "n_OP",
+    "MolLogP",
+    "NumHDonors",
+    "NumRotatableBonds",
+    "TPSA_SP",
+    "sasa002_frac_polar_hetero_only",
+    "NumAromaticRings",
+    "MolWt",
+    "nHalogen",
+    "LiPHEX_prediction"
+  ],
+  "MODEL_SHA256": "b50eb2a10671b83f2ce6ebfcd125b4db1f6a535c50b9aeb9a3581465df7271fe",
+  "N_TRAIN": 712,
+  "PARAMS": {
+    "family": "rbf_median",
+    "gamma_fixed": null,
+    "gamma_mode": "median_heuristic",
+    "gamma_multiplier": 0.25
+  },
+  "REALIZED_GAMMA": 0.015965658014032606,
+  "REPRESENTATION": "ranked_d10",
+  "SEED": 20260824,
+  "THRESHOLD": 0.6416458010491419
+}

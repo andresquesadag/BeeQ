@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "left": "C:\\Github_Repos\\BeeQ\\results\\parametrized_validation_20261210_full",
+  "right": [
+    "C:\\Github_Repos\\BeeQ\\results\\parametrized_sweep",
+    "C:\\Github_Repos\\BeeQ\\results\\parametrized_classical",
+    "C:\\Github_Repos\\BeeQ\\results\\parametrized_noentangle"
+  ],
+  "compared_columns": 91,
+  "numeric_tolerance": 1e-12,
+  "max_numeric_error": 0.0,
+  "categorical_mismatches": 0,
+  "scope": "Common scientific columns only; new audit-only columns are validated separately."
+}

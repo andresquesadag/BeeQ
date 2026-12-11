@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-11T02:39:19.185287+00:00",
+  "scope": "Audit implementation receipt captured during the first streaming audit, before the second; training source snapshots are separate.",
+  "files": [
+    {
+      "file": "src/parametrized_audit.py",
+      "sha256": "5a73128f7d5ba1199447a38d10490dac948e9454cf59b74035d6a7ac791a3c73"
+    },
+    {
+      "file": "tests/test_parametrized_audit.py",
+      "sha256": "86d99d4d3c27acec2c0927dc5964640698d6f17987a9e4a2185e20763fda69b7"
+    },
+    {
+      "file": "src/r1_compare_artifacts.py",
+      "sha256": "7afa82f6d1bc05fb1fa5fb3c8d16f87eabc511f7ac4cc91fda487c6129ca360f"
+    }
+  ]
+}

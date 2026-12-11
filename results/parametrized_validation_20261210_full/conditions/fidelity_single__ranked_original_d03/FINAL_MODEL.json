@@ -1,0 +1,22 @@
+{
+  "C": 1.0,
+  "FAMILY": "fidelity_single",
+  "FEATURES": [
+    "MolLogP",
+    "NumHDonors",
+    "n_OP"
+  ],
+  "MODEL_SHA256": "8fdb68a87fd75e035b16712f9e42210e3084fca07e637daad63eb7891a43258a",
+  "N_TRAIN": 712,
+  "PARAMS": {
+    "edge_mode": "chain",
+    "entangler": false,
+    "family": "fidelity_single",
+    "feature_scale": 0.125,
+    "layers": 1
+  },
+  "REALIZED_GAMMA": null,
+  "REPRESENTATION": "ranked_original_d03",
+  "SEED": 20260824,
+  "THRESHOLD": -0.34721948647789597
+}

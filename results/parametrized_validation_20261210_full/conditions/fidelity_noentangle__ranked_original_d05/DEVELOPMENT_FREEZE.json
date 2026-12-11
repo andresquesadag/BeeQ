@@ -1,0 +1,19 @@
+{
+  "external_inputs_loaded_for_validation": true,
+  "external_used_for_selection": false,
+  "hashes": {
+    "FINAL_MODEL.json": "582de9543ab02187bb12d106f76602d6a961e768b10bf61c2bfcd35fa65440f7",
+    "FIT_AUDIT.csv": "784cec3fa91d3efe04723b7273e1ff15c862452651af466e63688d355f6b5063",
+    "HPO_CANDIDATES.csv": "d6f6e480e1ef927704b68ac340123d3f3fcaad301e4e6bc3be684e226269bb74",
+    "KERNEL_QC.csv": "cb11d44b163ff5193afc70d112a39f6a1100f7dc2c76470b70cec5bd70fb1b83",
+    "NESTED_FOLD_METRICS.csv": "2f669bbb759273d32ac6b10b1a58f69a6ee413fd6a69a42578138455eec8dbef",
+    "NESTED_OOF_PREDICTIONS.csv": "be5d865230159804c7070ce7e0da208e76fb1b5001ce4a512a5ea4aa910baecc",
+    "PREPROCESSING_AUDIT.csv": "6530008f33a0c7359014d4d7801ea33669ef3d508224cda44587ebdee8f4f0e1",
+    "SELECTED_PARAMS.csv": "d4f72bdba65a9ce4a19bb41d43e43b6304dd7f9ad8dd8b9c7baece5bf1f8d0d0",
+    "THRESHOLD_OOF_PREDICTIONS.csv": "0b33ad524056ca96e3cd1e1e4702adeba77e27ef7276cbdcf572db69e0c620b8",
+    "model.pkl": "126c516a5a1ca33b0f2cc69612216d3501216f425b4e3f188a4ec87c337cf557"
+  },
+  "retrospective": true,
+  "status": "frozen",
+  "utc": "2026-12-11T02:19:24.429296+00:00"
+}

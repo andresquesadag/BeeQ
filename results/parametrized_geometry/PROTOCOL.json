@@ -1,0 +1,366 @@
+{
+  "anchor_scale": 0.125,
+  "archived_grams": [
+    "fidelity_reupload__original_d06",
+    "fidelity_reupload__original_d10",
+    "fidelity_reupload__ranked_d06",
+    "fidelity_reupload__ranked_d10",
+    "fidelity_reupload__ranked_original_d06",
+    "iqp_zz__original_d06",
+    "iqp_zz__original_d10",
+    "iqp_zz__ranked_d06",
+    "iqp_zz__ranked_d10",
+    "iqp_zz__ranked_original_d06",
+    "projected_median__original_d06",
+    "projected_median__original_d10",
+    "projected_median__ranked_d06",
+    "projected_median__ranked_d10",
+    "projected_median__ranked_original_d06"
+  ],
+  "arms": {
+    "original": {
+      "1": [
+        "MolLogP"
+      ],
+      "10": [
+        "MolLogP",
+        "MolWt",
+        "TPSA_SP",
+        "NumHDonors",
+        "NumRotatableBonds",
+        "NumAromaticRings",
+        "nHalogen",
+        "n_OP",
+        "LiPHEX_prediction",
+        "sasa002_frac_polar_hetero_only"
+      ],
+      "2": [
+        "MolLogP",
+        "MolWt"
+      ],
+      "3": [
+        "MolLogP",
+        "MolWt",
+        "TPSA_SP"
+      ],
+      "4": [
+        "MolLogP",
+        "MolWt",
+        "TPSA_SP",
+        "NumHDonors"
+      ],
+      "5": [
+        "MolLogP",
+        "MolWt",
+        "TPSA_SP",
+        "NumHDonors",
+        "NumRotatableBonds"
+      ],
+      "6": [
+        "MolLogP",
+        "MolWt",
+        "TPSA_SP",
+        "NumHDonors",
+        "NumRotatableBonds",
+        "NumAromaticRings"
+      ],
+      "7": [
+        "MolLogP",
+        "MolWt",
+        "TPSA_SP",
+        "NumHDonors",
+        "NumRotatableBonds",
+        "NumAromaticRings",
+        "nHalogen"
+      ],
+      "8": [
+        "MolLogP",
+        "MolWt",
+        "TPSA_SP",
+        "NumHDonors",
+        "NumRotatableBonds",
+        "NumAromaticRings",
+        "nHalogen",
+        "n_OP"
+      ],
+      "9": [
+        "MolLogP",
+        "MolWt",
+        "TPSA_SP",
+        "NumHDonors",
+        "NumRotatableBonds",
+        "NumAromaticRings",
+        "nHalogen",
+        "n_OP",
+        "LiPHEX_prediction"
+      ]
+    },
+    "ranked": {
+      "1": [
+        "n_OP"
+      ],
+      "10": [
+        "n_OP",
+        "MolLogP",
+        "NumHDonors",
+        "NumRotatableBonds",
+        "TPSA_SP",
+        "sasa002_frac_polar_hetero_only",
+        "NumAromaticRings",
+        "MolWt",
+        "nHalogen",
+        "LiPHEX_prediction"
+      ],
+      "2": [
+        "n_OP",
+        "MolLogP"
+      ],
+      "3": [
+        "n_OP",
+        "MolLogP",
+        "NumHDonors"
+      ],
+      "4": [
+        "n_OP",
+        "MolLogP",
+        "NumHDonors",
+        "NumRotatableBonds"
+      ],
+      "5": [
+        "n_OP",
+        "MolLogP",
+        "NumHDonors",
+        "NumRotatableBonds",
+        "TPSA_SP"
+      ],
+      "6": [
+        "n_OP",
+        "MolLogP",
+        "NumHDonors",
+        "NumRotatableBonds",
+        "TPSA_SP",
+        "sasa002_frac_polar_hetero_only"
+      ],
+      "7": [
+        "n_OP",
+        "MolLogP",
+        "NumHDonors",
+        "NumRotatableBonds",
+        "TPSA_SP",
+        "sasa002_frac_polar_hetero_only",
+        "NumAromaticRings"
+      ],
+      "8": [
+        "n_OP",
+        "MolLogP",
+        "NumHDonors",
+        "NumRotatableBonds",
+        "TPSA_SP",
+        "sasa002_frac_polar_hetero_only",
+        "NumAromaticRings",
+        "MolWt"
+      ],
+      "9": [
+        "n_OP",
+        "MolLogP",
+        "NumHDonors",
+        "NumRotatableBonds",
+        "TPSA_SP",
+        "sasa002_frac_polar_hetero_only",
+        "NumAromaticRings",
+        "MolWt",
+        "nHalogen"
+      ]
+    },
+    "ranked_original": {
+      "1": [
+        "n_OP"
+      ],
+      "10": [
+        "MolLogP",
+        "MolWt",
+        "TPSA_SP",
+        "NumHDonors",
+        "NumRotatableBonds",
+        "NumAromaticRings",
+        "nHalogen",
+        "n_OP",
+        "LiPHEX_prediction",
+        "sasa002_frac_polar_hetero_only"
+      ],
+      "2": [
+        "MolLogP",
+        "n_OP"
+      ],
+      "3": [
+        "MolLogP",
+        "NumHDonors",
+        "n_OP"
+      ],
+      "4": [
+        "MolLogP",
+        "NumHDonors",
+        "NumRotatableBonds",
+        "n_OP"
+      ],
+      "5": [
+        "MolLogP",
+        "TPSA_SP",
+        "NumHDonors",
+        "NumRotatableBonds",
+        "n_OP"
+      ],
+      "6": [
+        "MolLogP",
+        "TPSA_SP",
+        "NumHDonors",
+        "NumRotatableBonds",
+        "n_OP",
+        "sasa002_frac_polar_hetero_only"
+      ],
+      "7": [
+        "MolLogP",
+        "TPSA_SP",
+        "NumHDonors",
+        "NumRotatableBonds",
+        "NumAromaticRings",
+        "n_OP",
+        "sasa002_frac_polar_hetero_only"
+      ],
+      "8": [
+        "MolLogP",
+        "MolWt",
+        "TPSA_SP",
+        "NumHDonors",
+        "NumRotatableBonds",
+        "NumAromaticRings",
+        "n_OP",
+        "sasa002_frac_polar_hetero_only"
+      ],
+      "9": [
+        "MolLogP",
+        "MolWt",
+        "TPSA_SP",
+        "NumHDonors",
+        "NumRotatableBonds",
+        "NumAromaticRings",
+        "nHalogen",
+        "n_OP",
+        "sasa002_frac_polar_hetero_only"
+      ]
+    }
+  },
+  "caveat": "The descriptor ranking was observed on full Development, so every arm here encodes a retrospective hypothesis.",
+  "conditions": {
+    "fidelity_noentangle": {
+      "edge_mode": "chain",
+      "entangler": false,
+      "family": "fidelity_noentangle",
+      "feature_scale": 0.125,
+      "layers": 2
+    },
+    "fidelity_reupload": {
+      "edge_mode": "chain",
+      "entangler": true,
+      "family": "fidelity_reupload",
+      "feature_scale": 0.125,
+      "layers": 2
+    },
+    "fidelity_single": {
+      "edge_mode": "chain",
+      "entangler": false,
+      "family": "fidelity_single",
+      "feature_scale": 0.125,
+      "layers": 1
+    },
+    "iqp_zz": {
+      "family": "iqp_zz",
+      "feature_scale": 0.125,
+      "interaction_strength": 1.0
+    },
+    "projected_gamma1": {
+      "edge_mode": "chain",
+      "entangler": true,
+      "eta": 1.0,
+      "family": "projected_gamma1",
+      "feature_scale": 0.125,
+      "gamma_fixed": 1.0,
+      "gamma_mode": "fixed",
+      "gamma_multiplier": 1.0,
+      "layers": 2
+    },
+    "projected_gamma1_local": {
+      "edge_mode": "chain",
+      "entangler": true,
+      "eta": 0.0,
+      "family": "projected_gamma1_local",
+      "feature_scale": 0.125,
+      "gamma_fixed": 1.0,
+      "gamma_mode": "fixed",
+      "gamma_multiplier": 1.0,
+      "layers": 2
+    },
+    "projected_median": {
+      "edge_mode": "chain",
+      "entangler": true,
+      "eta": 1.0,
+      "family": "projected_median",
+      "feature_scale": 0.125,
+      "gamma_fixed": null,
+      "gamma_mode": "median_heuristic",
+      "gamma_multiplier": 1.0,
+      "layers": 2
+    },
+    "projected_median_all_pairs": {
+      "edge_mode": "all_pairs",
+      "entangler": true,
+      "eta": 1.0,
+      "family": "projected_median_all_pairs",
+      "feature_scale": 0.125,
+      "gamma_fixed": null,
+      "gamma_mode": "median_heuristic",
+      "gamma_multiplier": 1.0,
+      "layers": 2
+    },
+    "projected_median_local": {
+      "edge_mode": "chain",
+      "entangler": true,
+      "eta": 0.0,
+      "family": "projected_median_local",
+      "feature_scale": 0.125,
+      "gamma_fixed": null,
+      "gamma_mode": "median_heuristic",
+      "gamma_multiplier": 1.0,
+      "layers": 2
+    },
+    "projected_median_noentangle": {
+      "edge_mode": "chain",
+      "entangler": false,
+      "eta": 1.0,
+      "family": "projected_median_noentangle",
+      "feature_scale": 0.125,
+      "gamma_fixed": null,
+      "gamma_mode": "median_heuristic",
+      "gamma_multiplier": 1.0,
+      "layers": 2
+    }
+  },
+  "elapsed_seconds": 168.11367750167847,
+  "input_sha256": "06a0817c082d7715211ca62aae367079f192e1a6c6663c2005c8c8eb5c758984",
+  "labels_used": "Only in TRAIN_TARGET_ALIGNMENT_*, and only on training rows of the frozen outer folds.",
+  "numpy": "2.5.1",
+  "python": "3.12.8",
+  "scaler": "StandardScaler fitted on all 712 Development rows (geometry-only)",
+  "scales": [
+    0.125,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "scope": "Development-only fixed-parameter geometry of the two proposed kernels over d = 1..10; not a predictive evaluation.",
+  "source_sha256": {
+    "src/parametrized_geometry.py": "3c1b75e01f0f380abda3d0e7c6609b8ff497c79e9355dd984690d56e7d3f4022",
+    "src/parametrized_kernels.py": "dbf70b9e541f0f97bb9131626b8a31877b9be958f0f890f1496a5ba531e9a758",
+    "src/parametrized_sweep.py": "f85063edbdc3ca82fb38bc0aa3a22e68e45dfb2f4c041e79bddc1b16b6a9dfc5"
+  }
+}

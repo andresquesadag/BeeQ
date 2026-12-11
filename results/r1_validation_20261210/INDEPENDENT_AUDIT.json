@@ -1,0 +1,137 @@
+{
+  "status": "passed",
+  "training_runs": 2,
+  "conditions_per_run": 336,
+  "tests": {
+    "passed": 54,
+    "evidence": "pytest tests -q; threadpool_limits(1); 39.13 seconds"
+  },
+  "fits_per_run": 189616,
+  "fits_both_runs": 379232,
+  "full": {
+    "status": "passed",
+    "run": "results\\parametrized_validation_20261210_full",
+    "conditions": 336,
+    "root_manifest_entries": 5062,
+    "training_widths_independently_recomputed": true,
+    "width_cache_entries": 12059,
+    "preprocessing_rows": 18816,
+    "fits": 189616,
+    "threshold_pools": 2016,
+    "nested_predictions": 239232,
+    "external_predictions": 63504,
+    "max_forward_score_error": 1.5987211554602254e-14,
+    "elapsed_seconds": 1600.906,
+    "limitation": "Legacy mismatched source versions remain unknown. Forward encoder primitives have independent dense-state tests; this audit is not a second quantum simulator."
+  },
+  "repeat": {
+    "status": "passed",
+    "run": "C:\\Github_Repos\\BeeQ\\results\\parametrized_validation_20261210_repeat",
+    "conditions": 336,
+    "root_manifest_entries": 5062,
+    "training_widths_independently_recomputed": false,
+    "width_cache_entries": 0,
+    "preprocessing_rows": 18816,
+    "fits": 189616,
+    "threshold_pools": 2016,
+    "nested_predictions": 239232,
+    "external_predictions": 63504,
+    "max_forward_score_error": 1.5987211554602254e-14,
+    "elapsed_seconds": 1054.047,
+    "limitation": "Legacy mismatched source versions remain unknown. Forward encoder primitives have independent dense-state tests; this audit is not a second quantum simulator."
+  },
+  "repeat_width_validation": "Transferred only after exact bytes of all 4032 per-case scientific artifacts, including QC and preprocessing, and deep first-run widths passed.",
+  "execution": {
+    "status": "complete",
+    "full": {
+      "conditions": 336,
+      "manifested_files": 5062,
+      "all_hashes_valid": true,
+      "frozen_files_unchanged": true,
+      "reloaded_scores_equal": true,
+      "kernel_qc_rows": 55216,
+      "all_kernel_qc_pass": true,
+      "threshold_oof_rows": 1196160
+    },
+    "repeat": {
+      "conditions": 336,
+      "manifested_files": 5062,
+      "all_hashes_valid": true,
+      "frozen_files_unchanged": true,
+      "reloaded_scores_equal": true,
+      "kernel_qc_rows": 55216,
+      "all_kernel_qc_pass": true,
+      "threshold_oof_rows": 1196160
+    },
+    "legacy": {
+      "columns": 80,
+      "max_abs_error": 0.0,
+      "all_within_1e_12": true
+    },
+    "independent_repeat": {
+      "columns": 80,
+      "max_abs_error": 0.0,
+      "all_within_1e_12": true
+    },
+    "case_bytes": {
+      "conditions": 336,
+      "files": 4032,
+      "all_exact_bytes": true,
+      "different_files": 0,
+      "model_pickles_exact": true
+    }
+  },
+  "geometry": {
+    "status": "passed",
+    "sources_unchanged": true,
+    "comparisons": [
+      {
+        "file": "geometry/GEOMETRY.csv",
+        "rows": 1120,
+        "exact_data_match": true
+      },
+      {
+        "file": "geometry/PAIRWISE_ANCHOR_CKA.csv",
+        "rows": 9730,
+        "exact_data_match": true
+      },
+      {
+        "file": "geometry/ARM_REPRESENTATION_MAP.csv",
+        "rows": 30,
+        "exact_data_match": true
+      },
+      {
+        "file": "ablation/ABLATION_PAIRS.csv",
+        "rows": 560,
+        "exact_data_match": true
+      },
+      {
+        "file": "ablation/ABLATION_DIGEST.csv",
+        "rows": 20,
+        "exact_data_match": true
+      }
+    ]
+  },
+  "evidence_sha256": {
+    "INDEPENDENT_AUDIT_FULL.json": "3838e234853dcc1ce8ccfdac03f851204533f8575d7e3b09f45f8c8324580c18",
+    "INDEPENDENT_AUDIT_REPEAT.json": "9af4cbbf6ddabee4d95d9f1a9ced7dd52f7dc5baa10319818dbf1961b07cf22e",
+    "FULL_VS_LEGACY_INDEPENDENT.json": "c06948ce7a28852b1d0ecf7169bce512079fe05a2c9b084f2b6cdaef6ce01399",
+    "FULL_VS_REPEAT_INDEPENDENT.json": "3496474fac7b71284fa7f1369314d124fb0971b9408adf639949dadd54ee0ddc",
+    "geometry_audited/VALIDATION.json": "25e8a075f94f4546badf23607132068ff70617fa6f1156300013a441b083deae",
+    "order_all_scales/MANIFEST.csv": "4e24c37b98301b3c323158d2e5d732238e700b1141d8a187c7800130780463e0",
+    "numerical_invariance_v2/VALIDATION.json": "c3b1f378e5ea6650a6ac1f953759a6a6337e16555e754a7350ad4a01ee6cbafe",
+    "DIAGNOSTIC_MANIFEST_VERIFICATION.json": "2bf0dc9c7605fa6ad4b0a7725e514b55562c24fd5d30d0559bdbef52a57e40dc"
+  },
+  "limitations": [
+    "Historical mismatched source versions could not be recovered; new source-frozen runs reproduce the received numerical results.",
+    "Quantum primitives have independent dense-construction tests; the forward audit is not a second quantum simulator.",
+    "Descriptor ranking and sweep interpretation are retrospective; no unbiased winner selection or prospective validation."
+  ],
+  "additional_numerical_diagnostic": {
+    "status": "passed",
+    "successful_fits": 8,
+    "main_results_unchanged": true,
+    "path": "numerical_invariance_v2/VALIDATION.json",
+    "limitation": "Mathematical invariance does not imply identical floating-point SVC fits and discrete thresholds; do not attribute these control changes to quantum interactions."
+  }
+}

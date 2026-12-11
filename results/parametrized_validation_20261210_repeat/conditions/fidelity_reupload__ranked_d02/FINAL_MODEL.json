@@ -1,0 +1,21 @@
+{
+  "C": 100.0,
+  "FAMILY": "fidelity_reupload",
+  "FEATURES": [
+    "n_OP",
+    "MolLogP"
+  ],
+  "MODEL_SHA256": "4dc368a5e6190cdcb7b897af0c66acc841d3e2bc938394d373e290f857674733",
+  "N_TRAIN": 712,
+  "PARAMS": {
+    "edge_mode": "chain",
+    "entangler": true,
+    "family": "fidelity_reupload",
+    "feature_scale": 0.125,
+    "layers": 2
+  },
+  "REALIZED_GAMMA": null,
+  "REPRESENTATION": "ranked_d02",
+  "SEED": 20260824,
+  "THRESHOLD": 0.8487065543412964
+}

@@ -1,0 +1,7 @@
+ARM,QUBITS,REPRESENTATION,DUPLICATE_OF_ARM,FEATURES
+original,1,original_d01,,"[""MolLogP""]"
+ranked,1,ranked_d01,,"[""n_OP""]"
+ranked_original,1,ranked_d01,ranked,"[""n_OP""]"
+original,2,original_d02,,"[""MolLogP"", ""MolWt""]"
+ranked,2,ranked_d02,,"[""n_OP"", ""MolLogP""]"
+ranked_original,2,ranked_original_d02,,"[""MolLogP"", ""n_OP""]"

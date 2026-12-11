@@ -1,0 +1,38 @@
+[
+  {
+    "file": "docs/iqp_exploration/HANDOFF_GPT_R1.md",
+    "sha256": "ac86649e9fe7bae2b7d7abe707b306ae5a2def42008ea9b710ff791d291ce149"
+  },
+  {
+    "file": "docs/iqp_exploration/PROTOCOL_R1_PARAMETRIZED.md",
+    "sha256": "7b28002b0f0da11d8f413200a6ddd15054732d4bb807c43edc49c34b9a4d62ee"
+  },
+  {
+    "file": "docs/iqp_exploration/RESULTADOS_R1_PARAMETRIZADO.md",
+    "sha256": "2403052bbb668046e49ff78925be9c248e39a99e170e6a4223afbbfaf6cd33de"
+  },
+  {
+    "file": "src/parametrized_ablation.py",
+    "sha256": "1770bd5d195f0af52f387bbf4c7c1aa1b25594826c52c792776959c1b283538a"
+  },
+  {
+    "file": "src/parametrized_geometry.py",
+    "sha256": "3c1b75e01f0f380abda3d0e7c6609b8ff497c79e9355dd984690d56e7d3f4022"
+  },
+  {
+    "file": "src/parametrized_kernels.py",
+    "sha256": "aabd60f708c88aecccdc8eb9df7ff1b70244b353a6d8f27666bde62f52c9756b"
+  },
+  {
+    "file": "src/parametrized_sweep.py",
+    "sha256": "a99b1023ab6c5e8b68b5f55be6f0738894adfa179a1465b7d9a3b7b5af1efad7"
+  },
+  {
+    "file": "src/parametrized_sweep_report.py",
+    "sha256": "824fe43e52fbdac9532ec91350503220899bbbf72c900ad3aaf1f1c5477b8374"
+  },
+  {
+    "file": "tests/test_parametrized_kernels.py",
+    "sha256": "b6f78ca70dbf4d84dfc575ec544d3a1f3c500c87bbbe2d674cdc698f47745eda"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "staged_files": 10664,
+  "raw_bytes": 1229194467,
+  "index_blobs_exact_working_bytes": 10662,
+  "newlines_roundtrip_configured": true,
+  "all_result_blobs_exact_bytes": true,
+  "largest_files": [
+    {
+      "file": "results/parametrized_validation_20261210_repeat/NESTED_OOF_PREDICTIONS.csv",
+      "bytes": 39267964
+    },
+    {
+      "file": "results/parametrized_validation_20261210_full/NESTED_OOF_PREDICTIONS.csv",
+      "bytes": 39267964
+    },
+    {
+      "file": "results/r1_validation_20261210/geometry_replay_v2/ANCHOR_GRAM_MATRICES.npz",
+      "bytes": 26267148
+    },
+    {
+      "file": "results/r1_validation_20261210/geometry_audited/geometry/ANCHOR_GRAM_MATRICES.npz",
+      "bytes": 26267148
+    },
+    {
+      "file": "results/parametrized_geometry/ANCHOR_GRAM_MATRICES.npz",
+      "bytes": 26267148
+    }
+  ],
+  "main_before": "fea74e0e11b9125881c3ae133766bd36562261bb",
+  "origin_main_before": "fea74e0e11b9125881c3ae133766bd36562261bb",
+  "whitespace_check": "Code and documentation pass; archived unified-diff context lines and pre-existing captured source whitespace retained unchanged."
+}

@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "scope": "Numerical control only; original results unchanged",
+  "diagnostic_fits": 8,
+  "selected_hyperparameters": {
+    "C": 10.0,
+    "scale": 0.125,
+    "layers": 2,
+    "entangler": false
+  },
+  "svc_tol": 0.001,
+  "max_gram_difference": 5.218048215738236e-15,
+  "max_cross_difference": 5.10702591327572e-15,
+  "max_threshold_oof_score_difference": 0.000797087048900913,
+  "thresholds": {
+    "original_d10": 0.2895124084097098,
+    "ranked_d10": 0.1314406744025744
+  },
+  "interpretation": "Mathematically invariant encoder, near-machine-precision kernel differences, amplified by the finite-tolerance SVC solution and discrete threshold optimization. This is not evidence of an interaction/order benefit.",
+  "future_control": "Canonical descriptor ordering for invariant controls or a paired solver-tolerance study would be separate protocol changes; neither is silently applied here.",
+  "source_hashes": {
+    "src/r1_numerical_order_audit.py": "7f0cd102d9f173bf178c30c0a5729f9d9e2c0265d3496ff0a5b5d5aee820d164",
+    "src/parametrized_sweep.py": "6a68c22ebaf59a8cda892c4aebb66d59bd17fe91afaa421120bd139dff295ddb",
+    "src/parametrized_kernels.py": "aabd60f708c88aecccdc8eb9df7ff1b70244b353a6d8f27666bde62f52c9756b",
+    "src/parametrized_audit.py": "1f0b99c1592ef1ccf40db3149c69b6ad6ac2a24b845f89def609ef07a7e0befb"
+  }
+}

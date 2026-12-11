@@ -1,0 +1,19 @@
+{
+  "C": 100.0,
+  "FAMILY": "iqp_zz",
+  "FEATURES": [
+    "MolLogP",
+    "n_OP"
+  ],
+  "MODEL_SHA256": "35ed32334b4c986197f4ea41ae15a7b416047dbdcaaad5be65926ea694694d71",
+  "N_TRAIN": 712,
+  "PARAMS": {
+    "family": "iqp_zz",
+    "feature_scale": 0.125,
+    "interaction_strength": 1.0
+  },
+  "REALIZED_GAMMA": null,
+  "REPRESENTATION": "ranked_original_d02",
+  "SEED": 20260824,
+  "THRESHOLD": 0.9589216531571187
+}

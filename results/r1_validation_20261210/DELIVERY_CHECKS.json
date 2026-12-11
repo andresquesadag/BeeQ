@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "bundle": "parametrized_sweep",
+      "files": 13,
+      "payload_hashes_valid": true
+    },
+    {
+      "bundle": "parametrized_classical",
+      "files": 13,
+      "payload_hashes_valid": true
+    },
+    {
+      "bundle": "parametrized_noentangle",
+      "files": 13,
+      "payload_hashes_valid": true
+    },
+    {
+      "received_snapshot_files": 9,
+      "all_preserved": true,
+      "training_sources_still_match_both_runs": true
+    },
+    {
+      "current_document_links_valid": true
+    }
+  ]
+}

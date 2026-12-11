@@ -1,0 +1,6 @@
+REPRESENTATION,FIRST_ARM,QUBITS,STATE_DIMENSION,FEATURES
+original_d01,original,1,2,"[""MolLogP""]"
+ranked_d01,ranked,1,2,"[""n_OP""]"
+original_d02,original,2,4,"[""MolLogP"", ""MolWt""]"
+ranked_d02,ranked,2,4,"[""n_OP"", ""MolLogP""]"
+ranked_original_d02,ranked_original,2,4,"[""MolLogP"", ""n_OP""]"

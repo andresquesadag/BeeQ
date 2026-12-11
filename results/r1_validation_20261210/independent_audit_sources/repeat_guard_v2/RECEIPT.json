@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-11T02:50:16.228057+00:00",
+  "phase": "Captured after restarting repeat audit with manifest readiness guard; first deep audit retains previously captured implementation. No training source modified.",
+  "hashes": {
+    "src/parametrized_audit.py": "1f0b99c1592ef1ccf40db3149c69b6ad6ac2a24b845f89def609ef07a7e0befb",
+    "src/r1_validation_report.py": "2a2c385d4baf707ef6a0f74b7ffcfe23524c8395cbe1c8de9fc4d5bc1f00f503",
+    "src/r1_final_handoff.py": "903923363fd5f1dfcdb4bb408b3541fc4c268b66ba5144051da33c55c9250a9b",
+    "src/r1_compare_artifacts.py": "7afa82f6d1bc05fb1fa5fb3c8d16f87eabc511f7ac4cc91fda487c6129ca360f",
+    "results/r1_validation_20261210/finalize_validation.py": "d666e096b3f5f722004dd94b8bf1334cc95a688506de938fdfe752ce3350134f"
+  }
+}
